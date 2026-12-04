@@ -1,0 +1,22 @@
+{
+  "lalbagh-botanical-garden": {
+    "image": "/images/districts/lalbagh-botanical-garden.jpg",
+    "imageAlt": "The bandstand at Lalbagh Botanical Garden"
+  },
+  "mullayanagiri": {
+    "image": "/images/districts/mullayanagiri.jpg",
+    "imageAlt": "Hills along the Mullayanagiri ridge"
+  },
+  "siddheshvara-temple-haveri": {
+    "image": "/images/districts/siddheshvara-temple-haveri.jpg",
+    "imageAlt": "Carved stone walls of Siddheshvara Temple, Haveri"
+  },
+  "mysuru-palace": {
+    "image": "/images/mysuru.jpg",
+    "imageAlt": "The ornate red domes and arches of Mysuru Palace"
+  },
+  "yadgir-fort": {
+    "image": "/images/districts/yadgir-fort.jpg",
+    "imageAlt": "Yadgir town as seen from the fort"
+  }
+}

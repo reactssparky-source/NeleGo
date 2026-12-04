@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "NeleGo: Start frontend and backend",
+      "type": "npm",
+      "script": "dev",
+      "problemMatcher": [],
+      "isBackground": true
+    },
+    { "label": "NeleGo: Build", "type": "npm", "script": "build", "problemMatcher": ["$tsc"] },
+    { "label": "NeleGo: Test backend", "type": "npm", "script": "test", "problemMatcher": [] }
+  ]
+}

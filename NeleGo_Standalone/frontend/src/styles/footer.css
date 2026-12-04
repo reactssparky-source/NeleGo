@@ -1,0 +1,207 @@
+/* FOOTER — base rules first, responsive adjustments below. */
+footer {
+  background: #223d30;
+  color: #e9eedc;
+}
+.footer-main {
+  padding-top: 47px;
+  padding-bottom: 43px;
+  display: grid;
+  grid-template-columns: 1.1fr 1.6fr 1fr;
+  gap: 45px;
+}
+.footer-main > div:first-child > p {
+  font-size: 10px;
+  color: #a1b196;
+  line-height: 1.9;
+  margin-top: 20px;
+}
+.footer-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 34px;
+  padding-top: 4px;
+}
+.footer-links > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+.footer-links > div > span {
+  font-size: 7px;
+  letter-spacing: 1.5px;
+  color: #9aaf8a;
+  margin-bottom: 6px;
+}
+.footer-links a,
+.footer-links button {
+  font-size: 10px;
+  color: #d1dbc7;
+  padding: 0;
+}
+.footer-links a:hover,
+.footer-links button:hover {
+  color: white;
+}
+.footer-signoff {
+  padding-top: 3px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  text-align: right;
+}
+.footer-signoff > svg {
+  color: #b0c298;
+  transform: rotate(-15deg);
+}
+.footer-signoff > span {
+  font-family: var(--serif);
+  font-size: 16px;
+  color: #d7e0c8;
+  line-height: 1.45;
+}
+.footer-signoff > small {
+  font-family: "Noto Sans Kannada", sans-serif;
+  color: #8fa781;
+  font-size: 9px;
+  margin-top: 3px;
+}
+.footer-bottom {
+  border-top: 1px solid #ffffff18;
+  padding: 18px 0 21px;
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 8px;
+  color: #94a98a;
+}
+.footer-bottom > a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+@media (max-width: 1150px) {
+  .footer-main {
+    gap: 30px;
+  }
+  .footer-bottom {
+    font-size: 7px;
+  }
+}
+@media (max-width: 900px) {
+  .footer-main {
+    grid-template-columns: 1fr 1.6fr;
+    gap: 30px;
+  }
+  .footer-signoff {
+    display: none;
+  }
+  .footer-links {
+    gap: 20px;
+  }
+  .footer-bottom > span:nth-child(2) {
+    display: none;
+  }
+}
+@media (max-width: 650px) {
+  .footer-main {
+    padding-top: 33px;
+    padding-bottom: 29px;
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .footer-main > div:first-child {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .footer-main > div:first-child > p {
+    font-size: 8px;
+    line-height: 1.9;
+    margin-top: 0;
+    text-align: right;
+  }
+  .footer-links {
+    gap: 25px;
+  }
+  .footer-links > div {
+    gap: 12px;
+  }
+  .footer-links > div > span {
+    font-size: 6px;
+    letter-spacing: 1.1px;
+    margin-bottom: 3px;
+  }
+  .footer-links a,
+  .footer-links button {
+    font-size: 9px;
+  }
+  .footer-bottom {
+    font-size: 6px;
+    line-height: 1.8;
+    padding: 17px 0;
+    gap: 10px;
+  }
+  .footer-bottom a {
+    gap: 5px;
+    white-space: nowrap;
+  }
+  .footer-bottom a svg {
+    width: 10px;
+  }
+  .footer-bottom > span {
+    max-width: 170px;
+  }
+}
+.footer-links a,
+.footer-links button {
+  font-size: 12px;
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+}
+.footer-links > div > span {
+  font-size: 9px;
+}
+.footer-main > div:first-child > p {
+  font-size: 12px;
+}
+.footer-bottom {
+  font-size: 10px;
+}
+@media (max-width: 900px) {
+  .footer-main > div:first-child > p {
+    font-size: 11px;
+  }
+  .footer-bottom {
+    font-size: 9px;
+  }
+}
+@media (max-width: 650px) {
+  .footer-main > div:first-child > p {
+    font-size: 10px;
+  }
+  .footer-links a,
+  .footer-links button {
+    font-size: 11px;
+    min-height: 32px;
+  }
+  .footer-links > div > span {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+  .footer-bottom {
+    font-size: 9px;
+  }
+  .footer-bottom > span {
+    max-width: 175px;
+  }
+  .footer-bottom > a {
+    font-size: 9px;
+    max-width: 120px;
+    white-space: normal;
+  }
+}

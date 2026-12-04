@@ -1,0 +1,13 @@
+node_modules/
+dist/
+backend/storage/*
+!backend/storage/.gitkeep
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+routing-data/
+*.dump
+*.osm.pbf

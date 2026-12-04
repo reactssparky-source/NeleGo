@@ -1,0 +1,21 @@
+/* These imports load the visual layers. Edit the matching section file. */
+@import "./reset.css";
+@import "./base.css";
+@import "./header.css";
+@import "./hero.css";
+@import "./explore.css";
+@import "./heritage.css";
+@import "./map.css";
+@import "./nearby-search.css";
+@import "./culture.css";
+@import "./care.css";
+@import "./footer.css";
+@import "./dialogs.css";
+@import "./credits.css";
+@import "./accessibility.css";
+
+@import "./winter-stays.css";
+@import "./travel-chat.css";
+
+@import "./tourism.css";
+@import "./preservation.css";

@@ -1,0 +1,88 @@
+/* CREDITS — base rules first, responsive adjustments below. */
+
+.credits-page {
+  max-width: 900px;
+  padding-top: 55px;
+  padding-bottom: 70px;
+}
+.credits-page > .eyebrow {
+  margin: 45px 0 20px;
+  color: #7c8e68;
+}
+.credits-page > h1 {
+  font-size: 64px;
+  line-height: 1.07;
+  letter-spacing: -2px;
+  margin-bottom: 28px;
+}
+.credits-page > h1 em {
+  color: #788b63;
+}
+.credits-page > p {
+  font-size: 14px;
+  color: #6c7d5c;
+  line-height: 1.9;
+  margin: 20px 0;
+}
+.credits-page > p a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.credits-page > h2 {
+  font-size: 35px;
+  margin-top: 45px;
+}
+.credits-list {
+  margin: 35px 0;
+}
+.credits-list article {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 21px 0;
+  border-bottom: 1px solid #dfe4d3;
+}
+.credits-list h2 {
+  font-size: 23px;
+  letter-spacing: -0.5px;
+}
+.credits-list p {
+  font-size: 12px;
+  color: #8a987a;
+  margin-top: 7px;
+}
+.credits-list article > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+}
+.credits-list a {
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.credits-list a:last-child {
+  font-size: 10px;
+  color: #8d9b7b;
+}
+@media (max-width: 650px) {
+  .credits-page > h1 {
+    font-size: 48px;
+  }
+  .credits-list h2 {
+    font-size: 21px;
+  }
+  .credits-list article {
+    gap: 15px;
+  }
+  .credits-list a {
+    font-size: 10px;
+  }
+  .credits-page > h2 {
+    font-size: 30px;
+  }
+}
