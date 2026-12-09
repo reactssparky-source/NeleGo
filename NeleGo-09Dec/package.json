@@ -1,0 +1,44 @@
+{
+  "name": "nelego",
+  "version": "3.0.0",
+  "private": true,
+  "description": "NeleGo Karnataka travel guide with PostgreSQL, PostGIS and OSRM",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "tsc --noEmit && vite build",
+    "start": "node backend/server.mjs",
+    "check": "tsc --noEmit",
+    "test": "node --env-file-if-exists=.env --test tests/*.test.mjs",
+    "format": "prettier --write frontend/src backend scripts tests docs *.json *.md *.ts .vscode",
+    "editor": "node --env-file-if-exists=.env scripts/editor.mjs",
+    "backup": "node --env-file-if-exists=.env scripts/backup.mjs",
+    "db:migrate": "node --env-file-if-exists=.env scripts/migrate.mjs",
+    "db:import-sqlite": "node --env-file-if-exists=.env scripts/import-sqlite.mjs",
+    "poi:import": "node --env-file-if-exists=.env scripts/import-pois.mjs",
+    "setup:local": "node scripts/setup-local.mjs",
+    "osrm:prepare": "node scripts/prepare-osrm.mjs"
+  },
+  "dependencies": {
+    "@fontsource/noto-sans-kannada": "5.3.1",
+    "ajv": "8.20.0",
+    "express": "5.1.0",
+    "lucide-react": "1.31.0",
+    "pg": "8.23.1",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "sharp": "0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "24.0.0",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "prettier": "3.5.3",
+    "typescript": "5.9.3",
+    "vite": "8.0.13"
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "yakshagana",
+    "category": "Regional arts",
+    "title": "Yakshagana",
+    "region": "Coastal Karnataka",
+    "guideId": "udupi-sri-krishna-matha",
+    "story": "A singer sets the scene while drums answer from the back of the stage. Dancers in towering headgear take up the story through movement and improvised dialogue. Two troupes may tell the same episode from an epic quite differently.",
+    "care": "Ask the troupe which passages were improvised. Credit the performers and seek permission before recording.",
+    "source": "https://karnatakatourism.org/en/experiences/yakshagana/"
+  },
+  {
+    "id": "dollu",
+    "category": "Regional arts",
+    "title": "Dollu Kunitha",
+    "region": "Northern Karnataka",
+    "guideId": "gokak-falls",
+    "story": "In this drum dance associated with Kuruba communities and the worship of Beeralingeshwara, the same performers carry the drums, play them and dance. Watch for the cue that changes the group’s rhythm and formation.",
+    "care": "Ask a local organiser how the group would like to be introduced before sharing a performance.",
+    "source": "https://karnatakatourism.org/en/experiences/dollu-kunitha/"
+  },
+  {
+    "id": "toys",
+    "category": "Craftsmanship",
+    "title": "Channapatna lacquerware",
+    "region": "Channapatna",
+    "guideId": "channapatna",
+    "story": "The bright rings on a wooden toy begin with friction. As the wood spins on a lathe, a maker presses coloured lacquer to its surface. The lines left by the turning tool help give each shape its character.",
+    "care": "Buy directly from a workshop when possible. Record the maker’s name and materials with their permission.",
+    "source": "https://karnatakatourism.org/en/experiences/channapatna-toys/"
+  },
+  {
+    "id": "kasuti",
+    "category": "Craftsmanship",
+    "title": "Kasuti embroidery",
+    "region": "Dharwad region",
+    "guideId": "banashankari-temple-amargol",
+    "story": "Kasuti embroiderers count the threads of a fabric to build geometric patterns one stitch at a time. Motifs such as temple towers and chariots turn familiar forms into stepped outlines on cloth.",
+    "care": "Ask an embroiderer how long a motif took to make. Keep their name with the piece and pay for demonstrations.",
+    "source": "https://handicrafts.gov.in/CmsUpload/02432026104315New_Annexure-1%28ITDP%29.pdf#page=67"
+  },
+  {
+    "id": "siri",
+    "category": "Oral heritage",
+    "title": "The epic of Siri",
+    "region": "Tulu-speaking coast",
+    "guideId": "kadri-manjunath-temple",
+    "story": "The story of Siri and the women of her family lives in Tulu oral performance. Singers carry long stretches of narrative from memory. A recording captures a particular singer, occasion and version of a story that continues to change in the telling.",
+    "care": "Ask before listening in or taking notes. Respect restrictions on ritual material, and let narrators decide what may be shared.",
+    "source": "https://www.folklorefellows.fi/wp-content/uploads/FFN_26.pdf#page=3"
+  },
+  {
+    "id": "tulu",
+    "category": "Language",
+    "title": "Kannada and Tulu on the coast",
+    "region": "Dakshina Kannada",
+    "guideId": "panambur-beach",
+    "story": "In and around Mangaluru, people use both Kannada and Tulu. Listen for how a place name changes between a signboard, a bus call and a conversation. The local Tulu name for Mangaluru, Kudla, is one example.",
+    "care": "Ask a speaker for a place name and its pronunciation. Let them review the spelling before adding it to a record.",
+    "source": "https://dk.nic.in/en/"
+  },
+  {
+    "id": "vachana",
+    "category": "Literature",
+    "title": "Vachanas in Kannada",
+    "region": "Kalyana and northern Karnataka",
+    "guideId": "bidar-fort",
+    "story": "Twelfth-century poets including Basavanna and Akka Mahadevi used short Kannada compositions called vachanas to speak about devotion and everyday life. Images drawn from work, the body and the home make complex questions feel immediate when read aloud.",
+    "care": "Read a Kannada text alongside a translation. Keep both the poet’s and the translator’s names with your notes.",
+    "source": "https://knowledge.uchicago.edu/record/16597/files/NESAR_issue_01-202412.pdf#page=99"
+  },
+  {
+    "id": "dasara",
+    "category": "Festivals",
+    "title": "Mysuru Dasara",
+    "region": "Mysuru",
+    "guideId": "mysuru-palace",
+    "story": "During Dasara, Mysuru’s palace grounds, streets and performance venues share a festival calendar. On Vijayadashami, the Jamboo Savari procession carries the image of Chamundeshwari through the city. Music and folk ensembles are part of the procession too.",
+    "care": "Look for a local concert alongside the procession. Check this year’s programme before making plans.",
+    "source": "https://karnatakatourism.org/en/blogs/mysuru-dasara/"
+  },
+  {
+    "id": "dose",
+    "category": "Cuisine",
+    "title": "Neer dose",
+    "region": "Coastal Karnataka",
+    "guideId": "malpe-beach",
+    "story": "Neer means water in Kannada. A thin batter of soaked, ground rice spreads quickly across a hot pan, leaving the small holes that give this coastal dosa its lacy texture. Accompaniments vary from coconut chutney to a family’s favourite curry.",
+    "care": "Ask a cook what they serve with neer dose at home. Share a family recipe only with permission.",
+    "source": "https://karnatakatourism.org/en/experiences/neer-dosa/"
+  }
+]

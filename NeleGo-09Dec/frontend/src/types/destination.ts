@@ -1,0 +1,33 @@
+/** The shape of one destination returned by the backend API. */
+export type Destination = {
+  id: string;
+  name: string;
+  kannada: string;
+  district: string;
+  districtId: string;
+  types: string[];
+  popularRank: number | null;
+  reviewedAt: string;
+  region: string;
+  category: "heritage" | "ghats" | "coast";
+  categoryLabel: string;
+  image: string;
+  imageAlt: string;
+  tagline: string;
+  intro: string;
+  history: string;
+  coordinates: [number, number];
+  season: string;
+  duration: string;
+  status: string;
+  statusNote: string;
+  nearby: { name: string; note: string; coordinates: [number, number] }[];
+  culture: { title: string; text: string };
+  food: { name: string; description: string }[];
+  access: string;
+  tip: string;
+  care: string;
+  source: string;
+  heritageSource?: string;
+  aliases: string[];
+};

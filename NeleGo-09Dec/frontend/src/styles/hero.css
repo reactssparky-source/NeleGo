@@ -1,0 +1,584 @@
+/* HERO — base rules first, responsive adjustments below. */
+.hero {
+  height: 740px;
+  position: relative;
+  margin: 13px 13px 0;
+  border-radius: 19px;
+  color: #fff;
+}
+.hero-landscape {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 53%;
+  border-radius: 19px;
+  animation: landscape-settle 2.4s ease-out both;
+}
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  border-radius: 19px;
+  background:
+    linear-gradient(90deg, #102c22a8 0%, #1638294d 50%, #18362b0a 100%),
+    linear-gradient(0deg, #112c279e 0%, #102d2500 65%, #24423330);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+  padding-top: 173px;
+}
+.hero-eyebrow {
+  font-size: 10px;
+  letter-spacing: 2px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #eef3e5;
+  animation: rise-in 0.7s 0.1s both;
+}
+.hero-eyebrow > span {
+  height: 6px;
+  width: 6px;
+  background: #dce7bb;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #e2eccb15;
+}
+.hero h1 {
+  font-size: clamp(66px, 7.5vw, 108px);
+  line-height: 1.02;
+  letter-spacing: -4px;
+  margin: 21px 0 22px;
+  animation: rise-in 0.9s 0.18s both;
+  text-shadow: 0 2px 20px #1c34221a;
+}
+.hero h1 em {
+  color: #dbe6bd;
+  font-weight: 400;
+}
+.hero-content > p {
+  font-size: 14px;
+  line-height: 1.85;
+  color: #f0f2e6;
+  animation: rise-in 0.9s 0.3s both;
+}
+.hero-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 35px;
+  background: #e4edcf;
+  color: #274533;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 16px 22px;
+  border-radius: 8px;
+  margin-top: 28px;
+  box-shadow: 0 3px 15px #152c2410;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+  animation: rise-in 0.9s 0.4s both;
+}
+.hero-cta:hover {
+  background: #f0f4df;
+  transform: translateY(-3px);
+}
+.search-action {
+  position: relative;
+  min-width: 0;
+}
+.search-action > .search-submit {
+  width: 100%;
+}
+.hero-note {
+  position: absolute;
+  right: calc(50% - 10px);
+  bottom: calc(100% + 32px);
+  width: max-content;
+  color: #e5edcf;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  pointer-events: none;
+  animation: rise-in 1s 0.6s both;
+}
+.handwritten {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 18px;
+}
+.hero-note svg {
+  width: 80px;
+  height: 100px;
+  flex-shrink: 0;
+  transform: none;
+  margin: 0;
+  overflow: visible;
+  filter: drop-shadow(0 1px 1px #173e2b66);
+}
+.hero-note .handwritten {
+  white-space: nowrap;
+}
+.hero-side-note {
+  position: absolute;
+  bottom: 194px;
+  right: 40px;
+  writing-mode: vertical-rl;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #edf0e2aa;
+}
+.hero-side-note span {
+  margin-top: 18px;
+  font-size: 8px;
+}
+.hero-scroll {
+  position: absolute;
+  bottom: 124px;
+  left: 64px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ecf0e4;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+.hero-scroll svg {
+  animation: bob 3s ease-in-out infinite;
+}
+.search-dock {
+  position: absolute;
+  z-index: 3;
+  bottom: -63px;
+  left: 0;
+  right: 0;
+  background: rgba(250, 251, 243, 0.92);
+  color: var(--ink);
+  border: 1px solid #fff;
+  backdrop-filter: blur(24px);
+  border-radius: 14px;
+  box-shadow: 0 12px 40px #183b2312;
+  padding: 21px 24px 12px;
+}
+.search-dock form {
+  display: grid;
+  grid-template-columns: 1fr 310px 175px;
+  gap: 20px;
+  align-items: center;
+}
+.search-place,
+.region-field {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  min-width: 0;
+}
+.search-place > span,
+.region-field > span {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  flex: 1;
+}
+.search-place > svg,
+.region-field > svg {
+  color: #59734e;
+  flex-shrink: 0;
+}
+.field-label {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 1.2px;
+  font-weight: 700;
+  color: #637559;
+}
+.search-place input {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #244432;
+  font-size: 13px;
+  min-width: 0;
+  width: 100%;
+  outline-offset: 3px;
+}
+.search-place input::placeholder {
+  color: #70776a;
+  opacity: 1;
+}
+.region-field {
+  border-left: 1px solid #d8ddd0;
+  padding-left: 25px;
+}
+.region-field select {
+  border: 0;
+  background: transparent;
+  color: #3b4e39;
+  font-size: 12px;
+  max-width: 100%;
+  padding: 1px 0;
+}
+.search-submit {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  justify-content: center;
+  background: #2c5038;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 12px;
+  padding: 17px 20px;
+  height: 50px;
+  transition: background 0.2s;
+}
+.search-submit:hover {
+  background: #3f6548;
+}
+.popular-searches {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 17px;
+  padding-top: 11px;
+  border-top: 1px solid #dde2d5;
+  font-size: 9px;
+  color: #7c8273;
+}
+.popular-searches > button {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 2px;
+  color: #566a49;
+  font-size: 9px;
+}
+.popular-searches > button:hover {
+  text-decoration: underline;
+}
+.search-footnote {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-left: auto;
+  font-size: 9px;
+  color: #808b73;
+}
+@media (min-width: 1500px) {
+  .hero {
+    height: 790px;
+  }
+  .hero-content {
+    padding-top: 190px;
+  }
+  .hero h1 {
+    font-size: 115px;
+  }
+  .hero-scroll {
+    left: calc((100% - 1280px) / 2);
+  }
+}
+@media (max-width: 1150px) {
+  .hero {
+    height: 700px;
+  }
+  .hero h1 {
+    font-size: 90px;
+  }
+  .hero-content {
+    padding-top: 170px;
+  }
+  .hero-scroll {
+    left: 40px;
+  }
+  .search-dock form {
+    grid-template-columns: 1fr 260px 150px;
+    gap: 16px;
+  }
+  .search-submit {
+    gap: 15px;
+  }
+  .region-field {
+    padding-left: 16px;
+    gap: 10px;
+  }
+  .search-footnote {
+    font-size: 8px;
+  }
+}
+@media (max-width: 900px) {
+  .hero-content {
+    padding-top: 170px;
+  }
+  .hero h1 {
+    font-size: 80px;
+  }
+  .handwritten {
+    font-size: 15px;
+  }
+  .hero {
+    height: 690px;
+  }
+  .hero-content > p {
+    font-size: 13px;
+  }
+  .hero-side-note {
+    right: 23px;
+  }
+  .search-dock {
+    padding: 19px 18px 12px;
+    bottom: -60px;
+  }
+  .search-dock form {
+    grid-template-columns: 1fr 210px 133px;
+    gap: 12px;
+  }
+  .search-place,
+  .region-field {
+    gap: 9px;
+  }
+  .search-place > svg {
+    width: 17px;
+  }
+  .field-label {
+    font-size: 6px;
+    letter-spacing: 1px;
+  }
+  .search-place input,
+  .region-field select {
+    font-size: 10px;
+  }
+  .search-submit {
+    font-size: 10px;
+    padding: 15px 14px;
+    gap: 12px;
+    height: 45px;
+  }
+  .search-footnote {
+    display: none;
+  }
+  .popular-searches {
+    margin-top: 15px;
+    font-size: 8px;
+  }
+  .popular-searches > button {
+    font-size: 8px;
+  }
+}
+@media (max-width: 650px) {
+  .hero {
+    margin: 9px 9px 0;
+    height: 735px;
+    border-radius: 15px;
+  }
+  .hero-landscape,
+  .hero-shade {
+    border-radius: 15px;
+  }
+  .hero-landscape {
+    object-position: 66% center;
+  }
+  .hero-shade {
+    background:
+      linear-gradient(90deg, #17382a7d, #18382c24),
+      linear-gradient(0deg, #193629a8, transparent 80%);
+  }
+  .hero-content {
+    width: calc(100% - 42px);
+    padding-top: 155px;
+  }
+  .hero-eyebrow {
+    font-size: 7px;
+    letter-spacing: 1.7px;
+    gap: 9px;
+  }
+  .hero-eyebrow > span {
+    height: 5px;
+    width: 5px;
+  }
+  .hero h1 {
+    font-size: clamp(56px, 13vw, 79px);
+    letter-spacing: -2.9px;
+    line-height: 1.05;
+    margin: 24px 0;
+  }
+  .hero-content > p {
+    font-size: 12px;
+    line-height: 1.9;
+    max-width: 310px;
+  }
+  .hero-cta {
+    font-size: 11px;
+    padding: 14px 17px;
+    gap: 27px;
+    margin-top: 24px;
+  }
+  .hero-note {
+    display: none;
+  }
+  .hero-scroll {
+    left: 22px;
+    bottom: 180px;
+    font-size: 6px;
+    gap: 8px;
+    letter-spacing: 1.6px;
+  }
+  .hero-side-note {
+    font-size: 6px;
+    right: 19px;
+    bottom: 245px;
+    letter-spacing: 1.5px;
+  }
+  .hero-side-note span {
+    font-size: 5px;
+  }
+  .search-dock {
+    width: calc(100% - 22px);
+    bottom: -85px;
+    padding: 19px 17px 13px;
+    border-radius: 12px;
+    background: #fafbf4f0;
+  }
+  .search-dock form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 10px;
+  }
+  .search-place {
+    grid-column: 1/-1;
+    gap: 12px;
+    border-bottom: 1px solid #dbe1ce;
+    padding-bottom: 14px;
+  }
+  .search-place > svg {
+    width: 19px;
+  }
+  .search-place > span {
+    gap: 8px;
+  }
+  .field-label {
+    font-size: 6px;
+    letter-spacing: 1px;
+  }
+  .search-place input {
+    font-size: 12px;
+  }
+  .region-field {
+    border: none;
+    padding-left: 0;
+    gap: 9px;
+  }
+  .region-field > svg {
+    width: 17px;
+  }
+  .region-field select {
+    font-size: 10px;
+    width: 100%;
+  }
+  .search-submit {
+    height: 45px;
+    padding: 12px;
+    font-size: 11px;
+    gap: 14px;
+  }
+  .popular-searches {
+    font-size: 7px;
+    gap: 9px;
+    padding-top: 10px;
+    margin-top: 13px;
+  }
+  .popular-searches > button {
+    font-size: 7px;
+    gap: 3px;
+  }
+}
+@media (max-width: 370px) {
+  .hero h1 {
+    font-size: 53px;
+  }
+  .hero-content > p {
+    font-size: 11px;
+  }
+  .popular-searches {
+    gap: 7px;
+  }
+}
+.hero-eyebrow {
+  font-size: 11px;
+}
+.hero-content > p {
+  font-size: 15px;
+}
+.hero-cta {
+  font-size: 13px;
+}
+.field-label {
+  font-size: 9px;
+}
+.search-place input {
+  font-size: 14px;
+}
+.region-field select {
+  font-size: 13px;
+}
+.search-submit {
+  font-size: 13px;
+}
+.popular-searches,
+.popular-searches > button,
+.search-footnote {
+  font-size: 10px;
+}
+@media (max-width: 900px) {
+  .search-place input,
+  .region-field select {
+    font-size: 12px;
+  }
+  .field-label {
+    font-size: 8px;
+  }
+  .search-submit {
+    font-size: 12px;
+  }
+}
+@media (max-width: 650px) {
+  .hero-eyebrow {
+    font-size: 8px;
+  }
+  .hero-content > p {
+    font-size: 14px;
+  }
+  .hero-cta {
+    font-size: 12px;
+  }
+  .hero-content {
+    padding-top: 150px;
+  }
+  .hero h1 {
+    font-size: clamp(53px, 12vw, 76px);
+  }
+  .hero-side-note {
+    display: none;
+  }
+  .search-place input {
+    font-size: 13px;
+  }
+  .field-label {
+    font-size: 7px;
+  }
+  .region-field select {
+    font-size: 11px;
+  }
+  .search-submit {
+    font-size: 12px;
+  }
+  .popular-searches,
+  .popular-searches > button {
+    font-size: 9px;
+    gap: 8px;
+  }
+  .search-footnote {
+    display: none;
+  }
+}

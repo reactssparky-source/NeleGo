@@ -1,0 +1,505 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NeleGo saved travel itinerary",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "mode": {
+      "enum": ["guide", "groq"]
+    },
+    "days": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 14
+    },
+    "partySize": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 12
+    },
+    "pace": {
+      "enum": ["slow", "standard"]
+    },
+    "budgetINR": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "base": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 5000
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 5000
+        },
+        "district": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 5000
+        }
+      },
+      "required": ["id", "name", "district"],
+      "additionalProperties": false
+    },
+    "interests": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 5000
+      },
+      "maxItems": 10,
+      "minItems": 0
+    },
+    "districtOrder": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 5000
+      },
+      "maxItems": 12,
+      "minItems": 0
+    },
+    "season": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 5000
+    },
+    "source": {
+      "type": "string",
+      "pattern": "^https://",
+      "maxLength": 2400
+    },
+    "pricingNote": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 5000
+    },
+    "travelTip": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 5000
+    },
+    "transportNote": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 5000
+    },
+    "overview": {
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 5000
+        },
+        "startingLocation": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                }
+              },
+              "required": ["id", "name"],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "days": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "travellers": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "interests": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "maxItems": 10,
+          "minItems": 0
+        },
+        "budgetCategory": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 5000
+        },
+        "perPersonPerDayTargetINR": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "title",
+        "startingLocation",
+        "days",
+        "travellers",
+        "interests",
+        "budgetCategory",
+        "perPersonPerDayTargetINR"
+      ],
+      "additionalProperties": true
+    },
+    "schedule": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "day": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "date": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 5000
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "stops": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 5000
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "parentId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "coordinates": {
+                  "type": "array",
+                  "items": [
+                    {
+                      "type": "number",
+                      "minimum": 11.4,
+                      "maximum": 18.6
+                    },
+                    {
+                      "type": "number",
+                      "minimum": 74,
+                      "maximum": 78.7
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "source": {
+                  "type": "string",
+                  "pattern": "^https://",
+                  "maxLength": 2400
+                }
+              },
+              "required": ["id", "parentId", "name", "coordinates", "note", "source"],
+              "additionalProperties": true
+            },
+            "maxItems": 2,
+            "minItems": 0
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "budgetTargetINR": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "activities": {
+            "type": "object",
+            "properties": {
+              "morning": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 5000
+              },
+              "afternoon": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 5000
+              },
+              "evening": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 5000
+              }
+            },
+            "required": ["morning", "afternoon", "evening"],
+            "additionalProperties": false
+          },
+          "accommodationArea": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 5000
+          },
+          "accommodation": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "source": {
+                  "type": "string",
+                  "pattern": "^https://",
+                  "maxLength": 2400
+                },
+                "kind": {
+                  "enum": ["hotel", "resort", "homestay", "rooms", "pg"]
+                }
+              },
+              "required": ["id", "name", "source", "kind"],
+              "additionalProperties": false
+            },
+            "maxItems": 2,
+            "minItems": 0
+          },
+          "legs": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "from": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "to": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "straightLineKm": {
+                  "type": "number",
+                  "minimum": 0
+                },
+                "roadDistanceKm": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "drivingMinutes": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "liveTraffic": {
+                  "const": false
+                },
+                "source": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 5000
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "from",
+                "to",
+                "straightLineKm",
+                "roadDistanceKm",
+                "drivingMinutes",
+                "liveTraffic",
+                "source"
+              ],
+              "additionalProperties": false
+            },
+            "maxItems": 2,
+            "minItems": 0
+          },
+          "optionalStops": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 5000
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "parentId": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "coordinates": {
+                  "type": "array",
+                  "items": [
+                    {
+                      "type": "number",
+                      "minimum": 11.4,
+                      "maximum": 18.6
+                    },
+                    {
+                      "type": "number",
+                      "minimum": 74,
+                      "maximum": 78.7
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 5000
+                },
+                "source": {
+                  "type": "string",
+                  "pattern": "^https://",
+                  "maxLength": 2400
+                }
+              },
+              "required": ["id", "parentId", "name", "coordinates", "note", "source"],
+              "additionalProperties": true
+            },
+            "maxItems": 2,
+            "minItems": 0
+          }
+        },
+        "required": [
+          "day",
+          "date",
+          "stops",
+          "note",
+          "budgetTargetINR",
+          "activities",
+          "accommodationArea",
+          "accommodation",
+          "legs"
+        ],
+        "additionalProperties": true
+      },
+      "maxItems": 14,
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "mode",
+    "days",
+    "partySize",
+    "pace",
+    "budgetINR",
+    "base",
+    "interests",
+    "districtOrder",
+    "season",
+    "source",
+    "pricingNote",
+    "travelTip",
+    "transportNote",
+    "overview",
+    "schedule"
+  ],
+  "additionalProperties": true
+}

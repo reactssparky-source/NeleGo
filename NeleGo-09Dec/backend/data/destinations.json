@@ -1,0 +1,485 @@
+[
+  {
+    "id": "hampi",
+    "name": "Hampi",
+    "kannada": "ಹಂಪಿ",
+    "district": "Vijayanagara",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Heritage & history",
+    "image": "/images/hampi.jpg",
+    "imageAlt": "The carved stone chariot in Hampi’s Vijaya Vittala Temple complex",
+    "tagline": "A thousand stories, set in stone.",
+    "intro": "Wander between granite boulders, pillared courtyards and the slow curve of the Tungabhadra. Give Hampi time: its smallest details often stay with you the longest.",
+    "history": "The Vijayanagara capital flourished from the 14th to the 16th century. Its temples, markets and royal structures reveal a city shaped by trade, craft and worship. The defeat of 1565 changed its course; the monuments and living shrines remain part of a remarkable river landscape.",
+    "coordinates": [15.335, 76.46],
+    "season": "October–March",
+    "duration": "2–3 slow days",
+    "status": "UNESCO World Heritage · 1986",
+    "statusNote": "A protected archaeological landscape with living temples. Access and tickets differ across the monument groups; consult official visitor guidance before your trip.",
+    "nearby": [
+      {
+        "name": "Virupaksha Temple",
+        "note": "Living shrine & temple bazaar",
+        "coordinates": [15.335, 76.461]
+      },
+      {
+        "name": "Vijaya Vittala Temple",
+        "note": "Stone chariot & sculpted halls",
+        "coordinates": [15.342, 76.475]
+      },
+      {
+        "name": "Lotus Mahal",
+        "note": "Royal enclosure architecture",
+        "coordinates": [15.32, 76.472]
+      },
+      {
+        "name": "Anegundi",
+        "note": "Village lanes across the river",
+        "coordinates": [15.351, 76.491]
+      }
+    ],
+    "culture": {
+      "title": "A landscape that still lives",
+      "text": "Start with the temple streets, then ask a local guide to walk you through the royal quarter. Sacred places are part of everyday life here, so ask before photographing worshippers."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "Jowar flatbread with local vegetable curries."
+      },
+      {
+        "name": "North Karnataka meals",
+        "description": "A seasonal plate of lentils, greens and chutneys."
+      },
+      {
+        "name": "Filter coffee",
+        "description": "A small, unhurried pause between walks."
+      }
+    ],
+    "access": "Uneven stone paths, exposed walks and steps are common. Access varies by monument. A local guide can help plan a shorter route; ask about step-free access ahead of arrival.",
+    "tip": "Begin early, carry water and keep the hottest hours for a long lunch.",
+    "care": "Never climb the chariot, strike musical pillars or touch fragile carvings.",
+    "source": "https://karnatakatourism.org/en/destinations/hampi/",
+    "heritageSource": "https://whc.unesco.org/en/list/241/",
+    "aliases": ["vijayanagara", "hospet", "hosapete", "stone chariot", "temple"]
+  },
+  {
+    "id": "coorg",
+    "name": "Coorg",
+    "kannada": "ಕೊಡಗು",
+    "district": "Kodagu",
+    "region": "Malnad & Coorg",
+    "category": "ghats",
+    "categoryLabel": "Hills & forests",
+    "image": "/images/coorg.jpg",
+    "imageAlt": "A shaded plantation landscape in Coorg",
+    "tagline": "Coffee mornings. Nowhere to hurry.",
+    "intro": "Wake to a hillside wrapped in cloud, follow the scent of a coffee estate and make space for a conversation with your host. Kodagu is best discovered at its own pace.",
+    "history": "Kodagu’s identity is rooted in its communities, sacred groves and agricultural traditions. Coffee cultivation has shaped much of the landscape visitors see today, while Kodava language, food and seasonal celebrations keep a distinct local heritage alive.",
+    "coordinates": [12.4244, 75.7382],
+    "season": "October–March",
+    "duration": "2–3 easy days",
+    "status": "Living cultural landscape",
+    "statusNote": "Plantations and communities remain active. Estate visits need the owner’s permission. Rain can affect forest trails and waterfall access; check local conditions before setting out.",
+    "nearby": [
+      {
+        "name": "Raja’s Seat",
+        "note": "Gardens & valley views in Madikeri",
+        "coordinates": [12.4145, 75.738]
+      },
+      {
+        "name": "Abbey Falls",
+        "note": "Waterfall among estate country",
+        "coordinates": [12.458, 75.719]
+      },
+      {
+        "name": "Dubare",
+        "note": "Riverside landscape near Kushalnagar",
+        "coordinates": [12.37, 75.905]
+      }
+    ],
+    "culture": {
+      "title": "Meet Kodagu through its hosts",
+      "text": "Choose a locally run homestay and ask about the region’s coffee and food traditions. Festivals and community spaces are not performances on demand; a respectful invitation matters."
+    },
+    "food": [
+      {
+        "name": "Kadambuttu",
+        "description": "Steamed rice dumplings, a Kodava staple."
+      },
+      {
+        "name": "Pandi curry",
+        "description": "Kodava-style pork curry; ask about ingredients."
+      },
+      {
+        "name": "Estate coffee",
+        "description": "Try a cup where the beans are grown."
+      }
+    ],
+    "access": "Estate paths can be muddy and uneven. Choose a road-accessible homestay and confirm room access, steps and transport with your host.",
+    "tip": "Leave an entire morning for a guided estate walk.",
+    "care": "Stay out of sacred groves unless invited. Carry all packaging back with you.",
+    "source": "https://karnatakatourism.org/destinations/coorg/",
+    "aliases": ["kodagu", "madikeri", "coffee", "plantation", "hill"]
+  },
+  {
+    "id": "gokarna",
+    "name": "Gokarna",
+    "kannada": "ಗೋಕರ್ಣ",
+    "district": "Uttara Kannada",
+    "region": "Coastal Karnataka",
+    "category": "coast",
+    "categoryLabel": "Coast & calm",
+    "image": "/images/gokarna.jpg",
+    "imageAlt": "Waves along Gokarna’s sandy coastline",
+    "tagline": "Let the coast set your clock.",
+    "intro": "Temple bells in the morning, a long beach walk in the evening. Gokarna holds a sacred town and a beautiful stretch of the Arabian Sea in the same gentle rhythm.",
+    "history": "A longstanding pilgrimage town centred on the Mahabaleshwar Temple, Gokarna has a sacred geography woven through its streets and water bodies. Its beaches have brought new visitors, but the town’s religious life remains at its heart.",
+    "coordinates": [14.5479, 74.3188],
+    "season": "October–March",
+    "duration": "2 unhurried days",
+    "status": "Living pilgrimage town & coastline",
+    "statusNote": "Temple customs and beach conditions vary. Sea currents can be dangerous even in fair weather. Follow local lifeguard advice; monsoon weather can restrict coastal activities.",
+    "nearby": [
+      {
+        "name": "Kudle Beach",
+        "note": "A broad bay for sunset walks",
+        "coordinates": [14.529, 74.313]
+      },
+      {
+        "name": "Om Beach",
+        "note": "Twin crescents & rocky headlands",
+        "coordinates": [14.519, 74.323]
+      },
+      {
+        "name": "Mirjan Fort",
+        "note": "Laterite walls near the coast",
+        "coordinates": [14.489, 74.417]
+      }
+    ],
+    "culture": {
+      "title": "A town before a destination",
+      "text": "Dress respectfully around shrines, follow temple entry rules and give rituals their space. Further along the coast, ask local cultural venues about Yakshagana performances."
+    },
+    "food": [
+      {
+        "name": "Neer dose",
+        "description": "Soft rice crepes with coconut chutney."
+      },
+      {
+        "name": "Coastal fish curry",
+        "description": "A local catch with rice; availability varies."
+      },
+      {
+        "name": "Vegetarian meals",
+        "description": "Rice, seasonal vegetables and coastal flavours."
+      }
+    ],
+    "access": "Beach approaches can involve steep paths or sand. Ask for road-accessible viewpoints and check temple access in advance; cliff trails are uneven.",
+    "tip": "Stay a little longer in the old town before heading to the beach.",
+    "care": "Keep beaches litter-free and leave shells, sand and marine life where they belong.",
+    "source": "https://karnatakatourism.org/en/destinations/gokarna/",
+    "aliases": ["beach", "om beach", "kudle", "sea", "coast"]
+  },
+  {
+    "id": "chikkamagaluru",
+    "name": "Chikkamagaluru",
+    "kannada": "ಚಿಕ್ಕಮಗಳೂರು",
+    "district": "Chikkamagaluru",
+    "region": "Malnad & Coorg",
+    "category": "ghats",
+    "categoryLabel": "Hills & forests",
+    "image": "/images/ghats.jpg",
+    "imageAlt": "Misty grass-covered hills of Karnataka’s Western Ghats",
+    "tagline": "Take the road into the clouds.",
+    "intro": "Green folds of the Western Ghats, shade-grown coffee and mornings that ask very little of you. This is a place for looking up from your phone and out across the hills.",
+    "history": "The Baba Budan hills are closely associated with India’s coffee-growing story. Around them, Malnad’s settlements, shrines and farming traditions connect the highlands to generations of life in the Western Ghats.",
+    "coordinates": [13.3161, 75.772],
+    "season": "October–February",
+    "duration": "2–3 days outdoors",
+    "status": "Western Ghats landscape",
+    "statusNote": "Protected forest treks may require permits and guides. Access can change with weather or forest orders. Confirm the specific trail with the Forest Department before travelling.",
+    "nearby": [
+      {
+        "name": "Mullayanagiri",
+        "note": "Karnataka’s highest summit",
+        "coordinates": [13.391, 75.722]
+      },
+      {
+        "name": "Baba Budangiri",
+        "note": "Coffee country & mountain views",
+        "coordinates": [13.419, 75.765]
+      },
+      {
+        "name": "Belur",
+        "note": "Hoysala craftsmanship to the south",
+        "coordinates": [13.163, 75.865]
+      }
+    ],
+    "culture": {
+      "title": "Life beneath the coffee canopy",
+      "text": "An estate walk with a local host offers more than a scenic stop: learn about shade trees, harvest seasons and the work behind each cup. Buy directly from local growers when possible."
+    },
+    "food": [
+      {
+        "name": "Akki rotti",
+        "description": "Rice flatbread with chutney or a seasonal curry."
+      },
+      {
+        "name": "Malnad meals",
+        "description": "Local rice, greens and warming home-style dishes."
+      },
+      {
+        "name": "Fresh filter coffee",
+        "description": "Taste the hills in a cup from a local estate."
+      }
+    ],
+    "access": "Hill routes can be steep and foggy. Estate stays and roadside viewpoints may suit a gentler visit; check parking, steps and toilet facilities directly.",
+    "tip": "Choose one hill route for the day and leave room for the weather.",
+    "care": "Use marked trails, avoid loud music and never leave food for wildlife.",
+    "source": "https://karnatakatourism.org/en/destinations/chikkamagalur/",
+    "aliases": [
+      "chikmagalur",
+      "chikkamagalur",
+      "kudremukh",
+      "mullayanagiri",
+      "mountain",
+      "coffee",
+      "trek"
+    ]
+  },
+  {
+    "id": "mysuru",
+    "name": "Mysuru",
+    "kannada": "ಮೈಸೂರು",
+    "district": "Mysuru",
+    "region": "Mysuru & around",
+    "category": "heritage",
+    "categoryLabel": "Heritage & history",
+    "image": "/images/mysuru.jpg",
+    "imageAlt": "The ornate red domes and arches of Mysuru Palace",
+    "tagline": "Royal streets. Everyday wonders.",
+    "intro": "A palace may bring you here, but a market full of flowers, a crisp dose and the city’s love of craft might be what you remember.",
+    "history": "Mysuru grew as a centre of the Wadiyar kingdom and a patron of music, painting and craft. The present Amba Vilas Palace, designed by Henry Irwin, was built between 1897 and 1912 after a fire destroyed its predecessor.",
+    "coordinates": [12.3051, 76.6551],
+    "season": "October–March",
+    "duration": "2 days of discovery",
+    "status": "Active palace museum & heritage city",
+    "statusNote": "The palace is a managed visitor attraction. Entry arrangements, illumination and cultural events can change, especially during Dasara. Check the official visitor page for your dates.",
+    "nearby": [
+      {
+        "name": "Devaraja Market",
+        "note": "Flowers, produce & everyday city life",
+        "coordinates": [12.313, 76.653]
+      },
+      {
+        "name": "Jaganmohan Palace",
+        "note": "Mysuru’s art & royal heritage",
+        "coordinates": [12.307, 76.65]
+      },
+      {
+        "name": "Srirangapatna",
+        "note": "Island town with layered histories",
+        "coordinates": [12.422, 76.693]
+      }
+    ],
+    "culture": {
+      "title": "Craft, made slowly",
+      "text": "Look for Mysore silk and traditional painting from established artisans and shops. Ask where a piece was made, who made it and how to care for it."
+    },
+    "food": [
+      {
+        "name": "Mysore masala dose",
+        "description": "A crisp dosa with a spicy chutney layer."
+      },
+      {
+        "name": "Mysore pak",
+        "description": "Gram flour, ghee and sugar made into a classic sweet."
+      },
+      {
+        "name": "Filter coffee",
+        "description": "Best enjoyed with a generous breakfast."
+      }
+    ],
+    "access": "Confirm the palace’s current ramp, wheelchair and footwear arrangements directly. City traffic and busy market lanes can require extra planning.",
+    "tip": "Pair a palace visit with an early market walk and a local breakfast.",
+    "care": "Follow photography rules inside heritage buildings and support authentic local craft.",
+    "source": "https://karnatakatourism.org/en/attractions/mysuru-palace/",
+    "aliases": ["mysore", "palace", "dasara", "silk"]
+  },
+  {
+    "id": "belur",
+    "name": "Belur & Halebidu",
+    "kannada": "ಬೇಲೂರು · ಹಳೇಬೀಡು",
+    "district": "Hassan",
+    "region": "Malnad & Coorg",
+    "category": "heritage",
+    "categoryLabel": "Heritage & history",
+    "image": "/images/belur.jpg",
+    "imageAlt": "Intricately carved Hoysala temple architecture in Karnataka",
+    "tagline": "Look closer. Then closer still.",
+    "intro": "A carved dancer, a delicate frieze, a story you almost walked past. The Hoysala temples reward slow eyes and a guide who knows where to look.",
+    "history": "The Channakeshava Temple at Belur was commissioned in 1117. Along with Hoysalesvara at Halebidu and Keshava at Somanathapura, it represents the remarkable 12th- and 13th-century Hoysala tradition of richly sculpted temple design.",
+    "coordinates": [13.1629, 75.8605],
+    "season": "October–March",
+    "duration": "A full, thoughtful day",
+    "status": "UNESCO World Heritage · 2023",
+    "statusNote": "Belur and Halebidu form two parts of the Sacred Ensembles of the Hoysalas. They are protected monuments; worship continues at Belur. Follow site-specific entry and conservation rules.",
+    "nearby": [
+      {
+        "name": "Channakeshava Temple",
+        "note": "Belur’s intricate sculptural ensemble",
+        "coordinates": [13.163, 75.86]
+      },
+      {
+        "name": "Hoysalesvara Temple",
+        "note": "Twin shrines at Halebidu",
+        "coordinates": [13.213, 75.994]
+      },
+      {
+        "name": "Chikkamagaluru",
+        "note": "Coffee country beyond the temples",
+        "coordinates": [13.316, 75.772]
+      }
+    ],
+    "culture": {
+      "title": "Stories in a sculptor’s hand",
+      "text": "Hire a local guide to understand the carved narratives and the details of temple design. This is living heritage as well as architecture; observe worship respectfully."
+    },
+    "food": [
+      {
+        "name": "Akki rotti",
+        "description": "Rice flatbread with local accompaniments."
+      },
+      {
+        "name": "Vegetarian thali",
+        "description": "A simple regional lunch between the two towns."
+      },
+      {
+        "name": "Filter coffee",
+        "description": "A stop on the road towards the coffee hills."
+      }
+    ],
+    "access": "Temple plinths, steps and carved stone surfaces can be difficult to navigate. Ask site staff about the most accessible route before your visit.",
+    "tip": "Give each temple its own time instead of rushing both into an hour.",
+    "care": "Look without tracing carvings with your hands. Even gentle touch can wear stone.",
+    "source": "https://karnatakatourism.org/en/destinations/hassan/",
+    "heritageSource": "https://whc.unesco.org/en/list/1670/",
+    "aliases": ["halebidu", "halebeedu", "hoysala", "hassan", "temple"]
+  },
+  {
+    "id": "pattadakal",
+    "name": "Pattadakal",
+    "kannada": "ಪಟ್ಟದಕಲ್ಲು",
+    "district": "Bagalkote",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Heritage & history",
+    "image": "/images/pattadakal.jpg",
+    "imageAlt": "Stone temple towers at Pattadakal, Karnataka",
+    "tagline": "Where stone found a new language.",
+    "intro": "On the banks of the Malaprabha, temple towers bring different architectural ideas into conversation. Walk slowly through a landscape shaped by Chalukya ambition and artistry.",
+    "history": "Pattadakal’s monuments express the achievement of Chalukya temple builders in the 7th and 8th centuries. Northern and southern architectural forms meet here in a distinctive group of Hindu and Jain monuments.",
+    "coordinates": [15.9485, 75.8164],
+    "season": "October–March",
+    "duration": "Half a day, or longer",
+    "status": "UNESCO World Heritage · 1987",
+    "statusNote": "A protected group of monuments. Check official visitor arrangements for the complex; weather and conservation work can affect individual areas.",
+    "nearby": [
+      {
+        "name": "Badami",
+        "note": "Sandstone caves & a historic lake",
+        "coordinates": [15.9149, 75.6768]
+      },
+      {
+        "name": "Aihole",
+        "note": "Early temple architecture",
+        "coordinates": [16.019, 75.881]
+      }
+    ],
+    "culture": {
+      "title": "Read a skyline with a local guide",
+      "text": "Ask a guide to explain the differences between the temple towers. Combining Pattadakal with Aihole and Badami brings the region’s architectural experiments into focus."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A staple jowar flatbread from northern Karnataka."
+      },
+      {
+        "name": "Ennegayi",
+        "description": "Richly spiced stuffed brinjal, often served with rotti."
+      },
+      {
+        "name": "Shenga chutney",
+        "description": "Peanut chutney powder to complete a regional meal."
+      }
+    ],
+    "access": "The complex includes grass, stone paths and steps. Check available access support and shaded resting places with staff.",
+    "tip": "Visit in the cooler morning and allow time for the river landscape.",
+    "care": "Keep off temple plinths where access is restricted and leave stone fragments untouched.",
+    "source": "https://culture.gov.in/group-monuments-pattadakal",
+    "heritageSource": "https://whc.unesco.org/en/list/239/",
+    "aliases": ["pattadakallu", "chalukya", "aihole", "temple"]
+  },
+  {
+    "id": "badami",
+    "name": "Badami",
+    "kannada": "ಬಾದಾಮಿ",
+    "district": "Bagalkote",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Heritage & history",
+    "image": "/images/badami.jpg",
+    "imageAlt": "Red sandstone cliffs and cave temples at Badami",
+    "tagline": "Red earth. Remarkable beginnings.",
+    "intro": "Sandstone cliffs rise above a still lake. Cave shrines, carved figures and the old town’s lanes make Badami an absorbing introduction to Karnataka’s early temple traditions.",
+    "history": "Known historically as Vatapi, Badami was an important early Chalukya capital. Its rock-cut cave shrines and nearby structural temples preserve different strands of religious and architectural history.",
+    "coordinates": [15.9149, 75.6768],
+    "season": "October–March",
+    "duration": "1–2 days",
+    "status": "Protected monuments & historic town",
+    "statusNote": "The caves are protected archaeological monuments. They are separate from UNESCO-listed Pattadakal. Confirm visiting arrangements locally and respect any closed areas.",
+    "nearby": [
+      {
+        "name": "Agastya Lake",
+        "note": "Waterfront views & temple setting",
+        "coordinates": [15.919, 75.684]
+      },
+      {
+        "name": "Pattadakal",
+        "note": "UNESCO-listed Chalukya temples",
+        "coordinates": [15.9485, 75.8164]
+      },
+      {
+        "name": "Aihole",
+        "note": "A landscape of early temples",
+        "coordinates": [16.019, 75.881]
+      }
+    ],
+    "culture": {
+      "title": "A story across three towns",
+      "text": "Badami, Aihole and Pattadakal are best understood together. Take a local guide, pause in the old town and make time for the people who call this landscape home."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "Jowar rotti with the region’s vegetable dishes."
+      },
+      {
+        "name": "Ennegayi",
+        "description": "Stuffed brinjal in a nutty, spiced sauce."
+      },
+      {
+        "name": "Local seasonal meals",
+        "description": "Ask a family-run eatery what is cooking that day."
+      }
+    ],
+    "access": "Reaching the caves requires climbing many uneven stone steps. Lakeside views offer an alternative; check route conditions and assistance locally.",
+    "tip": "Carry water and start the climb before the day gets hot.",
+    "care": "Never write on sandstone, feed monkeys or leave food near the monuments.",
+    "source": "https://karnatakatourism.org/en/destinations/badami/",
+    "aliases": ["vatapi", "caves", "sandstone", "chalukya"]
+  }
+]

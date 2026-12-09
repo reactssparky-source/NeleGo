@@ -1,0 +1,2173 @@
+[
+  {
+    "id": "aihole",
+    "name": "Aihole",
+    "kannada": "",
+    "district": "Bagalkote",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/aihole.webp",
+    "imageAlt": "Aihole, Karnataka",
+    "tagline": "Early stone temples at Aihole show the variety of forms explored by Chalukya builders.",
+    "intro": "Early stone temples at Aihole show the variety of forms explored by Chalukya builders.",
+    "history": "Early stone temples at Aihole show the variety of forms explored by Chalukya builders. Rock-cut shrines at Badami and the temples of Pattadakal and Aihole trace the development of early Chalukya architecture.",
+    "coordinates": [16.018889, 75.881944],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Aihole",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Pattadakal",
+        "note": "Where stone found a new language.",
+        "coordinates": [15.9485, 75.8164]
+      },
+      {
+        "name": "Badami",
+        "note": "Red earth. Remarkable beginnings.",
+        "coordinates": [15.9149, 75.6768]
+      },
+      {
+        "name": "Mahadeva Temple, Itagi",
+        "note": "A richly carved western Chalukya temple stands in the village of Itagi.",
+        "coordinates": [15.49, 75.995]
+      }
+    ],
+    "culture": {
+      "title": "Around Bagalkote",
+      "text": "Rock-cut shrines at Badami and the temples of Pattadakal and Aihole trace the development of early Chalukya architecture."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://bagalkot.nic.in/en/tourist-place/aihole/",
+    "aliases": [],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "ballari-fort",
+    "name": "Ballari Fort",
+    "kannada": "",
+    "district": "Ballari",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/ballari-fort.webp",
+    "imageAlt": "Ballari Fort, Karnataka",
+    "tagline": "The granite hill above Ballari carries fortifications that follow the contours of the rock.",
+    "intro": "The granite hill above Ballari carries fortifications that follow the contours of the rock.",
+    "history": "The granite hill above Ballari carries fortifications that follow the contours of the rock. Granite hills rise straight out of the city at Ballari Fort, a striking introduction to the eastern plateau.",
+    "coordinates": [15.14842, 76.91058],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Bellary_Fort",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Hampi",
+        "note": "A thousand stories, set in stone.",
+        "coordinates": [15.335, 76.46]
+      },
+      {
+        "name": "Virupaksha Temple, Hampi",
+        "note": "A tall gateway marks this active temple at the western end of Hampi Bazaar.",
+        "coordinates": [15.335167, 76.458722]
+      }
+    ],
+    "culture": {
+      "title": "Around Ballari",
+      "text": "Granite hills rise straight out of the city at Ballari Fort, a striking introduction to the eastern plateau."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://ballari.nic.in/en/tourist-place/bellary-fort-2/",
+    "aliases": ["Bellary Fort"],
+    "types": ["fort", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "belagavi-fort",
+    "name": "Belagavi Fort",
+    "kannada": "",
+    "district": "Belagavi",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/belagavi-fort.webp",
+    "imageAlt": "Belagavi Fort, Karnataka",
+    "tagline": "Walk the old fort precinct in Belagavi and look for the Jain monument known as Kamal Basti.",
+    "intro": "Walk the old fort precinct in Belagavi and look for the Jain monument known as Kamal Basti.",
+    "history": "Walk the old fort precinct in Belagavi and look for the Jain monument known as Kamal Basti. Follow the district from the old fort quarter in Belagavi to the Ghataprabha River at Gokak.",
+    "coordinates": [15.861851, 74.52447],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Belgaum_Fort",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Gokak Falls",
+        "note": "The Ghataprabha drops over a wide sandstone ledge near Gokak.",
+        "coordinates": [16.191667, 74.7765]
+      }
+    ],
+    "culture": {
+      "title": "Around Belagavi",
+      "text": "Follow the district from the old fort quarter in Belagavi to the Ghataprabha River at Gokak."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://belagavi.nic.in/en/tourist-place/belagavi-fort-belagavi/",
+    "aliases": ["Belgaum Fort"],
+    "types": ["fort", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "gokak-falls",
+    "name": "Gokak Falls",
+    "kannada": "",
+    "district": "Belagavi",
+    "region": "North Karnataka",
+    "category": "ghats",
+    "categoryLabel": "Waterfalls",
+    "image": "/images/districts/gokak-falls.webp",
+    "imageAlt": "Gokak Falls, Karnataka",
+    "tagline": "The Ghataprabha drops over a wide sandstone ledge near Gokak.",
+    "intro": "The Ghataprabha drops over a wide sandstone ledge near Gokak.",
+    "history": "The Ghataprabha drops over a wide sandstone ledge near Gokak. Follow the district from the old fort quarter in Belagavi to the Ghataprabha River at Gokak.",
+    "coordinates": [16.191667, 74.7765],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Gokak_Falls",
+    "season": "After the rains, subject to access",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Belagavi Fort",
+        "note": "Walk the old fort precinct in Belagavi and look for the Jain monument known as Kamal Basti.",
+        "coordinates": [15.861851, 74.52447]
+      }
+    ],
+    "culture": {
+      "title": "Around Belagavi",
+      "text": "Follow the district from the old fort quarter in Belagavi to the Ghataprabha River at Gokak."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://belagavi.nic.in/en/tourist-place/gokak-falls-gokak/",
+    "aliases": [],
+    "types": ["waterfall"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "devanahalli-fort",
+    "name": "Devanahalli Fort",
+    "kannada": "",
+    "district": "Bengaluru Rural",
+    "region": "South Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/devanahalli-fort.webp",
+    "imageAlt": "Devanahalli Fort, Karnataka",
+    "tagline": "Stone gateways and bastions still frame the streets of Devanahalli’s old fort town.",
+    "intro": "Stone gateways and bastions still frame the streets of Devanahalli’s old fort town.",
+    "history": "Stone gateways and bastions still frame the streets of Devanahalli’s old fort town. Devanahalli’s fortified town and the granite slopes of Shivagange make distinct trips from the city.",
+    "coordinates": [13.2496, 77.70939],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Devanahalli_Fort",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Nandi Hills",
+        "note": "The Nandi hilltop combines fort remains, gardens and views over the surrounding plain.",
+        "coordinates": [13.37189, 77.68058]
+      },
+      {
+        "name": "Bhoga Nandeeshwara Temple",
+        "note": "At the foot of Nandi Hills, courtyards and carved halls reveal a temple complex expanded over several periods.",
+        "coordinates": [13.3868, 77.698]
+      },
+      {
+        "name": "Bengaluru Palace",
+        "note": "Turrets and a Tudor-inspired facade distinguish this palace in Bengaluru.",
+        "coordinates": [12.998529, 77.592103]
+      }
+    ],
+    "culture": {
+      "title": "Around Bengaluru Rural",
+      "text": "Devanahalli’s fortified town and the granite slopes of Shivagange make distinct trips from the city."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://bangalorerural.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["fort", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "shivagange",
+    "name": "Shivagange",
+    "kannada": "",
+    "district": "Bengaluru Rural",
+    "region": "South Karnataka",
+    "category": "ghats",
+    "categoryLabel": "Hills",
+    "image": "/images/districts/shivagange.webp",
+    "imageAlt": "Shivagange, Karnataka",
+    "tagline": "A granite hill and pilgrimage trail above the plains offer a demanding outdoor visit.",
+    "intro": "A granite hill and pilgrimage trail above the plains offer a demanding outdoor visit.",
+    "history": "A granite hill and pilgrimage trail above the plains offer a demanding outdoor visit. Devanahalli’s fortified town and the granite slopes of Shivagange make distinct trips from the city.",
+    "coordinates": [13.1697, 77.22265],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Shivagange",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Devarayanadurga",
+        "note": "Forested slopes and hill shrines make Devarayanadurga a walking and pilgrimage destination.",
+        "coordinates": [13.375, 77.213]
+      },
+      {
+        "name": "Savandurga",
+        "note": "A prominent granite massif near Magadi rises above forest and reservoir country.",
+        "coordinates": [12.9195, 77.2921]
+      },
+      {
+        "name": "Bengaluru Palace",
+        "note": "Turrets and a Tudor-inspired facade distinguish this palace in Bengaluru.",
+        "coordinates": [12.998529, 77.592103]
+      }
+    ],
+    "culture": {
+      "title": "Around Bengaluru Rural",
+      "text": "Devanahalli’s fortified town and the granite slopes of Shivagange make distinct trips from the city."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://bangalorerural.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["hill-station", "temple"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "savandurga",
+    "name": "Savandurga",
+    "kannada": "",
+    "district": "Bengaluru South",
+    "region": "South Karnataka",
+    "category": "ghats",
+    "categoryLabel": "Hills",
+    "image": "/images/districts/savandurga.webp",
+    "imageAlt": "Savandurga, Karnataka",
+    "tagline": "A prominent granite massif near Magadi rises above forest and reservoir country.",
+    "intro": "A prominent granite massif near Magadi rises above forest and reservoir country.",
+    "history": "A prominent granite massif near Magadi rises above forest and reservoir country. Granite hills around Magadi and the turned-wood craft of Channapatna give this district two very different ways to explore.",
+    "coordinates": [12.9195, 77.2921],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Savandurga",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Shivagange",
+        "note": "A granite hill and pilgrimage trail above the plains offer a demanding outdoor visit.",
+        "coordinates": [13.1697, 77.22265]
+      },
+      {
+        "name": "Channapatna",
+        "note": "Woodturning and lacquer work are a living craft in this town on the Bengaluru–Mysuru corridor.",
+        "coordinates": [12.653, 77.205]
+      },
+      {
+        "name": "Lalbagh Botanical Garden",
+        "note": "Lalbagh brings together a glasshouse, historic planting and an exposed outcrop of ancient rock.",
+        "coordinates": [12.95, 77.59]
+      }
+    ],
+    "culture": {
+      "title": "Around Bengaluru South",
+      "text": "Granite hills around Magadi and the turned-wood craft of Channapatna give this district two very different ways to explore."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://bengalurusouth.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["hill-station"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "channapatna",
+    "name": "Channapatna",
+    "kannada": "",
+    "district": "Bengaluru South",
+    "region": "South Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Heritage",
+    "image": "/images/districts/channapatna.webp",
+    "imageAlt": "Channapatna, Karnataka",
+    "tagline": "Woodturning and lacquer work are a living craft in this town on the Bengaluru–Mysuru corridor.",
+    "intro": "Woodturning and lacquer work are a living craft in this town on the Bengaluru–Mysuru corridor.",
+    "history": "Woodturning and lacquer work are a living craft in this town on the Bengaluru–Mysuru corridor. Granite hills around Magadi and the turned-wood craft of Channapatna give this district two very different ways to explore.",
+    "coordinates": [12.653, 77.205],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Channapatna",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Savandurga",
+        "note": "A prominent granite massif near Magadi rises above forest and reservoir country.",
+        "coordinates": [12.9195, 77.2921]
+      },
+      {
+        "name": "Lalbagh Botanical Garden",
+        "note": "Lalbagh brings together a glasshouse, historic planting and an exposed outcrop of ancient rock.",
+        "coordinates": [12.95, 77.59]
+      },
+      {
+        "name": "Bengaluru Palace",
+        "note": "Turrets and a Tudor-inspired facade distinguish this palace in Bengaluru.",
+        "coordinates": [12.998529, 77.592103]
+      }
+    ],
+    "culture": {
+      "title": "Around Bengaluru South",
+      "text": "Granite hills around Magadi and the turned-wood craft of Channapatna give this district two very different ways to explore."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://bengalurusouth.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["historical", "craft"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "lalbagh-botanical-garden",
+    "name": "Lalbagh Botanical Garden",
+    "kannada": "",
+    "district": "Bengaluru Urban",
+    "region": "South Karnataka",
+    "category": "ghats",
+    "categoryLabel": "Gardens",
+    "image": "/images/districts/lalbagh-botanical-garden.webp",
+    "imageAlt": "Coordinate map for Lalbagh Botanical Garden",
+    "tagline": "Lalbagh brings together a glasshouse, historic planting and an exposed outcrop of ancient rock.",
+    "intro": "Lalbagh brings together a glasshouse, historic planting and an exposed outcrop of ancient rock.",
+    "history": "Lalbagh brings together a glasshouse, historic planting and an exposed outcrop of ancient rock. Bengaluru combines planned gardens, parks and palace grounds with busy markets and neighbourhood eateries.",
+    "coordinates": [12.95, 77.59],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Lal_Bagh",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Bengaluru Palace",
+        "note": "Turrets and a Tudor-inspired facade distinguish this palace in Bengaluru.",
+        "coordinates": [12.998529, 77.592103]
+      },
+      {
+        "name": "Savandurga",
+        "note": "A prominent granite massif near Magadi rises above forest and reservoir country.",
+        "coordinates": [12.9195, 77.2921]
+      },
+      {
+        "name": "Devanahalli Fort",
+        "note": "Stone gateways and bastions still frame the streets of Devanahalli’s old fort town.",
+        "coordinates": [13.2496, 77.70939]
+      }
+    ],
+    "culture": {
+      "title": "Around Bengaluru Urban",
+      "text": "Bengaluru combines planned gardens, parks and palace grounds with busy markets and neighbourhood eateries."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://bengaluruurban.nic.in/en/tourist-places/",
+    "aliases": ["Lal Bagh"],
+    "types": ["garden", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "bengaluru-palace",
+    "name": "Bengaluru Palace",
+    "kannada": "",
+    "district": "Bengaluru Urban",
+    "region": "South Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Palaces",
+    "image": "/images/districts/bengaluru-palace.webp",
+    "imageAlt": "Bengaluru Palace, Karnataka",
+    "tagline": "Turrets and a Tudor-inspired facade distinguish this palace in Bengaluru.",
+    "intro": "Turrets and a Tudor-inspired facade distinguish this palace in Bengaluru.",
+    "history": "Turrets and a Tudor-inspired facade distinguish this palace in Bengaluru. Bengaluru combines planned gardens, parks and palace grounds with busy markets and neighbourhood eateries.",
+    "coordinates": [12.998529, 77.592103],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Bengaluru_Palace",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Lalbagh Botanical Garden",
+        "note": "Lalbagh brings together a glasshouse, historic planting and an exposed outcrop of ancient rock.",
+        "coordinates": [12.95, 77.59]
+      },
+      {
+        "name": "Devanahalli Fort",
+        "note": "Stone gateways and bastions still frame the streets of Devanahalli’s old fort town.",
+        "coordinates": [13.2496, 77.70939]
+      },
+      {
+        "name": "Savandurga",
+        "note": "A prominent granite massif near Magadi rises above forest and reservoir country.",
+        "coordinates": [12.9195, 77.2921]
+      }
+    ],
+    "culture": {
+      "title": "Around Bengaluru Urban",
+      "text": "Bengaluru combines planned gardens, parks and palace grounds with busy markets and neighbourhood eateries."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://bengaluruurban.nic.in/en/tourist-place/bangalore-palace/",
+    "aliases": ["Bangalore Palace"],
+    "types": ["palace", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "bidar-fort",
+    "name": "Bidar Fort",
+    "kannada": "",
+    "district": "Bidar",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/bidar-fort.webp",
+    "imageAlt": "Bidar Fort, Karnataka",
+    "tagline": "The fortified plateau at Bidar preserves gateways, palaces and traces of the Bahmani capital.",
+    "intro": "The fortified plateau at Bidar preserves gateways, palaces and traces of the Bahmani capital.",
+    "history": "The fortified plateau at Bidar preserves gateways, palaces and traces of the Bahmani capital. Bidar’s fortifications and the royal tombs at Ashtur preserve the history of the northern Deccan.",
+    "coordinates": [17.924444, 77.526667],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Bidar_Fort",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [],
+    "culture": {
+      "title": "Around Bidar",
+      "text": "Bidar’s fortifications and the royal tombs at Ashtur preserve the history of the northern Deccan."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://bidar.nic.in/en/tourist-place/bidar-fort/",
+    "aliases": [],
+    "types": ["fort", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "bandipur-national-park",
+    "name": "Bandipur National Park",
+    "kannada": "",
+    "district": "Chamarajanagar",
+    "region": "South Karnataka",
+    "category": "ghats",
+    "categoryLabel": "Wildlife",
+    "image": "/images/districts/bandipur-national-park.webp",
+    "imageAlt": "Bandipur National Park, Karnataka",
+    "tagline": "Bandipur protects a large forest landscape adjoining reserves in Kerala and Tamil Nadu.",
+    "intro": "Bandipur protects a large forest landscape adjoining reserves in Kerala and Tamil Nadu.",
+    "history": "Bandipur protects a large forest landscape adjoining reserves in Kerala and Tamil Nadu. Forests around Bandipur and the Biligirirangan Hills shelter wildlife where the southern hill ranges meet.",
+    "coordinates": [11.661667, 76.627222],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Bandipur_National_Park",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [],
+    "culture": {
+      "title": "Around Chamarajanagar",
+      "text": "Forests around Bandipur and the Biligirirangan Hills shelter wildlife where the southern hill ranges meet."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://chamrajnagar.nic.in/en/tourist-place/bandipur-national-park/",
+    "aliases": [],
+    "types": ["wildlife-sanctuary"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "biligirirangan-hills",
+    "name": "Biligirirangan Hills",
+    "kannada": "",
+    "district": "Chamarajanagar",
+    "region": "South Karnataka",
+    "category": "ghats",
+    "categoryLabel": "Wildlife",
+    "image": "/images/districts/biligirirangan-hills.webp",
+    "imageAlt": "Biligirirangan Hills, Karnataka",
+    "tagline": "The Biligirirangan Hills combine a protected forest landscape with a hilltop pilgrimage site.",
+    "intro": "The Biligirirangan Hills combine a protected forest landscape with a hilltop pilgrimage site.",
+    "history": "The Biligirirangan Hills combine a protected forest landscape with a hilltop pilgrimage site. Forests around Bandipur and the Biligirirangan Hills shelter wildlife where the southern hill ranges meet.",
+    "coordinates": [11.993889, 77.140556],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Biligiriranga_Hills",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Mysuru Palace",
+        "note": "Mysuru’s royal palace overlooks a ceremonial courtyard at the centre of the city.",
+        "coordinates": [12.303889, 76.654444]
+      },
+      {
+        "name": "Mysuru",
+        "note": "Royal streets. Everyday wonders.",
+        "coordinates": [12.3051, 76.6551]
+      }
+    ],
+    "culture": {
+      "title": "Around Chamarajanagar",
+      "text": "Forests around Bandipur and the Biligirirangan Hills shelter wildlife where the southern hill ranges meet."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://chamrajnagar.nic.in/en/tourist-places/",
+    "aliases": ["Biligiriranga Hills"],
+    "types": ["wildlife-sanctuary", "hill-station"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "nandi-hills",
+    "name": "Nandi Hills",
+    "kannada": "",
+    "district": "Chikkaballapur",
+    "region": "South Karnataka",
+    "category": "ghats",
+    "categoryLabel": "Hills",
+    "image": "/images/districts/nandi-hills.webp",
+    "imageAlt": "Nandi Hills, Karnataka",
+    "tagline": "The Nandi hilltop combines fort remains, gardens and views over the surrounding plain.",
+    "intro": "The Nandi hilltop combines fort remains, gardens and views over the surrounding plain.",
+    "history": "The Nandi hilltop combines fort remains, gardens and views over the surrounding plain. The Nandi Hills rise above an older temple landscape around Nandi village.",
+    "coordinates": [13.37189, 77.68058],
+    "coordinateSource": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Bangalore_circle",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Bhoga Nandeeshwara Temple",
+        "note": "At the foot of Nandi Hills, courtyards and carved halls reveal a temple complex expanded over several periods.",
+        "coordinates": [13.3868, 77.698]
+      },
+      {
+        "name": "Devanahalli Fort",
+        "note": "Stone gateways and bastions still frame the streets of Devanahalli’s old fort town.",
+        "coordinates": [13.2496, 77.70939]
+      },
+      {
+        "name": "Bengaluru Palace",
+        "note": "Turrets and a Tudor-inspired facade distinguish this palace in Bengaluru.",
+        "coordinates": [12.998529, 77.592103]
+      }
+    ],
+    "culture": {
+      "title": "Around Chikkaballapur",
+      "text": "The Nandi Hills rise above an older temple landscape around Nandi village."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://chikkaballapur.nic.in/en/tourist-place/nandi-hills/",
+    "aliases": ["Nandi Hills, India"],
+    "types": ["hill-station", "fort"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "bhoga-nandeeshwara-temple",
+    "name": "Bhoga Nandeeshwara Temple",
+    "kannada": "",
+    "district": "Chikkaballapur",
+    "region": "South Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/bhoga-nandeeshwara-temple.webp",
+    "imageAlt": "Bhoga Nandeeshwara Temple, Karnataka",
+    "tagline": "At the foot of Nandi Hills, courtyards and carved halls reveal a temple complex expanded over several periods.",
+    "intro": "At the foot of Nandi Hills, courtyards and carved halls reveal a temple complex expanded over several periods.",
+    "history": "At the foot of Nandi Hills, courtyards and carved halls reveal a temple complex expanded over several periods. The Nandi Hills rise above an older temple landscape around Nandi village.",
+    "coordinates": [13.3868, 77.698],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Bhoganandishwara_Temple",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Nandi Hills",
+        "note": "The Nandi hilltop combines fort remains, gardens and views over the surrounding plain.",
+        "coordinates": [13.37189, 77.68058]
+      },
+      {
+        "name": "Devanahalli Fort",
+        "note": "Stone gateways and bastions still frame the streets of Devanahalli’s old fort town.",
+        "coordinates": [13.2496, 77.70939]
+      },
+      {
+        "name": "Bengaluru Palace",
+        "note": "Turrets and a Tudor-inspired facade distinguish this palace in Bengaluru.",
+        "coordinates": [12.998529, 77.592103]
+      }
+    ],
+    "culture": {
+      "title": "Around Chikkaballapur",
+      "text": "The Nandi Hills rise above an older temple landscape around Nandi village."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://chikkaballapur.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "mullayanagiri",
+    "name": "Mullayanagiri",
+    "kannada": "",
+    "district": "Chikkamagaluru",
+    "region": "Malnad",
+    "category": "ghats",
+    "categoryLabel": "Hills",
+    "image": "/images/districts/mullayanagiri.webp",
+    "imageAlt": "Coordinate map for Mullayanagiri",
+    "tagline": "The Mullayanagiri ridge is a high point of the Baba Budan hill range in the Western Ghats.",
+    "intro": "The Mullayanagiri ridge is a high point of the Baba Budan hill range in the Western Ghats.",
+    "history": "The Mullayanagiri ridge is a high point of the Baba Budan hill range in the Western Ghats. Coffee-growing hill country rises towards Mullayanagiri, with settlements and plantations along the approaches.",
+    "coordinates": [13.390972, 75.721389],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Mullayyanagiri",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Chikkamagaluru",
+        "note": "Take the road into the clouds.",
+        "coordinates": [13.3161, 75.772]
+      },
+      {
+        "name": "Belur & Halebidu",
+        "note": "Look closer. Then closer still.",
+        "coordinates": [13.1629, 75.8605]
+      }
+    ],
+    "culture": {
+      "title": "Around Chikkamagaluru",
+      "text": "Coffee-growing hill country rises towards Mullayanagiri, with settlements and plantations along the approaches."
+    },
+    "food": [
+      {
+        "name": "Akki rotti",
+        "description": "A rice-flour flatbread found on Karnataka breakfast tables."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://chikkamagaluru.nic.in/en/tourist-place/mullayanagiri-hill/",
+    "aliases": ["Mullayyana Giri"],
+    "types": ["hill-station"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "chitradurga-fort",
+    "name": "Chitradurga Fort",
+    "kannada": "",
+    "district": "Chitradurga",
+    "region": "Central Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/chitradurga-fort.webp",
+    "imageAlt": "Chitradurga Fort, Karnataka",
+    "tagline": "Successive fort walls wind through a landscape of immense granite boulders above Chitradurga.",
+    "intro": "Successive fort walls wind through a landscape of immense granite boulders above Chitradurga.",
+    "history": "Successive fort walls wind through a landscape of immense granite boulders above Chitradurga. Granite outcrops shape both Chitradurga Fort and the archaeological landscape of Chandravalli.",
+    "coordinates": [14.2152, 76.3953],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Chitradurga_Fort",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Chandravalli",
+        "note": "Chandravalli is an archaeological landscape set among rocky hills near Chitradurga.",
+        "coordinates": [14.208889, 76.386111]
+      }
+    ],
+    "culture": {
+      "title": "Around Chitradurga",
+      "text": "Granite outcrops shape both Chitradurga Fort and the archaeological landscape of Chandravalli."
+    },
+    "food": [
+      {
+        "name": "Benne dosa",
+        "description": "Ask about the butter dosa associated with Davanagere."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://chitradurga.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["fort", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "chandravalli",
+    "name": "Chandravalli",
+    "kannada": "",
+    "district": "Chitradurga",
+    "region": "Central Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Heritage",
+    "image": "/images/districts/chandravalli.webp",
+    "imageAlt": "Chandravalli, Karnataka",
+    "tagline": "Chandravalli is an archaeological landscape set among rocky hills near Chitradurga.",
+    "intro": "Chandravalli is an archaeological landscape set among rocky hills near Chitradurga.",
+    "history": "Chandravalli is an archaeological landscape set among rocky hills near Chitradurga. Granite outcrops shape both Chitradurga Fort and the archaeological landscape of Chandravalli.",
+    "coordinates": [14.208889, 76.386111],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Chandravalli",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Chitradurga Fort",
+        "note": "Successive fort walls wind through a landscape of immense granite boulders above Chitradurga.",
+        "coordinates": [14.2152, 76.3953]
+      }
+    ],
+    "culture": {
+      "title": "Around Chitradurga",
+      "text": "Granite outcrops shape both Chitradurga Fort and the archaeological landscape of Chandravalli."
+    },
+    "food": [
+      {
+        "name": "Benne dosa",
+        "description": "Ask about the butter dosa associated with Davanagere."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://chitradurga.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "panambur-beach",
+    "name": "Panambur Beach",
+    "kannada": "",
+    "district": "Dakshina Kannada",
+    "region": "Coastal Karnataka",
+    "category": "coast",
+    "categoryLabel": "Beaches",
+    "image": "/images/districts/panambur-beach.webp",
+    "imageAlt": "Panambur Beach, Karnataka",
+    "tagline": "This sandy stretch north of central Mangaluru lies close to the city’s harbour.",
+    "intro": "This sandy stretch north of central Mangaluru lies close to the city’s harbour.",
+    "history": "This sandy stretch north of central Mangaluru lies close to the city’s harbour. Explore Mangaluru’s coastal neighbourhoods and temple precincts, then head for the sand at Panambur.",
+    "coordinates": [12.9373, 74.8042],
+    "coordinateSource": "https://loqah.com/stamps/karnataka/panambur-beach/",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Kadri Manjunath Temple",
+        "note": "A living temple precinct occupies the Kadri hillside in Mangaluru.",
+        "coordinates": [12.885778, 74.855583]
+      },
+      {
+        "name": "Udupi Sri Krishna Matha",
+        "note": "The Krishna Matha sits at the centre of Udupi’s temple and pilgrimage traditions.",
+        "coordinates": [13.332222, 74.746111]
+      },
+      {
+        "name": "Malpe Beach",
+        "note": "A broad sandy beach adjoins the fishing harbour area of Malpe near Udupi.",
+        "coordinates": [13.3615, 74.69908]
+      }
+    ],
+    "culture": {
+      "title": "Around Dakshina Kannada",
+      "text": "Explore Mangaluru’s coastal neighbourhoods and temple precincts, then head for the sand at Panambur."
+    },
+    "food": [
+      {
+        "name": "Neer dosa",
+        "description": "A thin rice crepe from the coastal kitchen."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Check sea conditions with local staff before going into the water.",
+    "care": "Take litter back from the shoreline and leave access clear for fishing communities.",
+    "source": "https://dk.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["beach"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "kadri-manjunath-temple",
+    "name": "Kadri Manjunath Temple",
+    "kannada": "",
+    "district": "Dakshina Kannada",
+    "region": "Coastal Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/kadri-manjunath-temple.webp",
+    "imageAlt": "Kadri Manjunath Temple, Karnataka",
+    "tagline": "A living temple precinct occupies the Kadri hillside in Mangaluru.",
+    "intro": "A living temple precinct occupies the Kadri hillside in Mangaluru.",
+    "history": "A living temple precinct occupies the Kadri hillside in Mangaluru. Explore Mangaluru’s coastal neighbourhoods and temple precincts, then head for the sand at Panambur.",
+    "coordinates": [12.885778, 74.855583],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Kadri_Manjunath_Temple",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Panambur Beach",
+        "note": "This sandy stretch north of central Mangaluru lies close to the city’s harbour.",
+        "coordinates": [12.9373, 74.8042]
+      },
+      {
+        "name": "Udupi Sri Krishna Matha",
+        "note": "The Krishna Matha sits at the centre of Udupi’s temple and pilgrimage traditions.",
+        "coordinates": [13.332222, 74.746111]
+      },
+      {
+        "name": "Malpe Beach",
+        "note": "A broad sandy beach adjoins the fishing harbour area of Malpe near Udupi.",
+        "coordinates": [13.3615, 74.69908]
+      }
+    ],
+    "culture": {
+      "title": "Around Dakshina Kannada",
+      "text": "Explore Mangaluru’s coastal neighbourhoods and temple precincts, then head for the sand at Panambur."
+    },
+    "food": [
+      {
+        "name": "Neer dosa",
+        "description": "A thin rice crepe from the coastal kitchen."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://dk.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "harihareshwara-temple-harihar",
+    "name": "Harihareshwara Temple, Harihar",
+    "kannada": "",
+    "district": "Davanagere",
+    "region": "Central Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/harihareshwara-temple-harihar.webp",
+    "imageAlt": "Harihareshwara Temple, Harihar, Karnataka",
+    "tagline": "A Hoysala-period shrine stands in Harihar beside the Tungabhadra River.",
+    "intro": "A Hoysala-period shrine stands in Harihar beside the Tungabhadra River.",
+    "history": "A Hoysala-period shrine stands in Harihar beside the Tungabhadra River. Harihar’s historic temple on the Tungabhadra is an architectural stop in the plains of central Karnataka.",
+    "coordinates": [14.511667, 75.801944],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Harihareshwara_Temple",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Siddheshvara Temple, Haveri",
+        "note": "A carved western Chalukya temple stands in Haveri’s settled urban landscape.",
+        "coordinates": [14.79056, 75.41083]
+      }
+    ],
+    "culture": {
+      "title": "Around Davanagere",
+      "text": "Harihar’s historic temple on the Tungabhadra is an architectural stop in the plains of central Karnataka."
+    },
+    "food": [
+      {
+        "name": "Benne dosa",
+        "description": "Ask about the butter dosa associated with Davanagere."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://davanagere.nic.in/en/tourist-place/harihareshwara-temple/",
+    "aliases": [],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "chandramouleshwara-temple-unkal",
+    "name": "Chandramouleshwara Temple, Unkal",
+    "kannada": "",
+    "district": "Dharwad",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/chandramouleshwara-temple-unkal.webp",
+    "imageAlt": "Chandramouleshwara Temple, Unkal, Karnataka",
+    "tagline": "Carved stone walls distinguish this historic temple in the Unkal area of Hubballi.",
+    "intro": "Carved stone walls distinguish this historic temple in the Unkal area of Hubballi.",
+    "history": "Carved stone walls distinguish this historic temple in the Unkal area of Hubballi. Hubballi and Dharwad share a musical and trading heritage. Unkal preserves a stone temple close to its lake.",
+    "coordinates": [15.376778, 75.116667],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Chandramauleshwara_Temple%2C_Unkal",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Trikuteshwara Temple",
+        "note": "Gadag’s temple complex preserves finely worked stone pillars and shrines.",
+        "coordinates": [15.424556, 75.626667]
+      },
+      {
+        "name": "Lakkundi",
+        "note": "Lakkundi’s historic settlement is known for carved temples, Jain monuments and stepped wells.",
+        "coordinates": [15.389722, 75.718333]
+      }
+    ],
+    "culture": {
+      "title": "Around Dharwad",
+      "text": "Hubballi and Dharwad share a musical and trading heritage. Unkal preserves a stone temple close to its lake."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://dharwad.nic.in/en/tourist-place/chandramouleshwara-temple/",
+    "aliases": [],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "lakkundi",
+    "name": "Lakkundi",
+    "kannada": "",
+    "district": "Gadag",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/lakkundi.webp",
+    "imageAlt": "Lakkundi, Karnataka",
+    "tagline": "Lakkundi’s historic settlement is known for carved temples, Jain monuments and stepped wells.",
+    "intro": "Lakkundi’s historic settlement is known for carved temples, Jain monuments and stepped wells.",
+    "history": "Lakkundi’s historic settlement is known for carved temples, Jain monuments and stepped wells. The stone temples of Gadag and nearby Lakkundi reward a closer look at carved doorways and stepped wells.",
+    "coordinates": [15.389722, 75.718333],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Lakkundi",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Trikuteshwara Temple",
+        "note": "Gadag’s temple complex preserves finely worked stone pillars and shrines.",
+        "coordinates": [15.424556, 75.626667]
+      },
+      {
+        "name": "Mahadeva Temple, Itagi",
+        "note": "A richly carved western Chalukya temple stands in the village of Itagi.",
+        "coordinates": [15.49, 75.995]
+      },
+      {
+        "name": "Badami",
+        "note": "Red earth. Remarkable beginnings.",
+        "coordinates": [15.9149, 75.6768]
+      }
+    ],
+    "culture": {
+      "title": "Around Gadag",
+      "text": "The stone temples of Gadag and nearby Lakkundi reward a closer look at carved doorways and stepped wells."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://gadag.nic.in/en/tourist-place/lakkundi/",
+    "aliases": [],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "trikuteshwara-temple",
+    "name": "Trikuteshwara Temple",
+    "kannada": "",
+    "district": "Gadag",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/trikuteshwara-temple.webp",
+    "imageAlt": "Trikuteshwara Temple, Karnataka",
+    "tagline": "Gadag’s temple complex preserves finely worked stone pillars and shrines.",
+    "intro": "Gadag’s temple complex preserves finely worked stone pillars and shrines.",
+    "history": "Gadag’s temple complex preserves finely worked stone pillars and shrines. The stone temples of Gadag and nearby Lakkundi reward a closer look at carved doorways and stepped wells.",
+    "coordinates": [15.424556, 75.626667],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Trikuteshwara_Temple%2C_Gadag",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Lakkundi",
+        "note": "Lakkundi’s historic settlement is known for carved temples, Jain monuments and stepped wells.",
+        "coordinates": [15.389722, 75.718333]
+      },
+      {
+        "name": "Mahadeva Temple, Itagi",
+        "note": "A richly carved western Chalukya temple stands in the village of Itagi.",
+        "coordinates": [15.49, 75.995]
+      },
+      {
+        "name": "Badami",
+        "note": "Red earth. Remarkable beginnings.",
+        "coordinates": [15.9149, 75.6768]
+      }
+    ],
+    "culture": {
+      "title": "Around Gadag",
+      "text": "The stone temples of Gadag and nearby Lakkundi reward a closer look at carved doorways and stepped wells."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://gadag.nic.in/en/tourist-place/trikuteshwar-temple-gadag/",
+    "aliases": ["Trikuteshwara Temple, Gadag"],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "shravanabelagola",
+    "name": "Shravanabelagola",
+    "kannada": "",
+    "district": "Hassan",
+    "region": "South Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/shravanabelagola.webp",
+    "imageAlt": "Shravanabelagola, Karnataka",
+    "tagline": "The hilltop Bahubali statue overlooks the tank and settlement of this Jain pilgrimage centre.",
+    "intro": "The hilltop Bahubali statue overlooks the tank and settlement of this Jain pilgrimage centre.",
+    "history": "The hilltop Bahubali statue overlooks the tank and settlement of this Jain pilgrimage centre. Hoysala temple towns and the Jain pilgrimage landscape of Shravanabelagola sit within the same district.",
+    "coordinates": [12.859, 76.489],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Shravanabelagola",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Ranganathittu Bird Sanctuary",
+        "note": "River islets near Srirangapatna provide nesting habitat for waterbirds.",
+        "coordinates": [12.4, 76.65]
+      },
+      {
+        "name": "Srirangapatna",
+        "note": "An island of the Kaveri holds an active Ranganathaswamy shrine and the remains of a fortified capital.",
+        "coordinates": [12.414, 76.704]
+      },
+      {
+        "name": "Mysuru",
+        "note": "Royal streets. Everyday wonders.",
+        "coordinates": [12.3051, 76.6551]
+      }
+    ],
+    "culture": {
+      "title": "Around Hassan",
+      "text": "Hoysala temple towns and the Jain pilgrimage landscape of Shravanabelagola sit within the same district."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://hassan.nic.in/en/tourist-place/shravanabelgola/",
+    "aliases": [],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "siddheshvara-temple-haveri",
+    "name": "Siddheshvara Temple, Haveri",
+    "kannada": "",
+    "district": "Haveri",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/siddheshvara-temple-haveri.webp",
+    "imageAlt": "Coordinate map for Siddheshvara Temple, Haveri",
+    "tagline": "A carved western Chalukya temple stands in Haveri’s settled urban landscape.",
+    "intro": "A carved western Chalukya temple stands in Haveri’s settled urban landscape.",
+    "history": "A carved western Chalukya temple stands in Haveri’s settled urban landscape. Haveri’s Siddheshvara temple is a starting point for looking at the architecture of the western Chalukyas.",
+    "coordinates": [14.79056, 75.41083],
+    "coordinateSource": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Dharwad_district",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Harihareshwara Temple, Harihar",
+        "note": "A Hoysala-period shrine stands in Harihar beside the Tungabhadra River.",
+        "coordinates": [14.511667, 75.801944]
+      }
+    ],
+    "culture": {
+      "title": "Around Haveri",
+      "text": "Haveri’s Siddheshvara temple is a starting point for looking at the architecture of the western Chalukyas."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://haveri.nic.in/en/tourist-place/siddhesvara-temple/",
+    "aliases": ["Siddhesvara Temple, Haveri"],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "kalaburagi-fort",
+    "name": "Kalaburagi Fort",
+    "kannada": "",
+    "district": "Kalaburagi",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/kalaburagi-fort.webp",
+    "imageAlt": "Kalaburagi Fort, Karnataka",
+    "tagline": "The Bahmani fort precinct contains ramparts and a large congregational mosque.",
+    "intro": "The Bahmani fort precinct contains ramparts and a large congregational mosque.",
+    "history": "The Bahmani fort precinct contains ramparts and a large congregational mosque. Kalaburagi brings together a fortified Bahmani capital and continuing Sufi pilgrimage traditions.",
+    "coordinates": [17.3405, 76.8311],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Gulbarga_Fort",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [],
+    "culture": {
+      "title": "Around Kalaburagi",
+      "text": "Kalaburagi brings together a fortified Bahmani capital and continuing Sufi pilgrimage traditions."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://kalaburagi.nic.in/en/tourist-place/gulbarga-fort/",
+    "aliases": ["Gulbarga Fort"],
+    "types": ["fort", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "abbey-falls",
+    "name": "Abbey Falls",
+    "kannada": "",
+    "district": "Kodagu",
+    "region": "Malnad",
+    "category": "ghats",
+    "categoryLabel": "Waterfalls",
+    "image": "/images/districts/abbey-falls.webp",
+    "imageAlt": "Abbey Falls, Karnataka",
+    "tagline": "Water tumbles over a rocky ledge in plantation country outside Madikeri.",
+    "intro": "Water tumbles over a rocky ledge in plantation country outside Madikeri.",
+    "history": "Water tumbles over a rocky ledge in plantation country outside Madikeri. Around Madikeri, coffee estates, waterfalls and Kodava kitchens are part of the same hill-country journey.",
+    "coordinates": [12.459205, 75.719668],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Abbey_Falls",
+    "season": "After the rains, subject to access",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Coorg",
+        "note": "Coffee mornings. Nowhere to hurry.",
+        "coordinates": [12.4244, 75.7382]
+      }
+    ],
+    "culture": {
+      "title": "Around Kodagu",
+      "text": "Around Madikeri, coffee estates, waterfalls and Kodava kitchens are part of the same hill-country journey."
+    },
+    "food": [
+      {
+        "name": "Akki rotti",
+        "description": "A rice-flour flatbread found on Karnataka breakfast tables."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://kodagu.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["waterfall"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "kolaramma-temple",
+    "name": "Kolaramma Temple",
+    "kannada": "",
+    "district": "Kolar",
+    "region": "South Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/kolaramma-temple.webp",
+    "imageAlt": "Kolaramma Temple, Karnataka",
+    "tagline": "This historic shrine to Kolaramma is part of the old temple quarter in Kolar.",
+    "intro": "This historic shrine to Kolaramma is part of the old temple quarter in Kolar.",
+    "history": "This historic shrine to Kolaramma is part of the old temple quarter in Kolar. Temple precincts and granite landscapes give Kolar several stops east of Bengaluru.",
+    "coordinates": [13.138428, 78.138668],
+    "coordinateSource": "https://www.wikidata.org/wiki/Q6427067",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Devanahalli Fort",
+        "note": "Stone gateways and bastions still frame the streets of Devanahalli’s old fort town.",
+        "coordinates": [13.2496, 77.70939]
+      },
+      {
+        "name": "Bhoga Nandeeshwara Temple",
+        "note": "At the foot of Nandi Hills, courtyards and carved halls reveal a temple complex expanded over several periods.",
+        "coordinates": [13.3868, 77.698]
+      },
+      {
+        "name": "Nandi Hills",
+        "note": "The Nandi hilltop combines fort remains, gardens and views over the surrounding plain.",
+        "coordinates": [13.37189, 77.68058]
+      }
+    ],
+    "culture": {
+      "title": "Around Kolar",
+      "text": "Temple precincts and granite landscapes give Kolar several stops east of Bengaluru."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://kolar.nic.in/en/tourist-places/",
+    "aliases": ["Kolaramma"],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "mahadeva-temple-itagi",
+    "name": "Mahadeva Temple, Itagi",
+    "kannada": "",
+    "district": "Koppal",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/mahadeva-temple-itagi.webp",
+    "imageAlt": "Mahadeva Temple, Itagi, Karnataka",
+    "tagline": "A richly carved western Chalukya temple stands in the village of Itagi.",
+    "intro": "A richly carved western Chalukya temple stands in the village of Itagi.",
+    "history": "A richly carved western Chalukya temple stands in the village of Itagi. Itagi’s Mahadeva Temple and the Tungabhadra landscape reveal different parts of the district’s medieval past.",
+    "coordinates": [15.49, 75.995],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Mahadeva_Temple%2C_Itagi",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Lakkundi",
+        "note": "Lakkundi’s historic settlement is known for carved temples, Jain monuments and stepped wells.",
+        "coordinates": [15.389722, 75.718333]
+      },
+      {
+        "name": "Trikuteshwara Temple",
+        "note": "Gadag’s temple complex preserves finely worked stone pillars and shrines.",
+        "coordinates": [15.424556, 75.626667]
+      },
+      {
+        "name": "Virupaksha Temple, Hampi",
+        "note": "A tall gateway marks this active temple at the western end of Hampi Bazaar.",
+        "coordinates": [15.335167, 76.458722]
+      }
+    ],
+    "culture": {
+      "title": "Around Koppal",
+      "text": "Itagi’s Mahadeva Temple and the Tungabhadra landscape reveal different parts of the district’s medieval past."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://koppal.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "srirangapatna",
+    "name": "Srirangapatna",
+    "kannada": "",
+    "district": "Mandya",
+    "region": "South Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/srirangapatna.webp",
+    "imageAlt": "Srirangapatna, Karnataka",
+    "tagline": "An island of the Kaveri holds an active Ranganathaswamy shrine and the remains of a fortified capital.",
+    "intro": "An island of the Kaveri holds an active Ranganathaswamy shrine and the remains of a fortified capital.",
+    "history": "An island of the Kaveri holds an active Ranganathaswamy shrine and the remains of a fortified capital. The Kaveri shapes the island town of Srirangapatna and the bird habitat at nearby Ranganathittu.",
+    "coordinates": [12.414, 76.704],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Srirangapatna",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Ranganathittu Bird Sanctuary",
+        "note": "River islets near Srirangapatna provide nesting habitat for waterbirds.",
+        "coordinates": [12.4, 76.65]
+      },
+      {
+        "name": "Mysuru",
+        "note": "Royal streets. Everyday wonders.",
+        "coordinates": [12.3051, 76.6551]
+      },
+      {
+        "name": "Mysuru Palace",
+        "note": "Mysuru’s royal palace overlooks a ceremonial courtyard at the centre of the city.",
+        "coordinates": [12.303889, 76.654444]
+      }
+    ],
+    "culture": {
+      "title": "Around Mandya",
+      "text": "The Kaveri shapes the island town of Srirangapatna and the bird habitat at nearby Ranganathittu."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://mandya.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["fort", "temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "ranganathittu-bird-sanctuary",
+    "name": "Ranganathittu Bird Sanctuary",
+    "kannada": "",
+    "district": "Mandya",
+    "region": "South Karnataka",
+    "category": "ghats",
+    "categoryLabel": "Wildlife",
+    "image": "/images/districts/ranganathittu-bird-sanctuary.webp",
+    "imageAlt": "Ranganathittu Bird Sanctuary, Karnataka",
+    "tagline": "River islets near Srirangapatna provide nesting habitat for waterbirds.",
+    "intro": "River islets near Srirangapatna provide nesting habitat for waterbirds.",
+    "history": "River islets near Srirangapatna provide nesting habitat for waterbirds. The Kaveri shapes the island town of Srirangapatna and the bird habitat at nearby Ranganathittu.",
+    "coordinates": [12.4, 76.65],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Ranganathittu_Bird_Sanctuary",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Srirangapatna",
+        "note": "An island of the Kaveri holds an active Ranganathaswamy shrine and the remains of a fortified capital.",
+        "coordinates": [12.414, 76.704]
+      },
+      {
+        "name": "Mysuru",
+        "note": "Royal streets. Everyday wonders.",
+        "coordinates": [12.3051, 76.6551]
+      },
+      {
+        "name": "Mysuru Palace",
+        "note": "Mysuru’s royal palace overlooks a ceremonial courtyard at the centre of the city.",
+        "coordinates": [12.303889, 76.654444]
+      }
+    ],
+    "culture": {
+      "title": "Around Mandya",
+      "text": "The Kaveri shapes the island town of Srirangapatna and the bird habitat at nearby Ranganathittu."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://mandya.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["wildlife-sanctuary"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "mysuru-palace",
+    "name": "Mysuru Palace",
+    "kannada": "",
+    "district": "Mysuru",
+    "region": "South Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Palaces",
+    "image": "/images/districts/mysuru-palace.webp",
+    "imageAlt": "Coordinate map for Mysuru Palace",
+    "tagline": "Mysuru’s royal palace overlooks a ceremonial courtyard at the centre of the city.",
+    "intro": "Mysuru’s royal palace overlooks a ceremonial courtyard at the centre of the city.",
+    "history": "Mysuru’s royal palace overlooks a ceremonial courtyard at the centre of the city. Mysuru’s palace, craft workshops and markets make the city a base for exploring the southern plateau.",
+    "coordinates": [12.303889, 76.654444],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Mysore_Palace",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Ranganathittu Bird Sanctuary",
+        "note": "River islets near Srirangapatna provide nesting habitat for waterbirds.",
+        "coordinates": [12.4, 76.65]
+      },
+      {
+        "name": "Srirangapatna",
+        "note": "An island of the Kaveri holds an active Ranganathaswamy shrine and the remains of a fortified capital.",
+        "coordinates": [12.414, 76.704]
+      },
+      {
+        "name": "Biligirirangan Hills",
+        "note": "The Biligirirangan Hills combine a protected forest landscape with a hilltop pilgrimage site.",
+        "coordinates": [11.993889, 77.140556]
+      }
+    ],
+    "culture": {
+      "title": "Around Mysuru",
+      "text": "Mysuru’s palace, craft workshops and markets make the city a base for exploring the southern plateau."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://mysore.nic.in/en/tourist-place/mysuru-palace/",
+    "aliases": ["Mysore Palace"],
+    "types": ["palace", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "raichur-fort",
+    "name": "Raichur Fort",
+    "kannada": "",
+    "district": "Raichur",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/raichur-fort.webp",
+    "imageAlt": "Raichur Fort, Karnataka",
+    "tagline": "Stone ramparts and inscriptions mark the hill fort above the old city of Raichur.",
+    "intro": "Stone ramparts and inscriptions mark the hill fort above the old city of Raichur.",
+    "history": "Stone ramparts and inscriptions mark the hill fort above the old city of Raichur. Raichur’s hill fort overlooks a city in the fertile tract between the Krishna and Tungabhadra rivers.",
+    "coordinates": [16.2, 77.37],
+    "coordinateSource": "https://www.wikidata.org/wiki/Q15271340",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [],
+    "culture": {
+      "title": "Around Raichur",
+      "text": "Raichur’s hill fort overlooks a city in the fertile tract between the Krishna and Tungabhadra rivers."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://raichur.nic.in/en/tourist-place/raichur-fort/",
+    "aliases": [],
+    "types": ["fort", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "jog-falls",
+    "name": "Jog Falls",
+    "kannada": "",
+    "district": "Shivamogga",
+    "region": "Malnad",
+    "category": "ghats",
+    "categoryLabel": "Waterfalls",
+    "image": "/images/districts/jog-falls.webp",
+    "imageAlt": "Jog Falls, Karnataka",
+    "tagline": "The Sharavathi plunges over a tall cliff at Jog. Flow changes with rain and reservoir operations.",
+    "intro": "The Sharavathi plunges over a tall cliff at Jog. Flow changes with rain and reservoir operations.",
+    "history": "The Sharavathi plunges over a tall cliff at Jog. Flow changes with rain and reservoir operations. The Sharavathi and its drop at Jog Falls mark the transition from the plateau into the Western Ghats.",
+    "coordinates": [14.23, 74.812778],
+    "coordinateSource": "https://www.wikidata.org/wiki/Q672241",
+    "season": "After the rains, subject to access",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Mirjan Fort",
+        "note": "Laterite walls, gateways and a moat form this low fort near the Aghanashini River.",
+        "coordinates": [14.4888, 74.4175]
+      },
+      {
+        "name": "Gokarna",
+        "note": "Let the coast set your clock.",
+        "coordinates": [14.5479, 74.3188]
+      }
+    ],
+    "culture": {
+      "title": "Around Shivamogga",
+      "text": "The Sharavathi and its drop at Jog Falls mark the transition from the plateau into the Western Ghats."
+    },
+    "food": [
+      {
+        "name": "Akki rotti",
+        "description": "A rice-flour flatbread found on Karnataka breakfast tables."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://shivamogga.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["waterfall"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "madhugiri-fort",
+    "name": "Madhugiri Fort",
+    "kannada": "",
+    "district": "Tumakuru",
+    "region": "South Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/madhugiri-fort.webp",
+    "imageAlt": "Madhugiri Fort, Karnataka",
+    "tagline": "Fort gateways are arranged along the steep granite hill that dominates Madhugiri town.",
+    "intro": "Fort gateways are arranged along the steep granite hill that dominates Madhugiri town.",
+    "history": "Fort gateways are arranged along the steep granite hill that dominates Madhugiri town. Granite hills and fortifications around Madhugiri and Devarayanadurga characterise this district.",
+    "coordinates": [13.66, 77.21],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Madhugiri",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Devarayanadurga",
+        "note": "Forested slopes and hill shrines make Devarayanadurga a walking and pilgrimage destination.",
+        "coordinates": [13.375, 77.213]
+      },
+      {
+        "name": "Shivagange",
+        "note": "A granite hill and pilgrimage trail above the plains offer a demanding outdoor visit.",
+        "coordinates": [13.1697, 77.22265]
+      },
+      {
+        "name": "Nandi Hills",
+        "note": "The Nandi hilltop combines fort remains, gardens and views over the surrounding plain.",
+        "coordinates": [13.37189, 77.68058]
+      }
+    ],
+    "culture": {
+      "title": "Around Tumakuru",
+      "text": "Granite hills and fortifications around Madhugiri and Devarayanadurga characterise this district."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://tumkur.nic.in/en/tourist-place/madhugiri-fort/",
+    "aliases": ["Madhugiri"],
+    "types": ["fort", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "devarayanadurga",
+    "name": "Devarayanadurga",
+    "kannada": "",
+    "district": "Tumakuru",
+    "region": "South Karnataka",
+    "category": "ghats",
+    "categoryLabel": "Hills",
+    "image": "/images/districts/devarayanadurga.webp",
+    "imageAlt": "Devarayanadurga, Karnataka",
+    "tagline": "Forested slopes and hill shrines make Devarayanadurga a walking and pilgrimage destination.",
+    "intro": "Forested slopes and hill shrines make Devarayanadurga a walking and pilgrimage destination.",
+    "history": "Forested slopes and hill shrines make Devarayanadurga a walking and pilgrimage destination. Granite hills and fortifications around Madhugiri and Devarayanadurga characterise this district.",
+    "coordinates": [13.375, 77.213],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Devarayanadurga",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Shivagange",
+        "note": "A granite hill and pilgrimage trail above the plains offer a demanding outdoor visit.",
+        "coordinates": [13.1697, 77.22265]
+      },
+      {
+        "name": "Madhugiri Fort",
+        "note": "Fort gateways are arranged along the steep granite hill that dominates Madhugiri town.",
+        "coordinates": [13.66, 77.21]
+      },
+      {
+        "name": "Nandi Hills",
+        "note": "The Nandi hilltop combines fort remains, gardens and views over the surrounding plain.",
+        "coordinates": [13.37189, 77.68058]
+      }
+    ],
+    "culture": {
+      "title": "Around Tumakuru",
+      "text": "Granite hills and fortifications around Madhugiri and Devarayanadurga characterise this district."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Confirm the approach and any permit requirements before setting off.",
+    "care": "Stay on authorised paths and leave plants, rocks and wildlife undisturbed.",
+    "source": "https://tumkur.nic.in/en/tourist-place/devarayana-durga/",
+    "aliases": [],
+    "types": ["hill-station", "temple"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "malpe-beach",
+    "name": "Malpe Beach",
+    "kannada": "",
+    "district": "Udupi",
+    "region": "Coastal Karnataka",
+    "category": "coast",
+    "categoryLabel": "Beaches",
+    "image": "/images/districts/malpe-beach.webp",
+    "imageAlt": "Malpe Beach, Karnataka",
+    "tagline": "A broad sandy beach adjoins the fishing harbour area of Malpe near Udupi.",
+    "intro": "A broad sandy beach adjoins the fishing harbour area of Malpe near Udupi.",
+    "history": "A broad sandy beach adjoins the fishing harbour area of Malpe near Udupi. Udupi’s Krishna Matha and the coast at Malpe connect pilgrimage, local kitchens and fishing communities.",
+    "coordinates": [13.3615, 74.69908],
+    "coordinateSource": "https://www.openstreetmap.org/way/173018193",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Udupi Sri Krishna Matha",
+        "note": "The Krishna Matha sits at the centre of Udupi’s temple and pilgrimage traditions.",
+        "coordinates": [13.332222, 74.746111]
+      },
+      {
+        "name": "Panambur Beach",
+        "note": "This sandy stretch north of central Mangaluru lies close to the city’s harbour.",
+        "coordinates": [12.9373, 74.8042]
+      },
+      {
+        "name": "Kadri Manjunath Temple",
+        "note": "A living temple precinct occupies the Kadri hillside in Mangaluru.",
+        "coordinates": [12.885778, 74.855583]
+      }
+    ],
+    "culture": {
+      "title": "Around Udupi",
+      "text": "Udupi’s Krishna Matha and the coast at Malpe connect pilgrimage, local kitchens and fishing communities."
+    },
+    "food": [
+      {
+        "name": "Neer dosa",
+        "description": "A thin rice crepe from the coastal kitchen."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Check sea conditions with local staff before going into the water.",
+    "care": "Take litter back from the shoreline and leave access clear for fishing communities.",
+    "source": "https://udupi.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["beach"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "udupi-sri-krishna-matha",
+    "name": "Udupi Sri Krishna Matha",
+    "kannada": "",
+    "district": "Udupi",
+    "region": "Coastal Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/udupi-sri-krishna-matha.webp",
+    "imageAlt": "Udupi Sri Krishna Matha, Karnataka",
+    "tagline": "The Krishna Matha sits at the centre of Udupi’s temple and pilgrimage traditions.",
+    "intro": "The Krishna Matha sits at the centre of Udupi’s temple and pilgrimage traditions.",
+    "history": "The Krishna Matha sits at the centre of Udupi’s temple and pilgrimage traditions. Udupi’s Krishna Matha and the coast at Malpe connect pilgrimage, local kitchens and fishing communities.",
+    "coordinates": [13.332222, 74.746111],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Udupi_Sri_Krishna_Matha",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Malpe Beach",
+        "note": "A broad sandy beach adjoins the fishing harbour area of Malpe near Udupi.",
+        "coordinates": [13.3615, 74.69908]
+      },
+      {
+        "name": "Panambur Beach",
+        "note": "This sandy stretch north of central Mangaluru lies close to the city’s harbour.",
+        "coordinates": [12.9373, 74.8042]
+      },
+      {
+        "name": "Kadri Manjunath Temple",
+        "note": "A living temple precinct occupies the Kadri hillside in Mangaluru.",
+        "coordinates": [12.885778, 74.855583]
+      }
+    ],
+    "culture": {
+      "title": "Around Udupi",
+      "text": "Udupi’s Krishna Matha and the coast at Malpe connect pilgrimage, local kitchens and fishing communities."
+    },
+    "food": [
+      {
+        "name": "Neer dosa",
+        "description": "A thin rice crepe from the coastal kitchen."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://udupi.nic.in/en/tourist-place/sri-krishna-matt/",
+    "aliases": [],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "mirjan-fort",
+    "name": "Mirjan Fort",
+    "kannada": "",
+    "district": "Uttara Kannada",
+    "region": "Coastal Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/mirjan-fort.webp",
+    "imageAlt": "Mirjan Fort, Karnataka",
+    "tagline": "Laterite walls, gateways and a moat form this low fort near the Aghanashini River.",
+    "intro": "Laterite walls, gateways and a moat form this low fort near the Aghanashini River.",
+    "history": "Laterite walls, gateways and a moat form this low fort near the Aghanashini River. Gokarna’s coast and Mirjan’s laterite fort sit between the Arabian Sea and the forested hills inland.",
+    "coordinates": [14.4888, 74.4175],
+    "coordinateSource": "https://www.wikidata.org/wiki/Q6873592",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Gokarna",
+        "note": "Let the coast set your clock.",
+        "coordinates": [14.5479, 74.3188]
+      },
+      {
+        "name": "Jog Falls",
+        "note": "The Sharavathi plunges over a tall cliff at Jog. Flow changes with rain and reservoir operations.",
+        "coordinates": [14.23, 74.812778]
+      }
+    ],
+    "culture": {
+      "title": "Around Uttara Kannada",
+      "text": "Gokarna’s coast and Mirjan’s laterite fort sit between the Arabian Sea and the forested hills inland."
+    },
+    "food": [
+      {
+        "name": "Neer dosa",
+        "description": "A thin rice crepe from the coastal kitchen."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://uttarakannada.nic.in/en/tourist-place/mirjan-fort-kumta/",
+    "aliases": [],
+    "types": ["fort", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "virupaksha-temple-hampi",
+    "name": "Virupaksha Temple, Hampi",
+    "kannada": "",
+    "district": "Vijayanagara",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/virupaksha-temple-hampi.webp",
+    "imageAlt": "Virupaksha Temple, Hampi, Karnataka",
+    "tagline": "A tall gateway marks this active temple at the western end of Hampi Bazaar.",
+    "intro": "A tall gateway marks this active temple at the western end of Hampi Bazaar.",
+    "history": "A tall gateway marks this active temple at the western end of Hampi Bazaar. Around Hampi, the Tungabhadra passes living shrines and the remains of the Vijayanagara capital.",
+    "coordinates": [15.335167, 76.458722],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Virupaksha_Temple%2C_Hampi",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Mahadeva Temple, Itagi",
+        "note": "A richly carved western Chalukya temple stands in the village of Itagi.",
+        "coordinates": [15.49, 75.995]
+      },
+      {
+        "name": "Ballari Fort",
+        "note": "The granite hill above Ballari carries fortifications that follow the contours of the rock.",
+        "coordinates": [15.14842, 76.91058]
+      }
+    ],
+    "culture": {
+      "title": "Around Vijayanagara",
+      "text": "Around Hampi, the Tungabhadra passes living shrines and the remains of the Vijayanagara capital."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://vijayanagara.nic.in/en/tourist-place/virupaksha-temple/",
+    "aliases": [],
+    "types": ["temple", "historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "gol-gumbaz",
+    "name": "Gol Gumbaz",
+    "kannada": "",
+    "district": "Vijayapura",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Heritage",
+    "image": "/images/districts/gol-gumbaz.webp",
+    "imageAlt": "Gol Gumbaz, Karnataka",
+    "tagline": "A great dome covers the mausoleum of Muhammad Adil Shah in Vijayapura.",
+    "intro": "A great dome covers the mausoleum of Muhammad Adil Shah in Vijayapura.",
+    "history": "A great dome covers the mausoleum of Muhammad Adil Shah in Vijayapura. Domes, mausoleums and gardens in Vijayapura record the architectural ambitions of the Adil Shahi court.",
+    "coordinates": [16.830031, 75.736097],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Gol_Gumbaz",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Ibrahim Rauza",
+        "note": "A mausoleum and mosque face one another across the garden precinct of the Ibrahim Rauza.",
+        "coordinates": [16.826944, 75.701944]
+      }
+    ],
+    "culture": {
+      "title": "Around Vijayapura",
+      "text": "Domes, mausoleums and gardens in Vijayapura record the architectural ambitions of the Adil Shahi court."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://vijayapura.nic.in/en/tourist-place/gol-gumbaz/",
+    "aliases": [],
+    "types": ["historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "ibrahim-rauza",
+    "name": "Ibrahim Rauza",
+    "kannada": "",
+    "district": "Vijayapura",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Heritage",
+    "image": "/images/districts/ibrahim-rauza.webp",
+    "imageAlt": "Ibrahim Rauza, Karnataka",
+    "tagline": "A mausoleum and mosque face one another across the garden precinct of the Ibrahim Rauza.",
+    "intro": "A mausoleum and mosque face one another across the garden precinct of the Ibrahim Rauza.",
+    "history": "A mausoleum and mosque face one another across the garden precinct of the Ibrahim Rauza. Domes, mausoleums and gardens in Vijayapura record the architectural ambitions of the Adil Shahi court.",
+    "coordinates": [16.826944, 75.701944],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Ibrahim_Rauza",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [
+      {
+        "name": "Gol Gumbaz",
+        "note": "A great dome covers the mausoleum of Muhammad Adil Shah in Vijayapura.",
+        "coordinates": [16.830031, 75.736097]
+      }
+    ],
+    "culture": {
+      "title": "Around Vijayapura",
+      "text": "Domes, mausoleums and gardens in Vijayapura record the architectural ambitions of the Adil Shahi court."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://vijayapura.nic.in/en/tourist-place/ibrahim-rouza/",
+    "aliases": [],
+    "types": ["historical"],
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "yadgir-fort",
+    "name": "Yadgir Fort",
+    "kannada": "",
+    "district": "Yadgir",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/yadgir-fort.webp",
+    "imageAlt": "Coordinate map for Yadgir Fort",
+    "tagline": "Defensive walls follow a granite hill overlooking Yadgir town.",
+    "intro": "Defensive walls follow a granite hill overlooking Yadgir town.",
+    "history": "Defensive walls follow a granite hill overlooking Yadgir town. A hill fort looks over Yadgir town near the Bhima River in northern Karnataka.",
+    "coordinates": [16.758604, 77.137756],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Yadgir_Fort",
+    "season": "Cooler months, October–February",
+    "duration": "A flexible sightseeing stop",
+    "status": "Listed in the district guide",
+    "statusNote": "This is a guide entry. Check the district or site operator for current access, hours and closures.",
+    "nearby": [],
+    "culture": {
+      "title": "Around Yadgir",
+      "text": "A hill fort looks over Yadgir town near the Bhima River in northern Karnataka."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "For step-free access, accessible toilets or assistance, contact the district tourism office before travel.",
+    "tip": "Ask the caretaker which parts of the site visitors can enter.",
+    "care": "Ask before photographing people or rituals and leave historic surfaces untouched.",
+    "source": "https://yadgir.nic.in/en/tourist-places/",
+    "aliases": [],
+    "types": ["fort", "historical"],
+    "reviewedAt": "2026-12-01"
+  }
+]
