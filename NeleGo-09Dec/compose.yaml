@@ -1,0 +1,30 @@
+services:
+  db:
+    image: postgis/postgis:17-3.5
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: nelego
+      POSTGRES_DB: nelego
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run npm run setup:local first}
+    ports:
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - nelego_pg17:/var/lib/postgresql/data
+      - ./ops/init-test-db.sql:/docker-entrypoint-initdb.d/20-nelego-test.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U nelego -d nelego"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  osrm:
+    image: ghcr.io/project-osrm/osrm-backend:v6.0.0
+    profiles: ["routing"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${OSRM_PORT:-5000}:5000"
+    volumes:
+      - ./routing-data:/data:ro
+    entrypoint: ["/bin/sh","-ec"]
+    command: ['exec osrm-routed --algorithm mld "/data/$$(cat /data/CURRENT)/karnataka.osrm"']
+volumes:
+  nelego_pg17:

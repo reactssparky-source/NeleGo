@@ -1,0 +1,196 @@
+.district-controls,
+.trip-tools,
+.account-panel {
+  color: #203d33;
+  background: rgba(239, 244, 232, 0.82);
+  border: 1px solid #c8d3c1;
+  border-radius: 18px;
+  padding: clamp(16px, 2.5vw, 28px);
+  margin: 18px 0;
+}
+.tour-fields {
+  display: flex;
+  align-items: end;
+  gap: 12px 20px;
+  flex-wrap: wrap;
+}
+.tour-fields label {
+  display: grid;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 650;
+  min-width: 0;
+}
+.tour-fields select,
+.tour-fields input:not([type="checkbox"]) {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #879887;
+  border-radius: 8px;
+  color: #203d33;
+  background: #fffefa;
+  font: inherit;
+}
+.tour-fields input[type="number"] {
+  width: 9em;
+}
+.tour-fields .inline-check {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+}
+.tour-fields .inline-check input {
+  width: 19px;
+  height: 19px;
+  accent-color: #345645;
+}
+.tour-fields button {
+  min-height: 44px;
+}
+.district-controls p,
+.trip-tools p,
+.account-panel p {
+  margin: 0.75em 0 0;
+  line-height: 1.6;
+}
+.district-controls a,
+.trip-result button,
+.trip-result a,
+.chat-source-list a {
+  color: #24573c;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.trip-tools h3,
+.trip-tools summary,
+.account-panel summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font:
+    500 1.22rem Georgia,
+    serif;
+  color: #214334;
+}
+.trip-tools h3 {
+  margin: 0 0 16px;
+}
+.trip-tools details {
+  border-top: 1px solid #c8d3c1;
+  margin-top: 20px;
+  padding-top: 18px;
+}
+.trip-tools summary,
+.account-panel summary {
+  cursor: pointer;
+  min-height: 36px;
+}
+.trip-tools summary::after,
+.account-panel summary::after {
+  content: "+";
+  margin-left: auto;
+}
+.trip-tools details[open] > summary::after,
+.account-panel[open] > summary::after {
+  content: "−";
+}
+.trip-tools details[open] > form,
+.account-panel form {
+  margin-top: 16px;
+}
+.trip-result ol {
+  list-style: none;
+  padding: 0;
+}
+.trip-result li {
+  border-top: 1px dotted #afbaa6;
+  padding: 12px 0;
+  display: grid;
+  gap: 5px;
+}
+.trip-result li a,
+.trip-result li button {
+  margin-right: 12px;
+  font: inherit;
+}
+.trip-result small {
+  color: #4a604e;
+}
+.account-panel {
+  margin: 18px 0;
+}
+.account-panel .text-button {
+  margin-top: 12px;
+}
+.chat-source-list {
+  display: grid;
+  gap: 4px;
+}
+@media (min-width: 761px) {
+  .map-destinations {
+    max-height: 420px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+@media (max-width: 650px) {
+  .tour-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
+    align-items: end;
+  }
+  .tour-fields select,
+  .tour-fields input:not([type="checkbox"]) {
+    width: 100%;
+  }
+  .tour-fields .button {
+    justify-content: center;
+  }
+  .trip-tools .tour-fields select {
+    width: 100%;
+  }
+}
+
+.travel-details details {
+  margin: 8px 0;
+  color: #244738;
+  background: #f2f4eb;
+  border-radius: 10px;
+  padding: 8px 12px;
+}
+.travel-details summary {
+  min-height: 34px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 650;
+}
+.travel-details article {
+  padding: 9px 0;
+  border-top: 1px solid #c7d1c0;
+}
+.travel-details p {
+  font-size: 0.84rem;
+  line-height: 1.45;
+  margin: 4px 0;
+}
+.travel-details button,
+.travel-details a {
+  text-decoration: underline;
+  color: #20593c;
+}
+.travel-details h4 {
+  margin: 6px 0;
+}
+
+.chat-memory {
+  font-size: 0.75rem;
+  color: #31553d;
+}
+.chat-memory summary {
+  width: max-content;
+  cursor: pointer;
+  line-height: 1.6;
+}

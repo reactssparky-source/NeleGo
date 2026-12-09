@@ -1,0 +1,184 @@
+/* CULTURE — base rules first, responsive adjustments below. */
+.culture-section {
+  background: #f0efe6;
+  padding: 72px 0 79px;
+  border-top: 1px solid #e6e7dc;
+}
+.stories-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr 1fr;
+  gap: 25px;
+}
+.story-card {
+  text-align: left;
+  display: block;
+  padding: 0;
+  align-self: start;
+}
+.story-image {
+  height: 255px;
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #dce3cd;
+}
+.story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s;
+}
+.story-image:after {
+  content: "";
+  position: absolute;
+  inset: 55% 0 0;
+  background: linear-gradient(transparent, #10291c2e);
+}
+.story-card:hover img {
+  transform: scale(1.045);
+}
+.story-image > span {
+  position: absolute;
+  right: 15px;
+  bottom: 15px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  color: #fff;
+  border: 1px solid #ffffff75;
+  background: #ffffff22;
+  backdrop-filter: blur(10px);
+  border-radius: 50%;
+  z-index: 1;
+}
+.story-1 {
+  margin-top: 30px;
+}
+.story-2 {
+  margin-top: 60px;
+}
+.story-copy {
+  padding: 20px 0 0;
+}
+.story-copy .eyebrow {
+  color: #8b8e76;
+  font-size: 7px;
+  letter-spacing: 1.4px;
+  margin-bottom: 10px;
+}
+.story-copy h3 {
+  font-family: var(--serif);
+  font-size: 27px;
+  font-weight: 400;
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+  max-width: 310px;
+}
+.story-copy p {
+  font-size: 10px;
+  color: #92927e;
+  margin-top: 10px;
+  line-height: 1.8;
+}
+@media (max-width: 1150px) {
+  .stories-grid {
+    gap: 20px;
+  }
+  .story-image {
+    height: 225px;
+  }
+  .story-copy h3 {
+    font-size: 24px;
+  }
+}
+@media (max-width: 900px) {
+  .story-image {
+    height: 195px;
+  }
+  .story-copy h3 {
+    font-size: 21px;
+  }
+  .story-copy p {
+    font-size: 9px;
+  }
+  .stories-grid {
+    gap: 16px;
+  }
+  .culture-section {
+    padding: 60px 0;
+  }
+}
+@media (max-width: 650px) {
+  .culture-section {
+    padding: 44px 0;
+  }
+  .culture-heading-copy {
+    font-size: 11px;
+    padding-top: 20px;
+    line-height: 1.9;
+  }
+  .stories-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 31px;
+  }
+  .story-card {
+    width: 100%;
+  }
+  .story-1,
+  .story-2 {
+    margin-top: 0;
+  }
+  .story-image {
+    height: 260px;
+    border-radius: 10px;
+  }
+  .story-copy {
+    padding-top: 16px;
+  }
+  .story-copy .eyebrow {
+    font-size: 7px;
+    margin-bottom: 8px;
+  }
+  .story-copy h3 {
+    font-size: 29px;
+    max-width: 100%;
+    letter-spacing: -0.8px;
+    line-height: 1.15;
+  }
+  .story-copy p {
+    font-size: 10px;
+    margin-top: 10px;
+  }
+  .story-image > span {
+    width: 32px;
+    height: 32px;
+  }
+}
+.story-copy .eyebrow {
+  font-size: 9px;
+}
+.story-copy p {
+  font-size: 12px;
+  color: #747d65;
+}
+@media (max-width: 900px) {
+  .story-copy h3 {
+    font-size: 23px;
+  }
+  .story-copy p {
+    font-size: 11px;
+  }
+}
+@media (max-width: 650px) {
+  .story-copy .eyebrow {
+    font-size: 9px;
+  }
+  .story-copy p {
+    font-size: 12px;
+  }
+  .story-copy h3 {
+    font-size: 29px;
+  }
+}

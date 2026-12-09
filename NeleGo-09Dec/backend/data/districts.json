@@ -1,0 +1,219 @@
+[
+  {
+    "id": "bagalkote",
+    "name": "Bagalkote",
+    "aliases": ["Bagalkot"],
+    "description": "Rock-cut shrines at Badami and the temples of Pattadakal and Aihole trace the development of early Chalukya architecture.",
+    "source": "https://bagalkot.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "ballari",
+    "name": "Ballari",
+    "aliases": ["Bellary"],
+    "description": "Granite hills rise straight out of the city at Ballari Fort, a striking introduction to the eastern plateau.",
+    "source": "https://ballari.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "belagavi",
+    "name": "Belagavi",
+    "aliases": ["Belgaum"],
+    "description": "Follow the district from the old fort quarter in Belagavi to the Ghataprabha River at Gokak.",
+    "source": "https://belagavi.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "bengaluru-rural",
+    "name": "Bengaluru Rural",
+    "aliases": ["Bangalore Rural"],
+    "description": "Devanahalli’s fortified town and the granite slopes of Shivagange make distinct trips from the city.",
+    "source": "https://bangalorerural.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "bengaluru-south",
+    "name": "Bengaluru South",
+    "aliases": ["Ramanagara", "Ramanagaram", "Bangalore South"],
+    "description": "Granite hills around Magadi and the turned-wood craft of Channapatna give this district two very different ways to explore.",
+    "source": "https://bengalurusouth.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "bengaluru-urban",
+    "name": "Bengaluru Urban",
+    "aliases": ["Bangalore", "Bengaluru", "Bangalore Urban"],
+    "description": "Bengaluru combines planned gardens, parks and palace grounds with busy markets and neighbourhood eateries.",
+    "source": "https://bengaluruurban.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "bidar",
+    "name": "Bidar",
+    "aliases": [],
+    "description": "Bidar’s fortifications and the royal tombs at Ashtur preserve the history of the northern Deccan.",
+    "source": "https://bidar.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "chamarajanagar",
+    "name": "Chamarajanagar",
+    "aliases": ["Chamarajanagara"],
+    "description": "Forests around Bandipur and the Biligirirangan Hills shelter wildlife where the southern hill ranges meet.",
+    "source": "https://chamrajnagar.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "chikkaballapur",
+    "name": "Chikkaballapur",
+    "aliases": ["Chikkaballapura", "Chikballapur"],
+    "description": "The Nandi Hills rise above an older temple landscape around Nandi village.",
+    "source": "https://chikkaballapur.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "chikkamagaluru",
+    "name": "Chikkamagaluru",
+    "aliases": ["Chikmagalur", "Chikkamagalur"],
+    "description": "Coffee-growing hill country rises towards Mullayanagiri, with settlements and plantations along the approaches.",
+    "source": "https://chikkamagaluru.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "chitradurga",
+    "name": "Chitradurga",
+    "aliases": [],
+    "description": "Granite outcrops shape both Chitradurga Fort and the archaeological landscape of Chandravalli.",
+    "source": "https://chitradurga.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "dakshina-kannada",
+    "name": "Dakshina Kannada",
+    "aliases": ["Mangaluru", "Mangalore", "South Canara"],
+    "description": "Explore Mangaluru’s coastal neighbourhoods and temple precincts, then head for the sand at Panambur.",
+    "source": "https://dk.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "davanagere",
+    "name": "Davanagere",
+    "aliases": ["Davangere"],
+    "description": "Harihar’s historic temple on the Tungabhadra is an architectural stop in the plains of central Karnataka.",
+    "source": "https://davanagere.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "dharwad",
+    "name": "Dharwad",
+    "aliases": ["Hubballi", "Hubli", "Dharwar"],
+    "description": "Hubballi and Dharwad share a musical and trading heritage. Unkal preserves a stone temple close to its lake.",
+    "source": "https://dharwad.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "gadag",
+    "name": "Gadag",
+    "aliases": [],
+    "description": "The stone temples of Gadag and nearby Lakkundi reward a closer look at carved doorways and stepped wells.",
+    "source": "https://gadag.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "hassan",
+    "name": "Hassan",
+    "aliases": [],
+    "description": "Hoysala temple towns and the Jain pilgrimage landscape of Shravanabelagola sit within the same district.",
+    "source": "https://hassan.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "haveri",
+    "name": "Haveri",
+    "aliases": [],
+    "description": "Haveri’s Siddheshvara temple is a starting point for looking at the architecture of the western Chalukyas.",
+    "source": "https://haveri.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "kalaburagi",
+    "name": "Kalaburagi",
+    "aliases": ["Gulbarga"],
+    "description": "Kalaburagi brings together a fortified Bahmani capital and continuing Sufi pilgrimage traditions.",
+    "source": "https://kalaburagi.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "kodagu",
+    "name": "Kodagu",
+    "aliases": ["Coorg", "Madikeri"],
+    "description": "Around Madikeri, coffee estates, waterfalls and Kodava kitchens are part of the same hill-country journey.",
+    "source": "https://kodagu.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "kolar",
+    "name": "Kolar",
+    "aliases": [],
+    "description": "Temple precincts and granite landscapes give Kolar several stops east of Bengaluru.",
+    "source": "https://kolar.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "koppal",
+    "name": "Koppal",
+    "aliases": [],
+    "description": "Itagi’s Mahadeva Temple and the Tungabhadra landscape reveal different parts of the district’s medieval past.",
+    "source": "https://koppal.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "mandya",
+    "name": "Mandya",
+    "aliases": [],
+    "description": "The Kaveri shapes the island town of Srirangapatna and the bird habitat at nearby Ranganathittu.",
+    "source": "https://mandya.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "mysuru",
+    "name": "Mysuru",
+    "aliases": ["Mysore"],
+    "description": "Mysuru’s palace, craft workshops and markets make the city a base for exploring the southern plateau.",
+    "source": "https://mysore.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "raichur",
+    "name": "Raichur",
+    "aliases": [],
+    "description": "Raichur’s hill fort overlooks a city in the fertile tract between the Krishna and Tungabhadra rivers.",
+    "source": "https://raichur.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "shivamogga",
+    "name": "Shivamogga",
+    "aliases": ["Shimoga"],
+    "description": "The Sharavathi and its drop at Jog Falls mark the transition from the plateau into the Western Ghats.",
+    "source": "https://shivamogga.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "tumakuru",
+    "name": "Tumakuru",
+    "aliases": ["Tumkur"],
+    "description": "Granite hills and fortifications around Madhugiri and Devarayanadurga characterise this district.",
+    "source": "https://tumkur.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "udupi",
+    "name": "Udupi",
+    "aliases": [],
+    "description": "Udupi’s Krishna Matha and the coast at Malpe connect pilgrimage, local kitchens and fishing communities.",
+    "source": "https://udupi.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "uttara-kannada",
+    "name": "Uttara Kannada",
+    "aliases": ["North Canara", "Karwar"],
+    "description": "Gokarna’s coast and Mirjan’s laterite fort sit between the Arabian Sea and the forested hills inland.",
+    "source": "https://uttarakannada.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "vijayanagara",
+    "name": "Vijayanagara",
+    "aliases": ["Hospet", "Hosapete"],
+    "description": "Around Hampi, the Tungabhadra passes living shrines and the remains of the Vijayanagara capital.",
+    "source": "https://vijayanagara.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "vijayapura",
+    "name": "Vijayapura",
+    "aliases": ["Bijapur"],
+    "description": "Domes, mausoleums and gardens in Vijayapura record the architectural ambitions of the Adil Shahi court.",
+    "source": "https://vijayapura.nic.in/en/tourist-places/"
+  },
+  {
+    "id": "yadgir",
+    "name": "Yadgir",
+    "aliases": ["Yadgiri"],
+    "description": "A hill fort looks over Yadgir town near the Bhima River in northern Karnataka.",
+    "source": "https://yadgir.nic.in/en/tourist-places/"
+  }
+]

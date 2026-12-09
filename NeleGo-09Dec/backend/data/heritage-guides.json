@@ -1,0 +1,228 @@
+{
+  "hampi": {
+    "intro": "The Tungabhadra winds through a landscape of boulders, market streets and temple courtyards at Hampi, once the capital of Vijayanagara. At Vijaya Vittala Temple, the stone chariot is a shrine to Garuda. Look past its carved wheels to the pillared halls, then follow the river towards the old bazaar to see how worship and trade shaped the city."
+  },
+  "coorg": {
+    "intro": "In Kodagu, known to many travellers as Coorg, coffee grows under tall shade trees on the slopes of the Western Ghats. Madikeri’s fort tells one part of the district’s story, while the plantations and the rain-fed streams around Abbey Falls tell another. Visit a working estate with permission to see how berries become the coffee served in town.",
+    "source": "https://www.incredibleindia.gov.in/en/karnataka/coorg"
+  },
+  "gokarna": {
+    "intro": "Gokarna’s temple streets lead almost straight to the Arabian Sea. Pilgrims visit the Mahabaleshwar Temple, while the headlands south of town separate the sands of Kudle and Om beaches. Start with the town’s narrow lanes and shorefront, then look back from a headland to see how the coast folds into small bays."
+  },
+  "chikkamagaluru": {
+    "intro": "Chikkamagaluru sits below the high ridges of the Western Ghats, where coffee estates give way to montane grassland. The roads towards Mullayanagiri and Baba Budangiri reveal that change in stages. Spend part of the day learning about shade-grown coffee and leave time for the mist to lift on the hills."
+  },
+  "mysuru": {
+    "intro": "Mysuru grew around the Wadiyar court, and the palace remains a useful starting point for reading the city. Walk towards Devaraja Market for a different view of local life among flower sellers and spice stalls. During Dasara, streets that usually carry everyday traffic become part of a ceremonial route.",
+    "image": "/images/districts/mysuru-palace-cover.jpg",
+    "imageAlt": "Mysuru Palace illuminated against the night sky"
+  },
+  "belur": {
+    "intro": "At Belur, the Chennakeshava Temple rises above a platform whose many corners change the light on its carved walls. The Hoysala builders worked in fine-grained soapstone, carving elephants, dancers and scenes from the epics. Follow a single band of sculpture around the building, then compare its rhythm with the paired shrines at Halebidu."
+  },
+  "pattadakal": {
+    "intro": "On the banks of the Malaprabha, the Chalukyas brought different ways of building temples into a single complex. Curved towers stand close to stepped, tiered ones. At the Virupaksha Temple, commissioned by Queen Lokamahadevi in the eighth century, look for scenes from the epics on the pillars.",
+    "source": "https://whc.unesco.org/en/list/239/"
+  },
+  "badami": {
+    "intro": "At Badami, once called Vatapi, four principal cave temples look out over Agastya Lake. Early Chalukya sculptors cut columns, ceilings and figures directly into the red sandstone. In the first cave, follow the many arms of the dancing Shiva, then compare the Hindu carvings with the Jain figures farther up the cliff."
+  },
+  "aihole": {
+    "intro": "Aihole preserves a remarkable variety of early temple plans scattered through a living village. At the Durga Temple, the back of the shrine curves around like the end of a horseshoe. Walk along the open colonnade to see how this shape changes the view of the carved outer walls.",
+    "source": "https://karnatakatourism.org/en/destinations/aihole/"
+  },
+  "ballari-fort": {
+    "intro": "Ballari Fort climbs a great granite hill above the city. The upper defences follow the crest, while a lower enclosure spreads around the foot of the rock. Look for the places where builders used a natural outcrop in place of a wall, making the outline of the hill part of the fort."
+  },
+  "belagavi-fort": {
+    "intro": "Inside Belagavi Fort, a walk between the stone gateways leads to Jain monuments and mosques from different periods of the city’s history. At Kamal Basti, look up for the lotus-shaped ceiling that gives the shrine its name. The contrast with the arches elsewhere in the enclosure is particularly striking."
+  },
+  "gokak-falls": {
+    "intro": "The Ghataprabha River broadens before dropping over a horseshoe-shaped sandstone ledge at Gokak. The old textile mill and the suspension bridge give a sense of the river’s role in local industry. Water levels change with the rains, so the same viewpoint can reveal a broad curtain of water or the ledges beneath it."
+  },
+  "devanahalli-fort": {
+    "intro": "Devanahalli’s fort walls wrap around a neighbourhood that is still lived in. Broad stone bastions and gateways mark the former defences, while temple streets continue inside them. Look for the Venkataramanaswamy Temple and distinguish the fort from the separate marker outside it commemorating Tipu Sultan’s birthplace."
+  },
+  "shivagange": {
+    "intro": "Shivagange brings a pilgrimage route and a hill walk together. The path climbs past stone steps, shrines and the temple of Gangadhareshwara before reaching the upper rock faces. Look for the carved Nandi high on the hill and check local access before planning the steeper part of the ascent.",
+    "source": "https://bangalorerural.nic.in/en/tourist-place/shivagange-hill/"
+  },
+  "savandurga": {
+    "intro": "The twin hills of Karigudda and Biligudda form Savandurga’s broad granite skyline west of Bengaluru. Shrines stand near the base, and traces of fortification follow the rock above. From the surrounding countryside, the contrast between the bare slopes and the wooded valley is as striking as the view from the hill.",
+    "source": "https://old.karnatakatourism.org/tour-item/savanadurga/"
+  },
+  "channapatna": {
+    "intro": "A turning lathe gives Channapatna toys their rounded shapes. Makers press coloured lacquer against spinning wood, using friction to spread the finish into bright bands. Ask a workshop about a demonstration, then look closely at how the same technique turns a simple cylinder into a top, a bead or a jointed figure."
+  },
+  "lalbagh-botanical-garden": {
+    "intro": "Lalbagh began as a royal garden under Hyder Ali and grew under Tipu Sultan and later horticulturists. A walk from the glasshouse towards the lake passes collections of mature trees, while the exposed granite outcrop tells a much older geological story. Look for the bandstand among the garden paths.",
+    "source": "https://karnatakatourism.org/en/attractions/lalbagh-botanical-garden/"
+  },
+  "bengaluru-palace": {
+    "intro": "Bengaluru Palace stands in broad grounds once associated with the Wadiyar royal family. Its turrets, battlements and steep roofs draw on Tudor architecture. Inside, where access permits, compare the woodwork and patterned tiles with the formal portraits that record the life of the court."
+  },
+  "bidar-fort": {
+    "intro": "When Bidar became a Bahmani capital in the fifteenth century, its fort grew into a city of royal residences, courts and places of worship. Cross the successive gateways and look for the shift from massive defensive walls to delicate decoration in the palace buildings. Some interiors have restricted access."
+  },
+  "bandipur-national-park": {
+    "intro": "Bandipur’s dry deciduous woods and grassy clearings form part of a larger wildlife landscape in the Nilgiri Biosphere Reserve. Elephants move through this connected forest alongside deer and many species of birds. On a permitted safari, watch the edges of clearings and listen for alarm calls without expecting a particular sighting."
+  },
+  "biligirirangan-hills": {
+    "intro": "The Biligirirangan Hills connect forest landscapes of the Western and Eastern Ghats. The Biligiri Ranganatha temple overlooks a mosaic of wooded slopes and grassland within the tiger reserve. These hills are also home to Soliga communities, whose knowledge of the forest is part of the region’s living heritage."
+  },
+  "nandi-hills": {
+    "intro": "Nandi Hills rises above the plains north of Bengaluru. Fort walls, the hilltop Yoga Nandeeshwara temple and the remains of a royal retreat give the summit a history beyond its sunrise views. The Bhoga Nandeeshwara complex below the hill is a separate stop worth allowing time for."
+  },
+  "bhoga-nandeeshwara-temple": {
+    "intro": "At the foot of Nandi Hills, the Bhoga Nandeeshwara complex gathers several generations of temple building around stone courtyards. Look for the carved pillars of the marriage pavilion and the stepped tank known as Shringi Thirtha. The hilltop shrine belongs to a different part of the pilgrimage."
+  },
+  "mullayanagiri": {
+    "intro": "Mullayanagiri is Karnataka’s highest peak, a grassy ridge above the coffee country of Chikkamagaluru. A flight of steps leads towards a small shrine near the summit. On a clear day, the view opens across successive folds of the Western Ghats, while mist can hide those same ridges within minutes."
+  },
+  "chitradurga-fort": {
+    "intro": "Chitradurga’s builders fitted successive defensive walls into a landscape of enormous boulders. Behind the gates are temples, water tanks and passages that helped sustain the fortified settlement. The narrow opening associated with Onake Obavva connects the fort’s military history with a story still told across Karnataka."
+  },
+  "chandravalli": {
+    "intro": "Below the hills of Chitradurga, Chandravalli combines an archaeological settlement, a lake and the chambers known as Ankali Matha. Excavated pottery and coins point to long-distance connections in the region’s past. Explore the landscape first and ask locally about guided access to the darker passages.",
+    "source": "https://karnatakatourism.org/en/destinations/chandravalli/"
+  },
+  "panambur-beach": {
+    "intro": "At Panambur, the long sandy edge of Mangaluru meets the working coastline near New Mangalore Port. Ships offshore and fishing activity give the horizon a different character from the quieter coves farther north. Evening light is particularly good for a shoreline walk along the public beach.",
+    "source": "https://karnatakatourism.org/en/attractions/panambur-beach/"
+  },
+  "kadri-manjunath-temple": {
+    "intro": "Kadri Manjunath Temple lies on a wooded slope in Mangaluru. The complex brings together a living Shiva shrine, spring-fed tanks and bronze images associated with earlier Buddhist traditions. Look for the image of Lokeshwara and the way water moves between the pools above the temple."
+  },
+  "harihareshwara-temple-harihar": {
+    "intro": "The Harihareshwara Temple at Harihar stands near the Tungabhadra River. Its central image unites Shiva and Vishnu in the form of Harihara, lending the town its name. In the Hoysala-period hall, compare the profiles of the polished pillars and the carvings above them."
+  },
+  "chandramouleshwara-temple-unkal": {
+    "intro": "Near Unkal Lake in Hubballi, the Chandramouleshwara Temple has openings facing the four cardinal directions. The Western Chalukya builders gave the stone exterior a succession of projections, recesses and sculpted panels. Walk around the outer walls to see how each entrance changes the symmetry of the plan.",
+    "source": "https://karnatakatourism.org/en/attractions/chandramouleshwara-temple-unkal/"
+  },
+  "lakkundi": {
+    "intro": "Lakkundi was a centre of temple building in the Western Chalukya period. At Kasivisvesvara Temple, successive bands of fine carving surround the doorways. Follow a visit to the shrine with one of the village’s stepped wells to see how the same care for geometry shaped everyday access to water.",
+    "source": "https://www.asidharwadcircle.in/temples-sculpture-gallery-shed/"
+  },
+  "trikuteshwara-temple": {
+    "intro": "Gadag’s Trikuteshwara Temple takes its name from a group of three lingas carved from a single stone. Within the complex, a shrine to Saraswati provides a quieter setting for examining the pillars and door frames. The temple continues to serve worshippers alongside visitors interested in Chalukya architecture."
+  },
+  "shravanabelagola": {
+    "intro": "A large tank separates the hills of Vindhyagiri and Chandragiri at Shravanabelagola. On Vindhyagiri, a tenth-century monolith of Bahubali stands above the town, with carved vines climbing his legs as a sign of meditation. Across the water, Jain shrines and inscriptions record many centuries of pilgrimage.",
+    "source": "https://shravanabelagola.org/history"
+  },
+  "siddheshvara-temple-haveri": {
+    "intro": "At Haveri’s Siddhesvara Temple, the edges of the open hall step in and out around a series of stone pillars. Built in the Western Chalukya tradition, the shrine carries miniature towers and sculpted niches on its walls. Walk around the exterior before entering the hall to see the plan from both sides.",
+    "image": "/images/districts/siddheshvara-temple-haveri-cover.jpg",
+    "imageAlt": "The stepped stone hall and shrine of Siddhesvara Temple in Haveri"
+  },
+  "kalaburagi-fort": {
+    "intro": "Kalaburagi Fort recalls the years when Gulbarga was the first Bahmani capital. Inside the walls, the Jami Masjid is unusual for its largely roofed prayer space. From an accessible entrance, look along the repeating arches to see how the many smaller domes span the interior."
+  },
+  "abbey-falls": {
+    "intro": "Outside Madikeri, a path through coffee and spice plantings leads to Abbey Falls. The sound of the cascade reaches the path before the stream comes into view, spreading over dark shelves of rock. The flow changes markedly between the rainy months and the drier part of the year.",
+    "source": "https://karnatakatourism.org/en/experiences/abbey-falls-experience/"
+  },
+  "kolaramma-temple": {
+    "intro": "The Kolaramma Temple honours the guardian goddess of Kolar. Its stone walls preserve inscriptions from the Chola period, recording gifts and arrangements made for worship. Look for the contrast between the plain granite surfaces, carved doorway and inscriptions without touching or tracing the lettering."
+  },
+  "mahadeva-temple-itagi": {
+    "intro": "A commander named Mahadeva commissioned the Shiva temple at Itagi in the early twelfth century. An inscription famously praises its standing among temples. The open hall makes a good place to test that praise for yourself, from the profiles of the pillars to the elaborate ceiling panels.",
+    "source": "https://koppal.nic.in/en/tourist-place/mahadeva-temple-itagi/"
+  },
+  "srirangapatna": {
+    "intro": "The Kaveri divides around Srirangapatna, forming the island that became the capital of Hyder Ali and Tipu Sultan. The Ranganathaswamy Temple, fortified gateways and painted summer palace tell different parts of its story. Trace the river on a map before visiting to understand the town’s natural defences."
+  },
+  "ranganathittu-bird-sanctuary": {
+    "intro": "At Ranganathittu, low islands in the Kaveri provide nesting places for waterbirds. Painted storks, spoonbills and other species use the trees at different times of year. From the bank or an authorised boat, watch for birds carrying nesting material between the islands and the river margins.",
+    "source": "https://karnatakatourism.org/en/experiences/ranganathittu-bird-sanctuary/"
+  },
+  "mysuru-palace": {
+    "intro": "Mysuru Palace, also called Amba Vilas, was rebuilt for the Wadiyar family after a fire in 1897. Architect Henry Irwin combined domes, arches and towers in a design completed in 1912. Inside, the stained glass above the marriage pavilion and paintings of Dasara processions reward a slow look.",
+    "image": "/images/districts/mysuru-palace-cover.jpg",
+    "imageAlt": "Mysuru Palace illuminated against the night sky",
+    "source": "https://mysore.nic.in/en/tourist-place/mysuru-palace/"
+  },
+  "raichur-fort": {
+    "intro": "Raichur Fort rises from a rocky hill between the Krishna and Tungabhadra rivers. Successive rulers contested this fertile region and left gateways, walls and inscriptions at the fort. Look at the joints between the large stone blocks and the way the ramparts meet the exposed rock."
+  },
+  "jog-falls": {
+    "intro": "The Sharavathi drops over a steep escarpment at Jog Falls in four named streams, Raja, Rani, Roarer and Rocket. Their shapes change with rainfall and upstream water releases. From the main viewing area, try following each stream separately from the lip of the gorge to the spray below."
+  },
+  "madhugiri-fort": {
+    "intro": "At Madhugiri, a succession of fortified gates climbs the long slope of a granite hill. The route narrows as the rock steepens, with walls fitted to the contours and views back over the town. Even the lower gateways show how the hill itself formed the strongest part of the defences.",
+    "source": "https://tumkur.nic.in/en/tourist-place/madhugiri-fort/"
+  },
+  "devarayanadurga": {
+    "intro": "Wooded slopes and outcrops of granite surround the Narasimha shrines at Devarayanadurga. The Bhoga Narasimha and Yoga Narasimha temples sit at different levels, giving the pilgrimage a distinct lower and upper stage. Look across the valley between stops for a view of the rocky landscape around Tumakuru.",
+    "source": "https://tumkur.nic.in/en/tourist-place/devarayana-durga/"
+  },
+  "malpe-beach": {
+    "intro": "Malpe is both a fishing harbour and a sandy beach near Udupi. From the shore, the islands offshore break up the Arabian Sea horizon. St Mary’s Islands are known for their column-like rock formations, but reaching them involves a separate boat trip that depends on sea conditions.",
+    "source": "https://old.karnatakatourism.org/tour-item/malpe-beach/"
+  },
+  "udupi-sri-krishna-matha": {
+    "intro": "In Udupi’s temple quarter, worship at the Krishna Matha centres on a small image viewed through a decorated window. The tradition is closely associated with the philosopher Madhvacharya. During Paryaya, responsibility for worship passes between the eight monasteries that surround the temple.",
+    "source": "https://shrikrishnamatha.org/history"
+  },
+  "mirjan-fort": {
+    "intro": "Near the Aghanashini River, Mirjan Fort’s laterite walls enclose gateways, wells and passages. Its location connects it with the coastal trade in pepper and other goods. Look for the way the red stone changes colour in the rain and how the outer defences turn around the corners of the enclosure."
+  },
+  "virupaksha-temple-hampi": {
+    "intro": "At the western end of Hampi Bazaar, a tall entrance tower leads into the courts of Virupaksha Temple. Worship here predates the great Vijayanagara capital and continues today. Look back towards the old market street from the gateway to see how closely the temple and the town were connected."
+  },
+  "gol-gumbaz": {
+    "intro": "Gol Gumbaz is the seventeenth-century mausoleum of Mohammed Adil Shah in Vijayapura. Four corner towers frame its vast dome, and sound travels around the curved walls of the famous whispering gallery. At ground level, look up at the arches that carry the dome above the square chamber."
+  },
+  "ibrahim-rauza": {
+    "intro": "The Ibrahim Rauza pairs the tomb of Ibrahim Adil Shah II and his family with a mosque on a raised terrace. From the garden path, the buildings appear almost balanced across the courtyard. Move closer to compare the slender minarets, finely cut stone screens and calligraphy around the openings."
+  },
+  "yadgir-fort": {
+    "intro": "Above Yadgir, bands of fortification follow the broken outline of a rocky hill. Builders joined the boulders with stone walls, leaving gateways and enclosed spaces at successive levels. From the town, trace the line of the ramparts against the skyline before looking for the remains of water storage inside the fort.",
+    "image": "/images/districts/yadgir-fort-cover.png",
+    "imageAlt": "Fort walls along the rocky hill above Yadgir"
+  },
+  "kumaraswamy-temple-sandur": {
+    "intro": "The road through the Sandur hills opens onto a temple complex with shrines to Kumaraswamy and Parvati. The older Parvati shrine rewards a close look at the figures carved around its outer walls. Stand in the courtyard to compare the proportions of the two buildings against the surrounding hills."
+  },
+  "mahmud-gawan-madrasa": {
+    "intro": "Mahmud Gawan founded this centre of learning in fifteenth-century Bidar during the Bahmani period. Rooms for scholars and students once lined its central courtyard. A surviving minaret and patches of glazed tilework give an idea of the colour and scale that greeted people approaching the college."
+  },
+  "davanagere-glass-house": {
+    "intro": "Near Kunduvada, Davanagere’s Glass House brings the scale of an exhibition pavilion to a public garden. Slender supports repeat along the length of the building, breaking its broad roof into smaller spans. Take the garden path around the structure to see the changing reflections in the glass."
+  },
+  "banashankari-temple-amargol": {
+    "intro": "Between Hubballi and Dharwad, the Banashankari Temple at Amargol brings two shrines together around a shared hall. The plan reflects the Western Chalukya tradition of fitting several sacred spaces into a single building. Compare the carvings around the entrances to the shrines of Shiva and Banashankari."
+  },
+  "tarakeshwara-temple-hangal": {
+    "intro": "Inside Hangal’s Tarakeshwara Temple, the ceiling of the main hall opens into a great carved dome. Bands of stone draw the eye inwards from the square supports towards a pendant at the centre. Walk from the doorway towards the middle of the hall to see how light picks out the different layers."
+  },
+  "haft-gumbaz": {
+    "intro": "Haft Gumbaz is a group of royal tombs dating to Kalaburagi’s Bahmani period. Several buildings have two domed chambers side by side, a distinctive feature of the local funerary architecture. View the group from a little distance before approaching to compare the paired domes with the single ones."
+  },
+  "someshwara-temple-kolar": {
+    "intro": "A tall entrance tower leads into the courtyards of Kolar’s Someshwara Temple. The Shiva shrine is particularly rich in Vijayanagara-period architecture, including a marriage pavilion supported by sculpted pillars. Look for the animal figures that seem to step out of the stone as you move around the hall."
+  },
+  "gagan-mahal-anegundi": {
+    "intro": "In the village of Anegundi, across the Tungabhadra from Hampi, Gagan Mahal opens towards the street through a row of upper arches. This former palace recalls the settlement’s ties to the Vijayanagara court. Its setting among present-day houses makes the public street a good place to take in the façade."
+  },
+  "mudgal-fort": {
+    "intro": "Mudgal was a fortified centre in the Raichur Doab, the territory between the Krishna and Tungabhadra rivers contested by the Bahmani and Vijayanagara kingdoms. Its stone defences follow the granite outcrops around the settlement. Start at the northern approach to see how the gateways channel movement through the walls."
+  },
+  "aghoreshwara-temple-ikkeri": {
+    "intro": "At Ikkeri, a former capital of the Keladi Nayakas, a stone Nandi looks directly towards the Aghoreshwara shrine. Granite columns and deeply cut niches give the building a strong play of light and shadow. Look back from the main entrance to see the alignment of the pavilion and shrine."
+  },
+  "basavasagar-dam": {
+    "intro": "Near Narayanpur, the Krishna River spreads out behind Basavasagar Dam to form a large reservoir. The Upper Krishna irrigation project carries water from here to agricultural districts across northern Karnataka. The map pin marks the structure itself, so check locally for a permitted public viewpoint before travelling."
+  },
+  "st-philomenas-cathedral": {
+    "intro": "Two slender spires mark the skyline north of Mysuru Palace at St Philomena’s Cathedral. The present church took shape in the 1930s on the site of an earlier church. Outside, notice the pointed arches of the neo-Gothic façade, then look for the coloured light falling through the stained glass inside."
+  },
+  "madikeri-fort": {
+    "intro": "Stone ramparts surround a former palace in the centre of Madikeri. The rulers of Kodagu and later British administrators left buildings with very different purposes here, including a church and offices. Compare their outlines from the grounds and check which parts of the complex are open to visitors.",
+    "source": "https://kodagu.nic.in/en/tourist-place/madikeri-fort/"
+  },
+  "baba-budangiri": {
+    "intro": "Grass-covered ridges rise above the coffee estates of Chikkamagaluru at Baba Budangiri. The hills take their name from Baba Budan, and a cave shrine draws both Muslim and Hindu pilgrims. The shifting mist can hide the valleys below, so allow time for the changing weather on the return journey."
+  }
+}

@@ -1,0 +1,654 @@
+/* The map stays in one place while the traveller switches modes. */
+#directions {
+  scroll-margin-top: 90px;
+  outline: 0;
+  position: relative;
+}
+.map-mode,
+.map-mode button,
+.drive-gps,
+.route-head,
+.drive-stats,
+.drive-busy,
+.drive-go .google-go,
+.drive-go .journey-ink,
+.nearby-actions,
+.service-picks,
+.service-picks button,
+.nearby-route,
+.nearby-actions a,
+.pin-prompt {
+  display: flex;
+  align-items: center;
+}
+.map-mode {
+  gap: 4px;
+  padding: 4px;
+  border-radius: 30px;
+  background: #e9eddf;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 15px;
+  border: 1px solid #d9e0cf;
+}
+.map-mode button {
+  border-radius: 24px;
+  gap: 8px;
+  min-height: 40px;
+  padding: 9px 18px;
+  color: #3a553e;
+  font: 600 14px var(--sans);
+  transition:
+    background 0.18s,
+    color 0.18s;
+}
+.map-mode button:hover,
+.service-picks button:hover {
+  background: #dfe9d6;
+}
+.map-mode button[aria-pressed="true"],
+.service-picks button[aria-pressed="true"] {
+  background: #244d3b;
+  color: #fffef5;
+}
+.journey-board {
+  display: grid;
+  grid-template-columns: clamp(330px, 31vw, 389px) minmax(0, 1fr);
+  background: #f6f7ef;
+  color: #243d32;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px #253c2610;
+  border: 1px solid #d6e0cc;
+}
+.route-panel {
+  position: relative;
+  z-index: 3;
+  min-width: 0;
+  padding: clamp(20px, 2.2vw, 32px);
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #dbe0cf;
+}
+.route-head {
+  justify-content: space-between;
+  gap: 8px;
+}
+.route-head .eyebrow {
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #536749;
+}
+.route-head button,
+.drive-info button {
+  font-size: 13px;
+  min-height: 32px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: #426449;
+}
+.route-panel h3 {
+  font: normal clamp(30px, 2.7vw, 39px) / 1.15 var(--serif);
+  margin: 4px 0 23px;
+  color: #203c31;
+  letter-spacing: -1px;
+}
+.route-fields {
+  position: relative;
+  display: grid;
+  gap: 13px;
+}
+.route-field {
+  display: flex;
+  align-items: center;
+  position: relative;
+  background: #fffefa;
+  border: 1px solid #ccd6c6;
+  border-radius: 14px;
+  min-width: 0;
+  padding: 10px 7px 10px 12px;
+  min-height: 75px;
+  transition: box-shadow 0.15s;
+}
+.route-field:focus-within {
+  border-color: #41664f;
+  box-shadow: 0 0 0 3px #32593617;
+  z-index: 5;
+}
+.point-key {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  flex: none;
+  margin-right: 12px;
+  color: white;
+  background: #23614f;
+  font: bold 13px var(--sans);
+}
+.key-1 {
+  background: #b44b28;
+}
+.route-input {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  gap: 4px;
+}
+.route-input label {
+  font: 500 12px var(--sans);
+  color: #5a6a59;
+}
+.route-input input {
+  display: block;
+  width: 100%;
+  padding: 0;
+  min-width: 0;
+  font: 600 15px/1.45 var(--sans);
+  color: #203c31;
+  background: transparent;
+  border: 0;
+  outline: none !important;
+  text-overflow: ellipsis;
+}
+.route-input input::placeholder {
+  font-weight: 400;
+  color: #70816d;
+}
+.route-field button.tap-pick,
+.route-field button.field-clear,
+.route-fields .switch-route {
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 34px;
+  min-height: 34px;
+  height: 34px;
+  line-height: 1;
+  padding: 0;
+  flex-shrink: 0;
+  color: #45694f;
+  background: transparent;
+  border: 0;
+}
+.route-field button.field-clear {
+  width: 27px;
+  color: #677566;
+}
+.route-field button:is(.tap-pick, .field-clear):hover,
+.route-field.active-target .tap-pick {
+  background: #e5efda;
+  color: #244632;
+}
+.route-fields .switch-route {
+  background: #fffef9;
+  position: absolute;
+  z-index: 2;
+  right: 38px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 1px solid #c9d8c4;
+  box-shadow: 0 2px 6px #1b36271a;
+  transition: background 0.18s;
+}
+.route-fields .switch-route:hover {
+  background: #e4eddb;
+}
+.route-options {
+  position: absolute;
+  z-index: 5;
+  top: calc(100% + 6px);
+  left: -1px;
+  right: -1px;
+  background: #fffefa;
+  box-shadow: 0 14px 36px #15301d27;
+  border: 1px solid #d9dfcf;
+  border-radius: 14px;
+  max-height: min(305px, 42vh);
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 6px;
+}
+.route-options button {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  font: 600 14px/1.35 var(--sans);
+  text-align: left;
+  width: 100%;
+  border-radius: 9px;
+  overflow-wrap: anywhere;
+  color: #253e2c;
+}
+.route-options button svg {
+  flex-shrink: 0;
+}
+.route-options button:hover,
+.route-options button[aria-selected="true"] {
+  background: #e9efdf;
+}
+.route-options small {
+  display: block;
+  font: 400 12px/1.4 var(--sans);
+  color: #546752;
+  margin-top: 3px;
+}
+.route-options > small {
+  padding: 6px 10px;
+}
+.drive-gps {
+  gap: 7px;
+  width: fit-content;
+  font: 600 13px var(--sans);
+  min-height: 42px;
+  color: #386148;
+  margin: 4px 0 8px;
+}
+.drive-gps:hover {
+  text-decoration: underline;
+}
+.drive-info {
+  border-top: 1px solid #d5decf;
+  padding: 17px 0 10px;
+}
+.drive-info p,
+.route-panel > small {
+  font: 400 13px/1.55 var(--sans);
+  color: #53644f;
+  margin: 0;
+}
+.drive-info p.road-gap {
+  margin-top: 5px;
+  font-size: 12px;
+  color: #864423;
+}
+.drive-stats {
+  gap: 9px;
+  flex-wrap: wrap;
+  margin-bottom: 5px;
+}
+.drive-stats strong {
+  font: 600 23px/1.3 var(--sans);
+  color: #16563d;
+  letter-spacing: -0.6px;
+}
+.drive-stats span {
+  font: 500 15px var(--sans);
+  color: #415743;
+}
+.drive-stats span:before {
+  content: "·";
+  margin-right: 9px;
+}
+.drive-busy {
+  gap: 8px;
+}
+.drive-go {
+  margin-top: auto;
+}
+.drive-go .journey-ink {
+  color: #496347;
+  font: italic 17px/1.2 var(--serif);
+  justify-content: center;
+  margin: 2px 0 6px;
+  gap: 6px;
+}
+.drive-go .journey-ink svg {
+  width: 49px;
+  height: 29px;
+  transform: rotate(35deg);
+}
+.drive-go .google-go {
+  background: #254d3a;
+  color: #fffef6;
+  font: 600 14px/1.3 var(--sans);
+  gap: 9px;
+  min-height: 50px;
+  justify-content: center;
+  border-radius: 28px;
+  padding: 11px 14px;
+  text-decoration: none;
+  text-align: center;
+}
+.drive-go .google-go:hover {
+  background: #376746;
+}
+.route-map.map-panel {
+  min-width: 0;
+  min-height: 552px;
+  border-radius: 0 20px 20px 0;
+  overflow: hidden;
+  position: relative;
+}
+.route-map.placing-pin .leaflet-host {
+  cursor: crosshair;
+}
+.drive-controls {
+  position: absolute;
+  right: 15px;
+  bottom: 36px;
+  display: grid;
+  border-radius: 22px;
+  background: #fffef9f5;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 2px 12px #16382027;
+  overflow: hidden;
+}
+.drive-controls button {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 43px;
+  color: #264935;
+}
+.drive-controls button + button {
+  border-top: 1px solid #dbe2d3;
+}
+.drive-controls button:hover {
+  background: #e8eddf;
+}
+.pin-prompt {
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90%;
+  background: #fffef7ee;
+  box-shadow: 0 2px 9px #35412224;
+  border-radius: 25px;
+  padding: 10px 16px;
+  font-weight: 500;
+  font-size: 13px;
+  gap: 7px;
+  pointer-events: none;
+}
+.route-pin {
+  display: grid !important;
+  place-items: start center;
+  filter: drop-shadow(0 3px 3px #182e4052);
+}
+.route-pin:before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  width: 34px;
+  height: 34px;
+  box-sizing: border-box;
+  transform: rotate(-45deg);
+  border-radius: 50% 50% 50% 5px;
+  background: #23614f;
+  border: 2.5px solid white;
+}
+.route-pin.pin-1:before {
+  background: #b44b28;
+}
+.route-pin b {
+  position: relative;
+  font: 700 15px/34px var(--sans);
+  color: white;
+}
+.leaflet-host.local-atlas {
+  background: #e8eddf;
+}
+.local-atlas .atlas-label {
+  display: block !important;
+  pointer-events: none !important;
+}
+.atlas-label span {
+  display: block;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  max-width: 112px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #546053;
+  font: 500 11px/1.4 var(--sans);
+  text-shadow:
+    0 0 3px #fff,
+    0 0 3px #fff,
+    0 0 3px #fff;
+}
+.atlas-town span,
+.atlas-city span {
+  font-size: 13px;
+  font-weight: 700;
+  color: #414f3d;
+}
+.service-picks {
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 20px;
+}
+.service-picks button,
+.nearby-route,
+.popup-route {
+  border: 1px solid #cad7c1;
+  background: #fffef9;
+  font: 500 13px/1.4 var(--sans);
+  border-radius: 24px;
+  color: #254b39;
+  min-height: 39px;
+  padding: 8px 13px;
+  gap: 7px;
+}
+.nearby-actions {
+  gap: 10px;
+}
+.nearby-actions a {
+  min-height: 38px;
+  font-size: 12px;
+  border-color: transparent;
+  gap: 5px;
+}
+.nearby-route,
+.popup-route {
+  background: #29533e;
+  color: #fffef7;
+}
+.popup-route {
+  display: block;
+  margin-top: 8px;
+}
+.nearby-route:hover,
+.popup-route:hover {
+  background: #416849;
+}
+@media (max-width: 900px) {
+  .journey-board {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .route-map.map-panel {
+    min-height: clamp(340px, 53vh, 510px);
+    border-radius: 0 0 20px 20px;
+  }
+  .route-panel {
+    border: 0;
+    padding: 18px 20px;
+  }
+  .route-head {
+    margin-bottom: 6px;
+  }
+  .route-panel h3 {
+    font-size: 27px;
+    margin: 0 0 14px;
+  }
+  .drive-info {
+    padding: 10px 0;
+  }
+  .drive-gps {
+    margin: 0;
+    min-height: 38px;
+  }
+  .route-field {
+    min-height: 66px;
+  }
+  .drive-go .journey-ink {
+    display: none;
+  }
+  .route-input input {
+    font-size: 16px;
+  }
+  .nearby-search li {
+    flex-wrap: wrap;
+  }
+  .nearby-actions {
+    gap: 4px;
+  }
+  .nearby-actions a {
+    padding: 5px 8px;
+  }
+}
+@media (max-width: 650px) {
+  #directions {
+    scroll-margin-top: 72px;
+  }
+  .map-mode button {
+    font-size: 13px;
+    padding: 8px 13px;
+    gap: 6px;
+  }
+  .route-panel {
+    padding: 12px 13px 14px;
+  }
+  .route-panel h3 {
+    display: none;
+  }
+  .drive-stats strong {
+    font-size: 20px;
+  }
+  .route-map.map-panel {
+    min-height: clamp(305px, 46vh, 435px);
+  }
+  .nearby-search li:has(.nearby-actions) {
+    grid-template-columns: 32px minmax(0, 1fr) auto;
+  }
+  .nearby-search li:has(.nearby-actions) > span {
+    grid-column: 2/3;
+  }
+  .nearby-search li:has(.nearby-actions) > a,
+  .nearby-search li:has(.nearby-actions) > button {
+    grid-column: 3;
+    grid-row: 1;
+  }
+  .nearby-actions {
+    grid-column: 2/-1;
+    grid-row: 2;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 5px;
+  }
+  .nearby-actions a {
+    font-size: 12px;
+  }
+  .nearby-route {
+    font-size: 12px;
+    padding: 7px 10px;
+  }
+  .service-picks button {
+    padding: 7px 10px;
+    min-height: 38px;
+    font-size: 12px;
+  }
+  .route-field {
+    padding-left: 9px;
+  }
+  .point-key {
+    margin-right: 8px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .journey-line {
+    animation: road-in 0.45s ease-out;
+  }
+  .route-pin b {
+    animation: road-in 0.25s ease-out;
+  }
+  .drive-busy svg {
+    animation: drive-spin 1s linear infinite;
+  }
+  @keyframes road-in {
+    from {
+      opacity: 0.1;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes drive-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}
+
+.route-services {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #47654c;
+}
+.route-services button {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #c9d6c0;
+  max-width: 100%;
+  background: #fffef9;
+  font-weight: 500;
+}
+.route-services button b {
+  color: #23614f;
+}
+.route-services button + button b {
+  color: #b44b28;
+}
+.route-services button:hover {
+  background: #e4eddb;
+}
+.route-services button span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.route-services button svg {
+  flex: none;
+}
+#around-this-place {
+  scroll-margin-top: 18px;
+}
+@media (max-width: 650px) {
+  .route-services {
+    gap: 6px;
+  }
+  .route-services > span {
+    width: 100%;
+  }
+  .route-services button {
+    font-size: 12px;
+  }
+}
+.map-panel .leaflet-control-attribution {
+  font-size: 10px;
+  line-height: 1.5;
+  background: #fffef8eb;
+  padding-inline: 7px;
+}
+.map-panel .leaflet-bottom.leaflet-left {
+  max-width: calc(100% - 54px);
+}
+html[lang="kn"] .route-panel h3,
+html[lang="kn"] .drive-stats strong {
+  letter-spacing: normal;
+}

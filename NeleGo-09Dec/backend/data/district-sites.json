@@ -1,0 +1,686 @@
+[
+  {
+    "id": "kumaraswamy-temple-sandur",
+    "name": "Kumaraswamy Temple, Sandur",
+    "kannada": "",
+    "district": "Ballari",
+    "districtId": "ballari",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/kumaraswamy-temple-sandur.jpg",
+    "imageAlt": "Kumaraswamy Temple in the Sandur hills",
+    "tagline": "A winding road through the Sandur hills leads to a clearing with shrines to Kumaraswamy and Parvati.",
+    "intro": "A winding road through the Sandur hills leads to a clearing with shrines to Kumaraswamy and Parvati.",
+    "history": "The Parvati shrine is the older of the two. Its carved exterior invites a slow walk around the base.",
+    "coordinates": [15.011258, 76.564881],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Kumaraswamy_Temple,_Sandur",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow half a day",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Virupaksha Temple, Hampi",
+        "coordinates": [15.335167, 76.458722],
+        "note": "A tall gateway marks this active temple at the western end of Hampi Bazaar."
+      },
+      {
+        "name": "Gagan Mahal, Anegundi",
+        "coordinates": [15.3523451, 76.4924983],
+        "note": "Across the Tungabhadra from Hampi, a row of arches faces the village streets of Anegundi."
+      }
+    ],
+    "culture": {
+      "title": "A pair of shrines",
+      "text": "Give both the Parvati and Kumaraswamy shrines time on your visit. Pause outside the sanctums so worshippers can pass."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Compare the outlines of the two shrines from the courtyard. Allow time for the hill road back to Sandur.",
+    "care": "Follow local worship customs and ask before photographing the shrines.",
+    "source": "https://ballari.nic.in/en/tourist-place/kumaraswamy-temple-sandur/",
+    "aliases": ["Kumaraswami Temple", "Sandur"],
+    "types": ["temple", "historical"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "mahmud-gawan-madrasa",
+    "name": "Mahmud Gawan Madrasa",
+    "kannada": "",
+    "district": "Bidar",
+    "districtId": "bidar",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "History & architecture",
+    "image": "/images/districts/mahmud-gawan-madrasa.jpg",
+    "imageAlt": "The tall arched façade of the madrasa in Bidar",
+    "tagline": "A tall minaret and traces of coloured tilework mark the remains of a Bahmani college in Bidar.",
+    "intro": "A tall minaret and traces of coloured tilework mark the remains of a Bahmani college in Bidar.",
+    "history": "Mahmud Gawan founded this centre of learning in the 15th century. Students and teachers once occupied rooms around its courtyard.",
+    "coordinates": [17.914833, 77.530152],
+    "coordinateSource": "https://www.openstreetmap.org/way/57140679",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Bidar Fort",
+        "coordinates": [17.924444, 77.526667],
+        "note": "The fortified plateau at Bidar preserves gateways, palaces and traces of the Bahmani capital."
+      }
+    ],
+    "culture": {
+      "title": "Reading the façade",
+      "text": "Try to trace one surviving pattern across the tilework. The colours make it easier to see how the pattern repeats."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Look up at the surviving patches of blue tilework beside the brick arches.",
+    "care": "Keep clear of unstable masonry and leave the tile fragments in place.",
+    "source": "https://bidar.nic.in/en/adventures/",
+    "aliases": ["Mahmood Gawan Madarsa", "Madrasa of Mahmud Gawan"],
+    "types": ["historical"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "davanagere-glass-house",
+    "name": "Davanagere Glass House",
+    "kannada": "",
+    "district": "Davanagere",
+    "districtId": "davanagere",
+    "region": "Central Karnataka",
+    "category": "ghats",
+    "categoryLabel": "Gardens",
+    "image": "/images/districts/davanagere-glass-house.jpg",
+    "imageAlt": "The glass pavilion at Davanagere",
+    "tagline": "Near Kunduvada, a broad glass pavilion rises above the garden paths.",
+    "intro": "Near Kunduvada, a broad glass pavilion rises above the garden paths.",
+    "history": "The Glass House is a modern addition to Davanagere’s public gardens. Its long, repeated roof spans give the building its distinctive profile.",
+    "coordinates": [14.4495011, 75.8940331],
+    "coordinateSource": "https://www.openstreetmap.org/node/5749684679",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Harihareshwara Temple, Harihar",
+        "coordinates": [14.511667, 75.801944],
+        "note": "A Hoysala-period shrine stands in Harihar beside the Tungabhadra River."
+      },
+      {
+        "name": "Chandravalli",
+        "coordinates": [14.208889, 76.386111],
+        "note": "Chandravalli is an archaeological landscape set among rocky hills near Chitradurga."
+      }
+    ],
+    "culture": {
+      "title": "A garden gathering",
+      "text": "Ask locally about flower shows. On an ordinary day, take a walk around the pavilion to see how its outline changes."
+    },
+    "food": [
+      {
+        "name": "Benne dosa",
+        "description": "Ask about the butter dosa associated with Davanagere."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Start on the garden paths for a wide view of the roof. Check locally before planning around a flower show.",
+    "care": "Stay on paths and leave flowers in the beds.",
+    "source": "https://dvg.karnatakasmartcity.in/things-to-do/?lang=en",
+    "aliases": ["Kunduvada Glass House", "Glass House"],
+    "types": ["garden"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "banashankari-temple-amargol",
+    "name": "Banashankari Temple, Amargol",
+    "kannada": "",
+    "district": "Dharwad",
+    "districtId": "dharwad",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/banashankari-temple-amargol.jpg",
+    "imageAlt": "Stone temple walls at Amargol",
+    "tagline": "In Amargol, between Hubballi and Dharwad, two shrines share a pillared hall.",
+    "intro": "In Amargol, between Hubballi and Dharwad, two shrines share a pillared hall.",
+    "history": "The temple belongs to the Western Chalukya tradition. Its twin shrine plan brings Banashankari and Shiva together under one roof.",
+    "coordinates": [15.39906, 75.0872],
+    "coordinateSource": "https://en.wikipedia.org/wiki/List_of_Monuments_of_National_Importance_in_Dharwad_district",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Chandramouleshwara Temple, Unkal",
+        "coordinates": [15.376778, 75.116667],
+        "note": "Carved stone walls distinguish this historic temple in the Unkal area of Hubballi."
+      },
+      {
+        "name": "Trikuteshwara Temple",
+        "coordinates": [15.424556, 75.626667],
+        "note": "Gadag’s temple complex preserves finely worked stone pillars and shrines."
+      }
+    ],
+    "culture": {
+      "title": "A shared hall",
+      "text": "Look from one doorway to the other. The plan makes room for two shrines while keeping a common gathering space."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Pause where the hall opens towards the two shrines and compare the carvings on their doorways.",
+    "care": "Ask about photography inside and keep the prayer space clear.",
+    "source": "https://en.wikipedia.org/wiki/Banashankari_Temple,_Amargol",
+    "aliases": ["Amargol", "Banashankari Temple"],
+    "types": ["temple", "historical"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "tarakeshwara-temple-hangal",
+    "name": "Tarakeshwara Temple, Hangal",
+    "kannada": "",
+    "district": "Haveri",
+    "districtId": "haveri",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/tarakeshwara-temple-hangal.jpg",
+    "imageAlt": "Stone columns and carved walls of Tarakeshwara Temple",
+    "tagline": "Inside Hangal’s Tarakeshwara Temple, rings of carved stone draw the eye up to a great circular ceiling.",
+    "intro": "Inside Hangal’s Tarakeshwara Temple, rings of carved stone draw the eye up to a great circular ceiling.",
+    "history": "The temple’s sculptors turned the transition from a square hall to a circular dome into a sequence of carved bands.",
+    "coordinates": [14.765138, 75.123785],
+    "coordinateSource": "https://www.openstreetmap.org/way/222719874",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Siddheshvara Temple, Haveri",
+        "coordinates": [14.79056, 75.41083],
+        "note": "A carved western Chalukya temple stands in Haveri’s settled urban landscape."
+      }
+    ],
+    "culture": {
+      "title": "Stone and light",
+      "text": "Notice how shadows separate the rings of the ceiling. A pattern that looks flat from the doorway gains depth as you walk beneath it."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Stand near the centre of the hall and trace the concentric rings towards the pendant above.",
+    "care": "Keep shoes outside the worship area and avoid leaning on carved columns.",
+    "source": "https://haveri.nic.in/en/tourist-place/tarakeshwara-temple/",
+    "aliases": ["Hangal", "Tarakesvara Temple", "Hanagal"],
+    "types": ["temple", "historical"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "haft-gumbaz",
+    "name": "Haft Gumbaz",
+    "kannada": "",
+    "district": "Kalaburagi",
+    "districtId": "kalaburagi",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "History & architecture",
+    "image": "/images/districts/haft-gumbaz.jpg",
+    "imageAlt": "The domes of Haft Gumbaz in Kalaburagi",
+    "tagline": "A cluster of domed tombs traces the Bahmani past of Kalaburagi, formerly Gulbarga.",
+    "intro": "A cluster of domed tombs traces the Bahmani past of Kalaburagi, formerly Gulbarga.",
+    "history": "The royal tombs reflect the city’s years as a Bahmani capital. Some buildings pair two domed chambers side by side.",
+    "coordinates": [17.3420751, 76.8451049],
+    "coordinateSource": "https://www.openstreetmap.org/node/7400097785",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Kalaburagi Fort",
+        "coordinates": [17.3405, 76.8311],
+        "note": "The Bahmani fort precinct contains ramparts and a large congregational mosque."
+      }
+    ],
+    "culture": {
+      "title": "The skyline of the tombs",
+      "text": "From a respectful distance, sketch the domes in a single line. It is a good way to notice where the paired buildings begin and end."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Look for the paired domes and compare their proportions with the single chambers.",
+    "care": "Respect the burial grounds. Leave offerings and inscriptions undisturbed.",
+    "source": "https://kalaburagi.nic.in/en/tourist-places/",
+    "aliases": ["Haft Gumbad", "Haft Gumbaj", "Seven Tombs"],
+    "types": ["historical"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "someshwara-temple-kolar",
+    "name": "Someshwara Temple, Kolar",
+    "kannada": "",
+    "district": "Kolar",
+    "districtId": "kolar",
+    "region": "South Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/someshwara-temple-kolar.jpg",
+    "imageAlt": "The tiered entrance tower of Someshwara Temple in Kolar",
+    "tagline": "A high gateway opens onto courtyards and carved pillared halls in the heart of Kolar.",
+    "intro": "A high gateway opens onto courtyards and carved pillared halls in the heart of Kolar.",
+    "history": "This Shiva temple preserves Vijayanagara architecture, particularly in its entrance tower and its richly carved marriage hall.",
+    "coordinates": [13.137666, 78.138184],
+    "coordinateSource": "https://www.openstreetmap.org/way/496076075",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Kolaramma Temple",
+        "coordinates": [13.138428, 78.138668],
+        "note": "This historic shrine to Kolaramma is part of the old temple quarter in Kolar."
+      },
+      {
+        "name": "Devanahalli Fort",
+        "coordinates": [13.2496, 77.70939],
+        "note": "Stone gateways and bastions still frame the streets of Devanahalli’s old fort town."
+      }
+    ],
+    "culture": {
+      "title": "The marriage hall",
+      "text": "The carved hall is known as a kalyana mantapa. Look for the figures worked into the columns around the open floor."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Look for animal figures on the pillars of the marriage hall, then compare their scale with the gateway.",
+    "care": "Give worshippers room and confirm which areas allow photography.",
+    "source": "https://en.wikipedia.org/wiki/Someshwara_Temple,_Kolar",
+    "aliases": ["Someswara Temple", "Someshvara Temple"],
+    "types": ["temple", "historical"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "gagan-mahal-anegundi",
+    "name": "Gagan Mahal, Anegundi",
+    "kannada": "",
+    "district": "Koppal",
+    "districtId": "koppal",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Palaces",
+    "image": "/images/districts/gagan-mahal-anegundi.jpg",
+    "imageAlt": "The arched upper storey of Gagan Mahal, Anegundi",
+    "tagline": "Across the Tungabhadra from Hampi, a row of arches faces the village streets of Anegundi.",
+    "intro": "Across the Tungabhadra from Hampi, a row of arches faces the village streets of Anegundi.",
+    "history": "Gagan Mahal recalls Anegundi’s role in the Vijayanagara story. Its upper openings frame views across the settlement.",
+    "coordinates": [15.3523451, 76.4924983],
+    "coordinateSource": "https://www.openstreetmap.org/node/1813644875",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Virupaksha Temple, Hampi",
+        "coordinates": [15.335167, 76.458722],
+        "note": "A tall gateway marks this active temple at the western end of Hampi Bazaar."
+      },
+      {
+        "name": "Kumaraswamy Temple, Sandur",
+        "coordinates": [15.011258, 76.564881],
+        "note": "A winding road through the Sandur hills leads to a clearing with shrines to Kumaraswamy and Parvati."
+      }
+    ],
+    "culture": {
+      "title": "Life along the river",
+      "text": "Allow time for a walk through Anegundi. The palace shares its setting with homes, shops and places of worship."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Look for the repeated arches from the public street. Check the river crossing or road route before combining this stop with Hampi.",
+    "care": "Respect private homes nearby and enter only where visitor access is permitted.",
+    "source": "https://koppal.nic.in/en/tourist-place/gagan-mahal-anegundi/",
+    "aliases": ["Anegundi", "Gagan Mahal"],
+    "types": ["palace", "historical"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "mudgal-fort",
+    "name": "Mudgal Fort",
+    "kannada": "",
+    "district": "Raichur",
+    "districtId": "raichur",
+    "region": "North Karnataka",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/mudgal-fort.jpg",
+    "imageAlt": "Defensive stonework at Mudgal Fort",
+    "tagline": "At Mudgal, gateways and stone walls follow the granite outcrops of the Raichur Doab.",
+    "intro": "At Mudgal, gateways and stone walls follow the granite outcrops of the Raichur Doab.",
+    "history": "The territory between the Krishna and Tungabhadra was contested by the Vijayanagara and Bahmani kingdoms. Mudgal was one of its fortified centres.",
+    "coordinates": [16.0141665, 76.4349768],
+    "coordinateSource": "https://www.openstreetmap.org/node/4954870213",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Basavasagar Dam",
+        "coordinates": [16.17833, 76.22444],
+        "note": "Near Narayanpur, the Krishna spreads into a broad reservoir behind Basavasagar Dam."
+      },
+      {
+        "name": "Aihole",
+        "coordinates": [16.018889, 75.881944],
+        "note": "Early stone temples at Aihole show the variety of forms explored by Chalukya builders."
+      }
+    ],
+    "culture": {
+      "title": "Between two rivers",
+      "text": "Doab means land between two rivers. Trace the Krishna and the Tungabhadra on the map to see the region surrounding Mudgal."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Begin at the northern approach and notice how a visitor would have moved through the successive defences.",
+    "care": "Stay on established paths and keep off crumbling wall tops.",
+    "source": "https://raichur.nic.in/en/tourist-place/mudagal-fort/",
+    "aliases": ["Mudagal Fort", "Mudgal"],
+    "types": ["fort", "historical"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "aghoreshwara-temple-ikkeri",
+    "name": "Aghoreshwara Temple, Ikkeri",
+    "kannada": "",
+    "district": "Shivamogga",
+    "districtId": "shivamogga",
+    "region": "Malnad",
+    "category": "heritage",
+    "categoryLabel": "Temples",
+    "image": "/images/districts/aghoreshwara-temple-ikkeri.jpg",
+    "imageAlt": "The granite Aghoreshwara Temple at Ikkeri",
+    "tagline": "A stone Nandi faces the main shrine of this temple near Sagara.",
+    "intro": "A stone Nandi faces the main shrine of this temple near Sagara.",
+    "history": "Ikkeri was once a capital of the Keladi Nayakas. The temple’s granite walls, niches and carved columns survive from that period.",
+    "coordinates": [14.1349622, 75.0227552],
+    "coordinateSource": "https://www.openstreetmap.org/node/2389098281",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Jog Falls",
+        "coordinates": [14.23, 74.812778],
+        "note": "The Sharavathi plunges over a tall cliff at Jog. Flow changes with rain and reservoir operations."
+      }
+    ],
+    "culture": {
+      "title": "The Nandi pavilion",
+      "text": "Nandi, the bull associated with Shiva, faces the shrine. Notice the line of sight between the two buildings."
+    },
+    "food": [
+      {
+        "name": "Akki rotti",
+        "description": "A rice-flour flatbread found on Karnataka breakfast tables."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Look back from the entrance to see how the Nandi pavilion lines up with the main shrine.",
+    "care": "Observe temple customs and leave the carvings untouched.",
+    "source": "https://karnatakatourism.org/en/attractions/ikkeri-aghoreshwara-temple-shimoga/",
+    "aliases": ["Ikkeri", "Aghoresvara Temple"],
+    "types": ["temple", "historical"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "basavasagar-dam",
+    "name": "Basavasagar Dam",
+    "kannada": "",
+    "district": "Yadgir",
+    "districtId": "yadgir",
+    "region": "North Karnataka",
+    "category": "ghats",
+    "categoryLabel": "Rivers & reservoirs",
+    "image": "/images/districts/basavasagar-dam.jpg",
+    "imageAlt": "Basavasagar Dam on the Krishna River",
+    "tagline": "Near Narayanpur, the Krishna spreads into a broad reservoir behind Basavasagar Dam.",
+    "intro": "Near Narayanpur, the Krishna spreads into a broad reservoir behind Basavasagar Dam.",
+    "history": "Built as part of the Upper Krishna irrigation project, the dam serves farming communities across northern Karnataka.",
+    "coordinates": [16.17833, 76.22444],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Narayanpur_Dam",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Mudgal Fort",
+        "coordinates": [16.0141665, 76.4349768],
+        "note": "At Mudgal, gateways and stone walls follow the granite outcrops of the Raichur Doab."
+      },
+      {
+        "name": "Aihole",
+        "coordinates": [16.018889, 75.881944],
+        "note": "Early stone temples at Aihole show the variety of forms explored by Chalukya builders."
+      }
+    ],
+    "culture": {
+      "title": "Water and farming",
+      "text": "Look for the contrast between the open reservoir and cultivated fields as you travel through the district."
+    },
+    "food": [
+      {
+        "name": "Jolada rotti",
+        "description": "A sorghum flatbread often served with vegetable dishes in northern Karnataka."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Check which public viewpoints are accessible before travelling. The pin locates the dam itself.",
+    "care": "Observe all access and photography restrictions and keep to designated public areas.",
+    "source": "https://yadgir.nic.in/en/tourist-place/basavasagar-dam/",
+    "aliases": ["Basava Sagar Dam", "Narayanpur Dam", "Narayanapura Dam"],
+    "types": ["reservoir"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "st-philomenas-cathedral",
+    "name": "St Philomena’s Cathedral",
+    "kannada": "",
+    "district": "Mysuru",
+    "districtId": "mysuru",
+    "region": "South Karnataka",
+    "category": "heritage",
+    "categoryLabel": "History & architecture",
+    "image": "/images/districts/st-philomenas-cathedral.jpg",
+    "imageAlt": "The twin spires of St Philomena’s Cathedral in Mysuru",
+    "tagline": "Two slender spires rise above the streets north of Mysuru Palace. Inside, stained glass colours the light.",
+    "intro": "Two slender spires rise above the streets north of Mysuru Palace. Inside, stained glass colours the light.",
+    "history": "The present neo-Gothic church took shape in the 1930s, replacing an earlier church on this site.",
+    "coordinates": [12.321035, 76.658303],
+    "coordinateSource": "https://www.openstreetmap.org/way/28275837",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Mysuru Palace",
+        "coordinates": [12.303889, 76.654444],
+        "note": "Mysuru’s royal palace overlooks a ceremonial courtyard at the centre of the city."
+      },
+      {
+        "name": "Ranganathittu Bird Sanctuary",
+        "coordinates": [12.4, 76.65],
+        "note": "River islets near Srirangapatna provide nesting habitat for waterbirds."
+      }
+    ],
+    "culture": {
+      "title": "Stories in glass",
+      "text": "Notice how the coloured windows tell stories in panels. Give services priority if you arrive during worship."
+    },
+    "food": [
+      {
+        "name": "Ragi mudde",
+        "description": "Finger-millet balls are a staple of southern Karnataka."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Step back from the façade to take in the spires. Schedule a quiet visit outside services.",
+    "care": "Keep voices low and follow posted rules about photography.",
+    "source": "https://mysore.nic.in/en/tourist-place/st-philomenas-church/",
+    "aliases": ["St Philomena’s Church", "Saint Philomena Cathedral", "St Philomenas Church"],
+    "types": ["historical"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "madikeri-fort",
+    "name": "Madikeri Fort",
+    "kannada": "",
+    "district": "Kodagu",
+    "districtId": "kodagu",
+    "region": "Malnad",
+    "category": "heritage",
+    "categoryLabel": "Forts",
+    "image": "/images/districts/madikeri-fort.jpg",
+    "imageAlt": "Madikeri Fort in Kodagu",
+    "tagline": "Stone ramparts enclose a former palace at the centre of Madikeri.",
+    "intro": "Stone ramparts enclose a former palace at the centre of Madikeri.",
+    "history": "The rulers of Kodagu and later British administrators left their mark here. The grounds include a former church and a palace used for government offices.",
+    "coordinates": [12.4208474, 75.7389661],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Madikeri_Fort",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow about an hour",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Abbey Falls",
+        "coordinates": [12.459205, 75.719668],
+        "note": "Water tumbles over a rocky ledge in plantation country outside Madikeri."
+      }
+    ],
+    "culture": {
+      "title": "Layers of Madikeri",
+      "text": "Compare the outline of the former church with the palace walls. Their different uses tell part of the story of the fort."
+    },
+    "food": [
+      {
+        "name": "Akki rotti",
+        "description": "A rice-flour flatbread found on Karnataka breakfast tables."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Look for the contrast between the stone defences and the palace façade. Check which sections are open before heading inside.",
+    "care": "Stay outside working offices and follow signs at the entrances.",
+    "source": "https://old.karnatakatourism.org/tour-item/kodagu/",
+    "aliases": ["Mercara Fort"],
+    "types": ["fort", "historical"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  },
+  {
+    "id": "baba-budangiri",
+    "name": "Baba Budangiri",
+    "kannada": "",
+    "district": "Chikkamagaluru",
+    "districtId": "chikkamagaluru",
+    "region": "Malnad",
+    "category": "ghats",
+    "categoryLabel": "Hills",
+    "image": "/images/districts/baba-budangiri.jpg",
+    "imageAlt": "A view across the Baba Budangiri hills",
+    "tagline": "Grass-covered ridges roll away from this high point in the Western Ghats above Chikkamagaluru.",
+    "intro": "Grass-covered ridges roll away from this high point in the Western Ghats above Chikkamagaluru.",
+    "history": "The hills take their name from Baba Budan. The shrine here has long drawn both Muslim and Hindu pilgrims.",
+    "coordinates": [13.421, 75.763],
+    "coordinateSource": "https://en.wikipedia.org/wiki/Baba_Budangiri",
+    "season": "October–February for cooler outdoor visits",
+    "duration": "Allow half a day",
+    "status": "Check before visiting",
+    "statusNote": "Confirm visiting hours and any access restrictions with the local operator. This guide does not track closures in real time.",
+    "nearby": [
+      {
+        "name": "Mullayanagiri",
+        "coordinates": [13.390972, 75.721389],
+        "note": "The Mullayanagiri ridge is a high point of the Baba Budan hill range in the Western Ghats."
+      }
+    ],
+    "culture": {
+      "title": "A shared pilgrimage",
+      "text": "Visitors arrive with different traditions and names for this place. Follow the local guidance at the shrine and leave space for pilgrims."
+    },
+    "food": [
+      {
+        "name": "Akki rotti",
+        "description": "A rice-flour flatbread found on Karnataka breakfast tables."
+      }
+    ],
+    "access": "Confirm step-free access and any assistance with the site before travelling.",
+    "tip": "Clouds can close in quickly. Leave time for the return journey and check local road conditions.",
+    "care": "Respect the shrine and stay on designated paths through the grasslands.",
+    "source": "https://en.wikipedia.org/wiki/Baba_Budangiri",
+    "aliases": ["Bababudangiri", "Baba Budan Giri", "Datta Peetha"],
+    "types": ["hill-station"],
+    "popularRank": null,
+    "reviewedAt": "2026-12-03"
+  }
+]

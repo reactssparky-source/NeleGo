@@ -1,0 +1,372 @@
+/* CARE — base rules first, responsive adjustments below. */
+.care-section {
+  padding: 78px 0 0;
+}
+.care-card {
+  background: #294936;
+  border-radius: 15px;
+  color: #fff;
+  padding: 55px 63px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.care-copy,
+.care-principles {
+  z-index: 1;
+}
+.care-copy .eyebrow {
+  color: #c1ceaa;
+  font-size: 8px;
+  letter-spacing: 1.3px;
+  margin-bottom: 20px;
+}
+.care-copy h2 {
+  font-size: 49px;
+  letter-spacing: -1.8px;
+}
+.care-copy h2 em {
+  color: #ccd9ae;
+}
+.care-copy > p {
+  font-size: 11px;
+  color: #ced9c5;
+  line-height: 1.9;
+  margin-top: 21px;
+  margin-bottom: 22px;
+}
+.care-copy .button {
+  font-size: 10px;
+  padding: 14px 18px;
+  gap: 18px;
+}
+.care-footnote {
+  display: block;
+  margin-top: 12px;
+  color: #a7b99a;
+  font-size: 8px;
+}
+.care-principles {
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+.care-principles > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #b0c0982e;
+}
+.care-principles > div:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.care-principles > div > span {
+  width: 40px;
+  height: 40px;
+  border: 1px solid #a8bf8c3d;
+  background: #98b37c10;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  color: #c3d3a6;
+}
+.care-principles h3 {
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+.care-principles p {
+  font-size: 10px;
+  color: #b3c5a5;
+  line-height: 1.8;
+}
+.care-contour {
+  position: absolute;
+  right: -220px;
+  bottom: -240px;
+  width: 800px;
+  height: 680px;
+  border-radius: 46% 54% 62% 38%;
+  border: 1px solid #a5b88e12;
+  box-shadow:
+    0 0 0 25px #a5b88e06,
+    0 0 0 50px #a5b88e08,
+    0 0 0 75px #a5b88e05,
+    0 0 0 100px #a5b88e05;
+  transform: rotate(25deg);
+  z-index: 0;
+}
+.last-note {
+  text-align: center;
+  padding: 77px 0 82px;
+}
+.last-note > span {
+  font-family: "Noto Sans Kannada", sans-serif;
+  font-size: 17px;
+  color: #929f7c;
+  display: block;
+  margin-bottom: 12px;
+}
+.last-note h2 {
+  font-size: 34px;
+  letter-spacing: -0.8px;
+}
+.last-note p {
+  font-size: 11px;
+  color: #8d927f;
+  margin-top: 12px;
+}
+.last-note a {
+  font-size: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  margin-top: 21px;
+  border-bottom: 1px solid #bcc4aa;
+  padding-bottom: 7px;
+}
+@media (max-width: 1150px) {
+  .care-card {
+    padding: 45px;
+    gap: 40px;
+  }
+  .care-copy h2 {
+    font-size: 43px;
+  }
+  .care-principles h3 {
+    font-size: 11px;
+  }
+}
+@media (max-width: 900px) {
+  .care-card {
+    padding: 36px;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .care-copy h2 {
+    font-size: 48px;
+  }
+  .care-copy > p {
+    font-size: 12px;
+  }
+  .care-principles {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    padding-top: 10px;
+  }
+  .care-principles > div {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+  .care-principles h3 {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+  .care-principles p {
+    font-size: 10px;
+  }
+  .care-copy {
+    position: relative;
+  }
+  .care-copy .button {
+    position: absolute;
+    right: 0;
+    bottom: 43px;
+    max-width: 220px;
+    gap: 10px;
+  }
+  .care-copy .care-footnote {
+    position: absolute;
+    right: 0;
+    bottom: 15px;
+  }
+}
+@media (max-width: 650px) {
+  .care-section {
+    padding-top: 40px;
+  }
+  .care-card {
+    padding: 30px 23px;
+    border-radius: 12px;
+    gap: 25px;
+  }
+  .care-copy .eyebrow {
+    font-size: 6px;
+    letter-spacing: 1.1px;
+    gap: 6px;
+    margin-bottom: 18px;
+  }
+  .care-copy h2 {
+    font-size: 37px;
+    letter-spacing: -1.4px;
+  }
+  .care-copy > p {
+    font-size: 10px;
+    margin-top: 18px;
+    margin-bottom: 20px;
+  }
+  .care-copy .button {
+    position: static;
+    font-size: 9px;
+    max-width: 100%;
+    padding: 13px 14px;
+    gap: 13px;
+  }
+  .care-copy .care-footnote {
+    position: static;
+    font-size: 7px;
+    margin-top: 12px;
+  }
+  .care-principles {
+    display: flex;
+    flex-direction: column;
+    gap: 19px;
+    padding-top: 1px;
+  }
+  .care-principles > div {
+    flex-direction: row;
+    gap: 14px;
+    border-top: 1px solid #abc0922e;
+    padding-top: 19px;
+  }
+  .care-principles > div > span {
+    width: 33px;
+    height: 33px;
+  }
+  .care-principles > div > span svg {
+    width: 17px;
+  }
+  .care-principles h3 {
+    font-size: 10px;
+    margin-bottom: 5px;
+  }
+  .care-principles p {
+    font-size: 9px;
+    line-height: 1.8;
+  }
+  .last-note {
+    padding: 48px 0 52px;
+  }
+  .last-note > span {
+    font-size: 15px;
+    margin-bottom: 15px;
+  }
+  .last-note h2 {
+    font-size: 29px;
+    line-height: 1.2;
+    max-width: 280px;
+    margin: auto;
+  }
+  .last-note p {
+    font-size: 9px;
+    margin-top: 13px;
+  }
+  .last-note a {
+    font-size: 9px;
+    margin-top: 20px;
+    gap: 10px;
+  }
+}
+@media (max-width: 370px) {
+  .care-copy h2 {
+    font-size: 33px;
+  }
+  .care-principles h3 {
+    font-size: 9px;
+  }
+}
+.care-copy .eyebrow {
+  font-size: 10px;
+}
+.care-copy > p {
+  font-size: 13px;
+}
+.care-copy .button {
+  font-size: 12px;
+}
+.care-footnote {
+  font-size: 10px;
+}
+.care-principles h3 {
+  font-size: 14px;
+}
+.care-principles p {
+  font-size: 12px;
+}
+.last-note p {
+  font-size: 13px;
+}
+.last-note a {
+  font-size: 12px;
+}
+@media (max-width: 1150px) {
+  .care-card {
+    gap: 30px;
+  }
+  .care-principles h3 {
+    font-size: 13px;
+  }
+  .care-principles p {
+    font-size: 11px;
+  }
+}
+@media (max-width: 900px) {
+  .care-copy .button {
+    font-size: 11px;
+    max-width: 215px;
+  }
+  .care-copy .care-footnote {
+    font-size: 8px;
+  }
+  .care-copy > p {
+    font-size: 12px;
+  }
+  .care-principles h3 {
+    font-size: 12px;
+  }
+  .care-principles p {
+    font-size: 11px;
+  }
+}
+@media (max-width: 650px) {
+  .care-copy .eyebrow {
+    font-size: 8px;
+  }
+  .care-copy > p {
+    font-size: 12px;
+  }
+  .care-copy .button {
+    font-size: 11px;
+    max-width: none;
+  }
+  .care-copy .care-footnote {
+    font-size: 9px;
+  }
+  .care-principles h3 {
+    font-size: 12px;
+  }
+  .care-principles p {
+    font-size: 11px;
+  }
+  .care-principles > div > span {
+    width: 34px;
+    height: 34px;
+  }
+  .last-note p {
+    font-size: 12px;
+  }
+  .last-note a {
+    font-size: 11px;
+  }
+}

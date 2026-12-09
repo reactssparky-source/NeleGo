@@ -1,0 +1,340 @@
+/* HERITAGE — base rules first, responsive adjustments below. */
+.heritage-section {
+  padding: 67px 0;
+  background: #eeefe4;
+  border-top: 1px solid #e5e7d9;
+  border-bottom: 1px solid #e5e7d9;
+}
+.heritage-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+.heritage-visual {
+  position: relative;
+  min-height: 480px;
+}
+.heritage-visual > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+.heritage-visual:after {
+  content: "";
+  position: absolute;
+  inset: 50% 0 0;
+  background: linear-gradient(transparent, #1b2a268c);
+  border-radius: 0 0 15px 15px;
+}
+.heritage-image-label {
+  position: absolute;
+  bottom: 24px;
+  left: 25px;
+  color: #fff;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  z-index: 1;
+}
+.heritage-image-label > span {
+  font-size: 8px;
+  letter-spacing: 1.4px;
+}
+.heritage-image-label small {
+  display: block;
+  font-family: var(--serif);
+  font-style: italic;
+  letter-spacing: 0;
+  font-size: 15px;
+  margin-top: 8px;
+}
+.heritage-stamp {
+  position: absolute;
+  right: -27px;
+  top: 30px;
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  background: #e2e7cc;
+  outline: 1px solid #c4cba9;
+  outline-offset: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transform: rotate(10deg);
+  z-index: 2;
+  color: #5b704d;
+}
+.heritage-stamp span {
+  text-align: center;
+  font-size: 8px;
+  letter-spacing: 1.4px;
+  line-height: 1.6;
+}
+.heritage-copy {
+  padding: 8px 22px 8px 0;
+}
+.heritage-copy > .eyebrow {
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  color: #788365;
+  margin-bottom: 18px;
+}
+.heritage-copy h2 {
+  margin-bottom: 23px;
+}
+.heritage-copy > p {
+  font-size: 12px;
+  color: #777d6c;
+  max-width: 375px;
+  margin-bottom: 12px;
+  line-height: 1.9;
+}
+.heritage-facts {
+  margin: 25px 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.heritage-facts > div {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.heritage-facts > div > span {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 18px;
+  color: #8d9c76;
+  padding-right: 14px;
+  border-right: 1px solid #d3d9c4;
+}
+.heritage-facts p {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.heritage-facts small {
+  font-size: 9px;
+  display: block;
+  color: #919680;
+  font-weight: 400;
+  margin-top: 1px;
+}
+.heritage-copy > .button {
+  font-size: 10px;
+  padding: 14px 18px;
+}
+@media (max-width: 1150px) {
+  .heritage-layout {
+    gap: 65px;
+  }
+  .heritage-visual {
+    min-height: 440px;
+  }
+  .heritage-copy {
+    padding-right: 0;
+  }
+  .heritage-copy > .eyebrow {
+    font-size: 8px;
+  }
+  .heritage-copy h2 {
+    font-size: 47px;
+  }
+}
+@media (max-width: 900px) {
+  .heritage-layout {
+    gap: 45px;
+  }
+  .heritage-visual {
+    min-height: 460px;
+  }
+  .heritage-stamp {
+    width: 80px;
+    height: 80px;
+    right: -16px;
+    top: 27px;
+  }
+  .heritage-stamp span {
+    font-size: 6px;
+  }
+  .heritage-stamp svg {
+    width: 17px;
+  }
+  .heritage-copy h2 {
+    font-size: 39px;
+  }
+  .heritage-copy > p {
+    font-size: 10px;
+  }
+  .heritage-copy > .eyebrow {
+    font-size: 7px;
+  }
+  .heritage-facts {
+    gap: 10px;
+    margin: 18px 0;
+  }
+  .heritage-facts p {
+    font-size: 10px;
+  }
+  .heritage-facts small {
+    font-size: 8px;
+  }
+  .heritage-copy > .button {
+    font-size: 9px;
+    padding: 12px 13px;
+    gap: 10px;
+  }
+  .heritage-image-label {
+    left: 17px;
+    bottom: 20px;
+  }
+  .heritage-image-label > span {
+    font-size: 6px;
+  }
+  .heritage-image-label small {
+    font-size: 13px;
+  }
+}
+@media (max-width: 650px) {
+  .heritage-section {
+    padding: 38px 0 41px;
+  }
+  .heritage-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+  .heritage-visual {
+    min-height: 330px;
+    margin-right: 8px;
+  }
+  .heritage-visual > img {
+    border-radius: 11px;
+    object-position: center 40%;
+  }
+  .heritage-stamp {
+    right: -12px;
+    top: 22px;
+    width: 76px;
+    height: 76px;
+    outline-offset: 4px;
+  }
+  .heritage-image-label {
+    left: 18px;
+    bottom: 20px;
+  }
+  .heritage-image-label > span {
+    font-size: 7px;
+  }
+  .heritage-image-label small {
+    font-size: 14px;
+  }
+  .heritage-copy > .eyebrow {
+    font-size: 7px;
+    margin-bottom: 16px;
+  }
+  .heritage-copy h2 {
+    font-size: 44px;
+    margin-bottom: 20px;
+  }
+  .heritage-copy > p {
+    font-size: 11px;
+    max-width: 100%;
+    line-height: 1.9;
+    margin-bottom: 9px;
+  }
+  .heritage-facts {
+    flex-direction: row;
+    gap: 10px;
+    margin: 24px 0;
+  }
+  .heritage-facts > div {
+    display: block;
+    flex: 1;
+  }
+  .heritage-facts > div > span {
+    font-size: 20px;
+    border-right: 0;
+    padding: 0;
+    display: block;
+    margin-bottom: 6px;
+  }
+  .heritage-facts p {
+    font-size: 10px;
+  }
+  .heritage-facts small {
+    font-size: 7px;
+    line-height: 1.7;
+    margin-top: 3px;
+  }
+  .heritage-copy > .button {
+    font-size: 10px;
+    padding: 14px 17px;
+    gap: 18px;
+  }
+}
+.heritage-copy > p {
+  font-size: 13px;
+  color: #69745f;
+}
+.heritage-copy > .eyebrow {
+  font-size: 10px;
+}
+.heritage-facts p {
+  font-size: 13px;
+}
+.heritage-facts small {
+  font-size: 11px;
+  color: #7c886c;
+}
+.heritage-copy > .button {
+  font-size: 12px;
+}
+@media (max-width: 1150px) {
+  .heritage-copy > .eyebrow {
+    font-size: 9px;
+  }
+}
+@media (max-width: 900px) {
+  .heritage-copy h2 {
+    font-size: 39px;
+  }
+  .heritage-copy > p {
+    font-size: 12px;
+  }
+  .heritage-facts p {
+    font-size: 12px;
+  }
+  .heritage-facts small {
+    font-size: 10px;
+  }
+  .heritage-copy > .eyebrow {
+    font-size: 8px;
+  }
+  .heritage-copy > .button {
+    font-size: 11px;
+  }
+}
+@media (max-width: 650px) {
+  .heritage-copy > .eyebrow {
+    font-size: 8px;
+  }
+  .heritage-copy > p {
+    font-size: 13px;
+  }
+  .heritage-facts p {
+    font-size: 12px;
+  }
+  .heritage-facts small {
+    font-size: 10px;
+  }
+  .heritage-copy > .button {
+    font-size: 12px;
+  }
+}
